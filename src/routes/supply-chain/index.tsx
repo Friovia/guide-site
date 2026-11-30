@@ -150,7 +150,7 @@ function SupplyChainPage() {
       <h2>List your company</h2>
       <p style={{ maxWidth:"680px" }}>
         Missing from the map, or wrong? <b>Listings are free, editorially reviewed, and never paid</b> —
-        independence is this site's product. Email
+        independence is this site's product. Email{' '}
         <a href={mailto}>vendors@liquidcoolingguide.com</a> with the fields below (the template
         is pre-filled if you click), and we verify against an official source before anything enters
         the data layer:
@@ -165,7 +165,8 @@ function SupplyChainPage() {
       </div>
       <p className="src" style={{ marginTop:"10px" }}>
         Corrections to existing rows go to the same address. Listing is not an endorsement;
-        the <a href="/changelog">changelog</a> records every data-layer change.
+        the <a href="/changelog">changelog</a> records every data-layer change. A link from a
+        listed company's own site to its entry here is welcome, and never a condition of listing.
       </p>
 
       <h2>Related</h2>

@@ -1,6 +1,6 @@
 {
-  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-11-25.",
-  "updated": "2026-11-25",
+  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-11-30.",
+  "updated": "2026-11-30",
   "segments": [
     {
       "id": "materials",
@@ -88,6 +88,13 @@
           "note": "Produces aluminum heat-transfer sheet, strip and foil whose stated application fields include data center thermal management systems and 5G base station thermal management",
           "source": "https://www.huafeng.com",
           "evidence": "https://www.huafeng.com/product/8.html"
+        },
+        {
+          "name": "Zhengna Technology",
+          "hq": "CN",
+          "note": "Made-to-drawing fabrication for AI data center liquid cooling: CNC-machined manifold and cold-plate-related parts, stamped brackets, sensor mounts, spring clips and small assemblies",
+          "source": "https://www.zenatc.com/",
+          "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
         }
       ]
     },
@@ -1075,6 +1082,13 @@
           "note": "Cold plate maker founded in 2004 in Boluo, Huizhou: custom direct-to-chip cold plates for GPU and CPU sockets (GB200 and GB300 kits), cold plate assemblies with manifolds, CDUs and thermal management systems",
           "source": "https://www.tonecooling.com/",
           "evidence": "https://www.tonecooling.com/"
+        },
+        {
+          "name": "Zhengna Technology",
+          "hq": "CN",
+          "note": "Machines UQD connector bodies, liquid-cooling server fittings and quick-disconnect-adjacent parts to buyer drawings by CNC and Swiss-type machining, with no catalog connector line or published ratings",
+          "source": "https://www.zenatc.com/",
+          "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
         }
       ]
     },

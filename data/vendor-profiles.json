@@ -1,6 +1,6 @@
 {
   "note": "Per-vendor profile pages under /supply-chain/<slug>. Facts policy: every claim carries a source URL; fields we cannot source are omitted — never invented. Rendering: src/routes/supply-chain/$slug.tsx joins this file's segments ids back to data/vendors.json (the directory layer stays the single source for segment membership). Prerender URL truth derives from the slugs here (vite.config.ts + scripts/check-nav.mjs). Adding a profile = one object here + the company must already have a row in vendors.json.",
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "profiles": [
     {
       "slug": "nvidia",
@@ -17805,6 +17805,85 @@
         {
           "q": "Is Chindata involved in liquid cooling standards?",
           "a": "The company states in its October 2024 release that it is developing China industry standards for cold plate liquid cooling systems based on its X-Cooling experience."
+        }
+      ]
+    },
+    {
+      "slug": "zhengna-technology",
+      "name": "Zhengna Technology",
+      "segments": [
+        "interconnects",
+        "materials"
+      ],
+      "tagline": "Made-to-drawing manufacturer of metal and plastic OEM components in Yueqing, Zhejiang, that machines UQD connector bodies, liquid-cooling server fittings and manifold and cold-plate-related parts for AI server and data center cooling; its dated liquid-cooling pages run from April to July 2026.",
+      "hq": "Yueqing, Wenzhou, Zhejiang, China",
+      "founded": 1990,
+      "ownership": "Privately held limited liability company owned by natural persons, per its Chinese business registry record",
+      "website": "https://www.zenatc.com/",
+      "productLines": [
+        {
+          "name": "Custom UQD connectors (to buyer drawings)",
+          "note": "UQD connector components for liquid cooling systems, machined from buyer drawings for server or industrial cooling assemblies; the page lists sealing geometry, material selection, CNC tolerance, surface finish and the inspection plan as the buyer's checkpoints, and gives no model names, dimensions or ratings",
+          "source": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
+        },
+        {
+          "name": "Liquid cooling server connectors (Swiss-type CNC)",
+          "note": "Connectors and precision fittings by Swiss-type CNC machining in stainless steel, brass, aluminium or copper alloy, with threads, barbs, O-ring grooves, step bores and cross holes for cold plates, CDU manifolds and rack-level cooling assemblies; described by the company as drawing-based parts, not fixed-size catalog fittings",
+          "source": "https://www.zenatc.com/custom-liquid-cooling-server-connectors-swiss-cnc-machining"
+        },
+        {
+          "name": "Manifold and cold-plate-related parts",
+          "note": "Made-to-drawing metal parts for AI data center liquid cooling, machined by CNC milling, drilling, tapping and surface treatment, with flatness, port alignment, sealing surface and cleanliness as inspection focuses; the company leaves thermal design, joining and system-level leak validation to the OEM or cooling-system integrator",
+          "source": "https://www.zenatc.com/custom-ai-data-center-liquid-cooling-hardware"
+        }
+      ],
+      "facts": [
+        {
+          "year": "2026",
+          "text": "On 16 July 2026 the company published a guide to specifying CNC-machined liquid cooling cold plates. It describes its own scope as made-to-drawing machining and inspection review of bases, covers, manifold blocks and connector interfaces, and says thermal simulation, specialised joining and system-level leak validation are project-specific responsibilities.",
+          "source": "https://www.zenatc.com/blog/liquid-cooling-cold-plate-machining-rfq-guide"
+        },
+        {
+          "year": "2026",
+          "text": "On 8 July 2026 the company published a white paper on UQD liquid cooling connector machining capacity, describing Swiss-type CNC production support for small precision connector hardware and linking a workshop video as its own manufacturing evidence.",
+          "source": "https://www.zenatc.com/blog/uqd-liquid-cooling-connector-machining-capacity-white-paper"
+        },
+        {
+          "year": "2026",
+          "text": "On 18 June 2026 the company published an AI data center liquid cooling hardware white paper, with a downloadable PDF, on made-to-drawing metal parts such as cold plate parts, manifolds and quick connectors for AI infrastructure buyers.",
+          "source": "https://www.zenatc.com/blog/ai-data-center-liquid-cooling-hardware-white-paper"
+        },
+        {
+          "year": "2026",
+          "text": "On 12 June 2026 the company published a checklist for specifying UQD liquid cooling server connectors, stating that it manufactures custom liquid cooling connector bodies and precision fittings by drawing-based CNC machining for server and data center cooling hardware.",
+          "source": "https://www.zenatc.com/blog/how-to-specify-uqd-liquid-cooling-server-connectors-machining-sealing-inspection"
+        },
+        {
+          "year": "2026",
+          "text": "On 4 April 2026 the company published a buyer guide to liquid cooling stamped parts for AI server hardware, saying it supports OEM and equipment buyers with stamping review, tooling control, inspection planning and repeatable production for thermal-management hardware.",
+          "source": "https://www.zenatc.com/liquid-cooling-stamping-parts-ai-server-trends"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does Zhengna Technology sell a catalog UQD coupling?",
+          "a": "No. Its pages describe made-to-drawing machining of UQD connector components and fittings for liquid cooling. The company says it quotes and manufactures to customer drawings and specifications, and the product record for its 304 stainless steel UNF threaded fluid connector states that it is not presented as a UQD liquid-cooling connector or a pressure-rated finished assembly."
+        },
+        {
+          "q": "What does Zhengna publish on dimensions, ratings and customers for its liquid cooling parts?",
+          "a": "No model names, pressure or leak ratings, named customers or OCP qualification. The evidence for its liquid-cooling role is the company's own pages, dated April to July 2026; no named customer or third-party test report was found. The one product record with figures, the 304 stainless steel UNF threaded fluid connector, gives 30 mm outside diameter, 40 mm length and 20 mm bore and states that no pressure, leak or flow test record was supplied for the page."
+        },
+        {
+          "q": "When was Zhengna founded and where is it based?",
+          "a": "Its company profile says \"Since 1990\" and lists 1990 as the year its first production plant was established. The address is No. 575 East Xingfu Road, Hongqiao Town, Yueqing, Wenzhou, Zhejiang. The Chinese business registry records the current legal entity as registered on 17 August 2005 under an earlier name and carrying its present name since May 2018."
+        },
+        {
+          "q": "Which quality certifications does Zhengna hold?",
+          "a": "Its company profile lists IATF 16949:2016, ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018. These are company-wide management-system certificates; its liquid cooling pages claim no liquid-cooling-specific certification, interoperability qualification or test result."
+        },
+        {
+          "q": "What part of a cold plate program can Zhengna take on?",
+          "a": "Its July 2026 cold plate guide offers drawing review for machined bases, covers, manifold blocks, connector interfaces, brackets and related metal parts, with first-article reporting and dimensional checks. It states that thermal simulation, vacuum brazing, friction stir welding, helium leak testing and system-level leak validation are not implied by a machining quote."
         }
       ]
     }
