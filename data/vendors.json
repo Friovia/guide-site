@@ -1,6 +1,6 @@
 {
-  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-11-30.",
-  "updated": "2026-11-30",
+  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-12-01.",
+  "updated": "2026-12-01",
   "segments": [
     {
       "id": "materials",
@@ -430,6 +430,13 @@
           "note": "Cold plate maker founded in 2004 in Boluo, Huizhou: custom direct-to-chip cold plates for GPU and CPU sockets (GB200 and GB300 kits), cold plate assemblies with manifolds, CDUs and thermal management systems",
           "source": "https://www.tonecooling.com/",
           "evidence": "https://www.tonecooling.com/"
+        },
+        {
+          "name": "Lianli (Shenzhen)",
+          "hq": "CN",
+          "note": "GPU and CPU cold plates listed for NVIDIA H100, H200, GB200 and GB300 NVL72, AMD Instinct and Intel and AMD CPU sockets, with printed TDP, flow, pressure-drop and connector tables",
+          "source": "https://www.lianliwork.com/",
+          "evidence": "https://www.lianliwork.com/data-center-liquid-cooling/in-row-cdu"
         }
       ]
     },
@@ -787,6 +794,13 @@
           "note": "Cold plate maker founded in 2004 in Boluo, Huizhou: custom direct-to-chip cold plates for GPU and CPU sockets (GB200 and GB300 kits), cold plate assemblies with manifolds, CDUs and thermal management systems",
           "source": "https://www.tonecooling.com/",
           "evidence": "https://www.tonecooling.com/"
+        },
+        {
+          "name": "Lianli (Shenzhen)",
+          "hq": "CN",
+          "note": "Shenzhen maker of in-rack and in-row coolant distribution units: liquid-to-liquid from 65 kW in-rack to 2000 kW in-row, plus liquid-to-air in-rack and in-row units, with printed flow, temperature and dimension tables",
+          "source": "https://www.lianliwork.com/",
+          "evidence": "https://www.lianliwork.com/data-center-liquid-cooling/in-row-cdu"
         }
       ]
     },

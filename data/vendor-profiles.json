@@ -1,6 +1,6 @@
 {
   "note": "Per-vendor profile pages under /supply-chain/<slug>. Facts policy: every claim carries a source URL; fields we cannot source are omitted — never invented. Rendering: src/routes/supply-chain/$slug.tsx joins this file's segments ids back to data/vendors.json (the directory layer stays the single source for segment membership). Prerender URL truth derives from the slugs here (vite.config.ts + scripts/check-nav.mjs). Adding a profile = one object here + the company must already have a row in vendors.json.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "profiles": [
     {
       "slug": "nvidia",
@@ -17884,6 +17884,109 @@
         {
           "q": "What part of a cold plate program can Zhengna take on?",
           "a": "Its July 2026 cold plate guide offers drawing review for machined bases, covers, manifold blocks, connector interfaces, brackets and related metal parts, with first-article reporting and dimensional checks. It states that thermal simulation, vacuum brazing, friction stir welding, helium leak testing and system-level leak validation are not implied by a machining quote."
+        }
+      ]
+    },
+    {
+      "slug": "lianli",
+      "name": "Lianli (Shenzhen)",
+      "segments": [
+        "cdus",
+        "cold-plates"
+      ],
+      "tagline": "Shenzhen manufacturer of in-rack and in-row coolant distribution units, GPU and CPU cold plates, liquid-cooled server racks and liquid-cooled containerized data centers for AI and mining sites; it started with blockchain-equipment power supplies in Dongguan and its dated data-center liquid-cooling pages run from 2025 to 2026",
+      "hq": "Longgang District, Shenzhen, Guangdong, China",
+      "founded": 2014,
+      "ownership": "Privately held; a Shenzhen consulting firm holds the majority, SZSE-listed Shenzhen Fluence Technology (300647) a minority stake",
+      "website": "https://www.lianliwork.com/",
+      "productLines": [
+        {
+          "name": "In-row coolant distribution units (liquid-to-liquid)",
+          "note": "In-row liquid-to-liquid CDUs (commodity ID DC-04) in 500, 800, 1000, 1500 and 2000 kW versions; the printed table gives primary and secondary loop temperatures of 30/40 and 40/50 °C, loop flows of 45 to 180 m³/h, widths of 600 to 1200 mm at 1200 by 2000 mm depth and height, and 200 µm primary and 100 µm secondary filtration",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1122529923507748864.html"
+        },
+        {
+          "name": "In-rack liquid-to-liquid CDUs",
+          "note": "In-rack CDUs (commodity ID DC-05, series UU-3) in a 4U 65 kW and a 6U 130 kW version: 6 and 12 m³/h loop flows, 30/40 °C primary and 40/50 °C secondary temperatures, 482 mm wide and 178 or 267 mm high, 68 and 88 kg, 50 to 100 µm filtration, two pumps with automatic failover and dual power supplies",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1283842578910572544.html"
+        },
+        {
+          "name": "In-rack liquid-to-air CDUs",
+          "note": "Liquid-to-air CDUs that reject heat to room air without facility water, in 4U 6 kW, 4U 8 kW, 6U 12 kW and 8U 18 kW versions; the printed table gives a 40/50 °C loop, flows of 1.2 to 2.1 m³/h and deionized water, ethylene glycol or propylene glycol as the secondary fluid, and the pages describe redundant power supplies",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1520095956802101248.html"
+        },
+        {
+          "name": "GPU cold plates",
+          "note": "A 1000 W GPU cold plate for NVIDIA H100, H200, GB200 and GB300, AMD Instinct, MetaX and other accelerators, with PG25 coolant, 40 °C inlet, 1 L/min flow, 10 kPa flow resistance, a copper base, G1/4 thread and 3 to 5 bar operating pressure; the company offers customisation for other GPU platforms",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1448717434230562816.html"
+        },
+        {
+          "name": "CPU cold plates",
+          "note": "CPU cold plates for Intel and AMD processors with a 0.3 mm parallel micro-channel structure in T2 copper and brass with nickel plating; the printed table gives 385 W TDP for Intel, 400 W for AMD and domestic CPUs, PG25 fluid, 40 °C inlet, 1 L/min flow, 10 kPa resistance and G1/4 thread, with listings for Intel LGA 7529, 4677 and 4189 and AMD SP5 and SP3",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1448683445528715264.html"
+        },
+        {
+          "name": "Open Rack V3 liquid-cooling-ready rack",
+          "note": "An ORV3-RACK-44OU open rack with 44OU of mounting space (2112 mm), a 21-inch inner width, 1200 mm depth, a 48 V bus bar rated at 30 kW and reserved space for a CDU and liquid piping; the page calls it OCP-certified to the Open Rack V3 base spec without showing a certificate",
+          "source": "https://www.lianliwork.com/products-detail/c-_detailId%3D1546849611147870208.html"
+        },
+        {
+          "name": "Liquid-cooled containerized data centers",
+          "note": "Containerized data centers that the company builds around its own CDUs and racks and assembles and tests at its Shenzhen factory before shipment; its guide of 20 May 2026 describes a Taiwan customer's container and puts the factory at 12,000 m² making cold plates, CDUs, liquid-cooled cabinets, containers, dry coolers and cooling towers",
+          "source": "https://www.lianliwork.com/liquid-cooled-container-factory-assembly-test"
+        }
+      ],
+      "facts": [
+        {
+          "year": "2026",
+          "text": "On 26 November 2026 the company published an overview of four anonymised ODM projects: a 3 MW direct-to-chip cooling project in Xinjiang whose first phase covers 128 NVIDIA H200 servers, a 500 kW IT-load GB200 NVL2 room in Shenzhen supplied with cold plates, NVL2 manifolds and a room-level CDU, an air-freight CDU for an overseas mining customer, and a container data center assembled and tested at the factory. No customer is named.",
+          "source": "https://www.lianliwork.com/liquid-cooling-odm-project-cases"
+        },
+        {
+          "year": "2026",
+          "text": "On 24 November 2026 the company announced its stand at the CDCE 2026 data center exhibition in Shanghai, held 3 to 5 December 2026, where it said it would show liquid-cooled server racks with blind-mate manifolds and leak protection together with its other liquid cooling equipment for AI data centers.",
+          "source": "https://www.lianliwork.com/cdce-2026-lianli-ai-data-center-liquid-cooling-solutions"
+        },
+        {
+          "year": "2026",
+          "text": "On 11 September 2026 a Chinese utility model for a coolant distribution device, applied for on 10 October 2025, was granted to the Shenzhen company (CN224743868U). The abstract describes the layout of a heat exchanger, filters, pumps, control and make-up components inside one housing. A second utility model, for an immersion oil-cooling tank, was granted on 21 July 2026 (CN224536464U).",
+          "source": "https://patents.google.com/patent/CN224743868U/en"
+        },
+        {
+          "year": "2026",
+          "text": "On 20 May 2026 the company reported that it had fully assembled and tested a Taiwan customer's containerized data center at its Shenzhen factory before shipment, and described the 12,000 m² factory as making cold plates, coolant distribution units, liquid-cooled cabinets, containers, dry coolers and cooling towers.",
+          "source": "https://www.lianliwork.com/liquid-cooled-container-factory-assembly-test"
+        },
+        {
+          "year": "2026",
+          "text": "On 16 January 2026 the company said it had taken part in the 4th Data Center Liquid Cooling and AI Thermal Management Supply Chain Conference in Shenzhen, presenting its liquid cooling solutions for AI data centers.",
+          "source": "https://www.lianliwork.com/news/4th-data-center-liquid-cooling-summit-has-concluded"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Lianli the same company as Lian Li, the Taiwanese PC case maker?",
+          "a": "No. This entry is Shenzhen Lianli Liquid Cooling Equipment Technology Co., Ltd., a liquid-cooling manufacturer registered in Longgang, Shenzhen, whose registry record lists a Shenzhen consulting firm, a Shenzhen-listed company and two individuals as its shareholders. Some of its English pages spell the name \"Lian Li\" in body copy, which is why the directory adds \"(Shenzhen)\" to the name."
+        },
+        {
+          "q": "What CDU range does Lianli publish?",
+          "a": "Its product pages list in-row liquid-to-liquid CDUs of 500 to 2000 kW (DC-04), in-rack liquid-to-liquid CDUs of 65 and 130 kW (DC-05), liquid-to-air in-rack CDUs of 6 to 18 kW and a 130 kW in-row liquid-to-air unit. Flow, temperature, dimension and filtration figures are printed in tables on the pages. No pump or heat-exchanger performance curve was found in the text of these pages."
+        },
+        {
+          "q": "When was Lianli founded, and how does that match the registry?",
+          "a": "Its company profile says the brand was established in Dongguan in 2014 making blockchain equipment, that the company was set up in 2017 and that it turned to liquid cooling in 2021. The Chinese business registry records the related Dongguan entity from 7 August 2017 and the present Shenzhen legal entity from 29 September 2021, registered under the earlier name Shenzhen Hongbiao Technology and carrying its present name since May 2025."
+        },
+        {
+          "q": "Which certifications does Lianli hold?",
+          "a": "Its about page lists ISO 9001, CE, UL, RoHS and CCS certificates and says all products carry CE, UL, FCC and RoHS; the in-rack CDU pages describe the units as UL listed and CE compliant. The certificates are shown as images, and the page text carries no certificate number or scope, so none could be read from the site."
+        },
+        {
+          "q": "Are Lianli cold plates qualified by NVIDIA or OCP?",
+          "a": "No such qualification is shown. The cold plate pages describe plates for NVIDIA H100, H200, GB200 and GB300 NVL72, AMD Instinct, MetaX and Huawei Ascend GPUs and for Intel and AMD CPU sockets, with printed TDP, flow and pressure figures; compatibility is the company's own statement. The open rack page calls the ORV3-RACK-44OU \"OCP-certified\" without showing a certificate."
+        },
+        {
+          "q": "Does Lianli publish customer references?",
+          "a": "Only anonymised ones. Its November 2026 ODM overview describes four projects by type and region, a 3 MW H200 cluster in Xinjiang, a GB200 NVL2 room in Shenzhen, an air-freight CDU for an overseas mining customer and a container for a customer in Taiwan, without naming any customer."
         }
       ]
     }
