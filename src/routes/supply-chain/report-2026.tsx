@@ -52,6 +52,17 @@ const bySize = [...report.segments].sort((x, y) => y.companies - x.companies)
 const micro = segments.find(x => x.id === 'micro-dc')
 const microCount = micro?.companies.length ?? 0
 const microShare = Math.round((microCount / s.companies) * 1000) / 10
+// Micro DC is thin, not the thinnest: chips, standards bodies and a few nine-company segments
+// hold fewer companies, so the page names them rather than calling it the smallest.
+const segmentCount = (id: string) => report.segments.find(x => x.id === id)?.companies ?? 0
+const thinner = [...report.segments].filter(x => x.companies < microCount).sort((x, y) => x.companies - y.companies)
+const tied = report.segments.filter(x => x.companies === microCount && x.id !== 'micro-dc')
+const joined = (labels: string[]) => (labels.length <= 1 ? labels[0] : `${labels.slice(0, -1).join(', ')} and ${labels[labels.length - 1]}`)
+const thinnerText = [...new Set(thinner.map(x => x.companies))].map(n => {
+  const labels = thinner.filter(x => x.companies === n).map(x => lowerFirst(shortLabel(x.id)))
+  return `${joined(labels)} (${n}${labels.length > 1 ? ' each' : ''})`
+})
+const nextUp = [...report.segments].filter(x => x.companies > microCount).sort((x, y) => x.companies - y.companies)[0]
 const early = a.decades.filter(x => x.label < '1990s').reduce((n, x) => n + x.companies, 0)
 const y2324 = d ? d.byYear.filter(y => y.year <= 2024).reduce((n, y) => n + y.events, 0) : 0
 const y2526 = d ? d.byYear.filter(y => y.year >= 2025).reduce((n, y) => n + y.events, 0) : 0
@@ -350,15 +361,21 @@ function ReportPage() {
 
       <h2>The thin end</h2>
       <p>
-        The smallest segment is micro data centers: {microCount} companies ({pctText(microShare)} of all companies),
-        against {bySize.find(x => x.id === 'cdus')?.companies} in CDUs and {bySize.find(x => x.id === 'cold-plates')?.companies} in cold
-        plates. They are{' '}
+        Micro data centers are one of the thin segments of the chain: {microCount} companies ({pctText(microShare)} of all
+        companies), against {segmentCount('cdus')} in CDUs and {segmentCount('cold-plates')} in cold plates. They are{' '}
         {(micro?.companies ?? []).map((c, i, arr) => {
           const slug = profileSlugFor(c.name)
           const name = slug ? <a key={c.name} href={`/supply-chain/${slug}`}>{c.name}</a> : <span key={c.name}>{c.name}</span>
           return i === arr.length - 1 && arr.length > 1 ? <Fragment key={`${c.name}-and`}> and {name}</Fragment> : <Fragment key={`${c.name}-sep`}>{i > 0 ? ', ' : ''}{name}</Fragment>
         })}.
       </p>
+      {thinner.length > 0 && (
+        <p>
+          It is not the smallest: {thinner.length} segment{thinner.length === 1 ? ' is' : 's are'} thinner — {thinnerText.join('; ')} —
+          {tied.length > 0 && <> and {joined(tied.map(x => lowerFirst(shortLabel(x.id))))} {tied.length === 1 ? 'is' : 'are'} the same size ({microCount})</>}
+          {nextUp && <>. The next segment up, {lowerFirst(shortLabel(nextUp.id))}, has {nextUp.companies}</>}.
+        </p>
+      )}
       <p>
         A small supplier base is not the same thing as a product gap, and this report measures neither. What the
         directory does show is where the suppliers are. For what the smallest systems offer in cooling capacity, see
