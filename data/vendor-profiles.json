@@ -161,7 +161,7 @@
       "tagline": "Danish pioneer of warm-water direct-to-chip server cooling — integrated pump-and-cold-plate D2C coolers plus the InRackCDU (up to 80 kW/rack); its data center hardware line is now listed as heritage technology after the 2021 HPC exit.",
       "hq": "Aalborg, Denmark",
       "founded": 1997,
-      "ownership": "Acquired by CQXA Holdings (Singapore) through a 2026 takeover offer; previously listed on Oslo Børs (ASETEK)",
+      "ownership": "Acquired by CQXA Holdings (Singapore) through a 2026 takeover offer; previously listed on Nasdaq Copenhagen (ASETEK)",
       "website": "https://www.asetek.com/",
       "productLines": [
         {
@@ -183,7 +183,7 @@
       "facts": [
         {
           "year": "2026",
-          "text": "CQXA Holdings (Singapore) takeover passed 90% of shares (final result April 14, 2026), triggering compulsory acquisition and planned Oslo Børs delisting",
+          "text": "CQXA Holdings (Singapore) takeover passed 90% of shares (final result April 14, 2026), triggering compulsory acquisition and delisting from Nasdaq Copenhagen (settlement 21 April 2026)",
           "source": "https://ir.asetek.com/files/doc_downloads/2025/11/CQXA-Holdings-Pte-Ltd-announces-the-final-result-in-respect-of-its-takeover-offer-to-the-shareholders-of-Asetek-2026.pdf"
         },
         {
@@ -5157,7 +5157,7 @@
         },
         {
           "year": "2025",
-          "text": "Daikin Applied completed its acquisition of DDC Solutions, announced August 18, 2025. DDC operates as a Daikin Applied subsidiary with its full leadership team remaining in place, adding ultra-high-density cooling cabinets and management software for data centers to Daikin Applied's portfolio.",
+          "text": "On 18 August 2025 Daikin Applied announced it had completed its acquisition of DDC Solutions. DDC operates as a Daikin Applied subsidiary with its full leadership team remaining in place, adding ultra-high-density cooling cabinets and management software for data centers to Daikin Applied's portfolio.",
           "source": "https://ddcsolutions.com/daikin-applied-completes-acquisition-of-ddc-solutions"
         }
       ],
@@ -10167,7 +10167,7 @@
       "tagline": "Future-tech is a UK data-centre engineering consultancy offering M&A, investment, design, construction and operations services. It lists direct chip cooling among its cooling solutions and has delivered M&E designs for direct liquid cooling projects since 2012; in December 2025 it was acquired by the AI infrastructure company Nscale.",
       "hq": "London, United Kingdom",
       "founded": 1990,
-      "ownership": "FUTURE-TECH S.C.I. LIMITED, private limited company; acquisition by Nscale announced 18 December 2025",
+      "ownership": "FUTURE-TECH S.C.I. LIMITED, private limited company; acquisition announced by Nscale on 15 December 2025",
       "website": "https://www.future-tech.co.uk/",
       "productLines": [
         {
@@ -14416,7 +14416,7 @@
       "tagline": "Heat exchanger manufacturer whose data center portfolio spans V-coolers, adiabatic and hybrid drycoolers, SuperXL and Mega-Bay dry cooler units, and gasketed, brazed and all-welded plate heat exchangers for heat rejection and liquid cooling loops.",
       "hq": "NOT_FOUND",
       "founded": "NOT_FOUND",
-      "ownership": "SLB announced an agreement to acquire Kelvion, per an August 2026 SLB newsroom release titled SLB to Acquire Kelvion",
+      "ownership": "SLB announced an agreement to acquire Kelvion on 31 August 2026, with closing expected in the first half of 2027 (SLB newsroom release titled SLB to Acquire Kelvion)",
       "website": "https://www.kelvion.com/",
       "productLines": [
         {
@@ -17767,7 +17767,7 @@
       "tagline": "Hyperscale AI infrastructure operator (also spelled Chindata Group), founded in 2015 and headquartered in Beijing; its AI data center solutions include the X-Cooling system combining air, liquid and hybrid cooling, supporting rack power densities of 8 kW to 150 kW in its 2024 solution and 200 kW and above in its 2025 upgrade.",
       "hq": "Beijing, China",
       "founded": 2015,
-      "ownership": "Acquisition of its China business in 2025 led by Dongyangguang Group (HEC), per the company's timeline",
+      "ownership": "China business sold to a consortium led by Shenzhen HEC (Dongyangguang) Industrial Development: agreement with seller Bain Capital announced 10 September 2025, completed 16 January 2026",
       "website": "https://www.chindatagroup.com/",
       "productLines": [
         {
@@ -17782,6 +17782,11 @@
         }
       ],
       "facts": [
+        {
+          "year": "2026",
+          "text": "On 16 January 2026 Chindata announced the completion of the sale of its entire China business to a consortium led by Shenzhen HEC (Dongyangguang) Industrial Development, agreed with seller Bain Capital on 10 September 2025.",
+          "source": "https://www.chindatagroup.com/media/news/523.html"
+        },
         {
           "year": "2025",
           "text": "In a release dated 24 November 2025, Chindata states its X-Cooling system includes air-cooled, liquid-cooled and hybrid configurations capable of supporting rack power densities of 200 kW and above, with self-developed control systems that dynamically optimise cooling performance based on real-time operating conditions.",

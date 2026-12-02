@@ -209,6 +209,11 @@
           "path": "/supply-chain",
           "title": "Supply chain map",
           "desc": "355 companies, 18 segments — who makes what"
+        },
+        {
+          "path": "/supply-chain/report-2026",
+          "title": "Supply chain report 2026",
+          "desc": "355 companies, 18 segments — who owns them and who bought whom"
         }
       ]
     },

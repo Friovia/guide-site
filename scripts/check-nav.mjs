@@ -70,7 +70,8 @@ const vendorProfiles = JSON.parse(readFileSync(join(ROOT, 'data/vendor-profiles.
 const vendorPaths = new Set(vendorProfiles.profiles.map(p => `/supply-chain/${p.slug}`))
 for (const p of vendorPaths) if (!locs.has(p)) errors.push(`vendor profile missing from sitemap.xml: ${p}`)
 for (const l of locs) {
-  if (l.startsWith('/supply-chain/') && l !== '/supply-chain' && !vendorPaths.has(l)) {
+  // /supply-chain/report-2026 is a static route that lives under the same prefix as the profiles.
+  if (l.startsWith('/supply-chain/') && l !== '/supply-chain' && !routes.has(l) && !vendorPaths.has(l)) {
     errors.push(`sitemap.xml has vendor page without a profile: ${l}`)
   }
 }

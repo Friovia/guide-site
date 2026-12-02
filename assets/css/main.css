@@ -576,3 +576,31 @@ code { font-family: var(--mono); font-size: 13px; }
 .ds-num { font-family: var(--mono); font-weight: 600; font-size: 44px; line-height: 1.1; }
 .ds-num small { font-size: 18px; color: var(--text2); font-weight: 400; }
 .ds-verdict { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; margin-top: 6px; }
+
+/* Data report (/supply-chain/report-2026): figure tiles, bar lists and its tables.
+   Every rule sits under .rp- so nothing here reaches another page. */
+.rp-figures { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 22px 0 6px; }
+.rp-figure { background: var(--bg2); border: 1px solid var(--line); border-left: 3px solid var(--cool); border-radius: var(--r); padding: 16px 18px; }
+.rp-figure b { display: block; font-family: var(--mono); font-size: 27px; line-height: 1.15; font-weight: 600; color: var(--cool); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.rp-figure span { display: block; margin-top: 7px; font-size: 13.5px; line-height: 1.45; color: var(--text2); }
+.rp-bars { display: grid; grid-template-columns: minmax(140px, 275px) 1fr max-content; gap: 7px 12px; align-items: center; font-size: 13.5px; margin: 6px 0 2px; }
+.rp-bars .rp-label { color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rp-bars .rp-track { display: block; height: 15px; background: var(--panel2); border-radius: 3px; overflow: hidden; }
+.rp-bars .rp-fill { display: block; height: 100%; background: var(--cool); opacity: 0.72; }
+.rp-bars .rp-fill.heat { background: var(--heat); opacity: 0.78; }
+.rp-bars .rp-value { font-family: var(--mono); font-size: 12px; color: var(--text2); text-align: left; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rp-table th, .rp-table td { font-size: 13px; }
+/* The six-column deals table scrolls inside its own box on narrow screens instead of widening the page. */
+.rp-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rp-scroll.rp-wide table { min-width: 620px; }
+.rp-scroll-hint { display: none; }
+.rp-table .rp-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp-sum { cursor: pointer; font-weight: 600; font-size: 15px; margin: 10px 0; }
+.rp-cite { font-size: 13px; line-height: 1.75; }
+@media (max-width: 720px) {
+  .rp-scroll-hint { display: inline; }
+}
+@media (max-width: 640px) {
+  .rp-bars { grid-template-columns: minmax(96px, 38%) 1fr max-content; }
+  .rp-bars .rp-value { font-size: 10.5px; }
+}

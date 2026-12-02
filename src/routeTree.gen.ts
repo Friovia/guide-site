@@ -56,6 +56,7 @@ import { Route as PlaygroundRackBuilderRouteImport } from './routes/playground/r
 import { Route as PlaygroundRoomLoadRouteImport } from './routes/playground/room-load'
 import { Route as SupplyChainIndexRouteImport } from './routes/supply-chain/index'
 import { Route as SupplyChainSlugRouteImport } from './routes/supply-chain/$slug'
+import { Route as SupplyChainReport2026RouteImport } from './routes/supply-chain/report-2026'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -296,6 +297,11 @@ const SupplyChainSlugRoute = SupplyChainSlugRouteImport.update({
   path: '/supply-chain/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SupplyChainReport2026Route = SupplyChainReport2026RouteImport.update({
+  id: '/supply-chain/report-2026',
+  path: '/supply-chain/report-2026',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -341,6 +347,7 @@ export interface FileRoutesByFullPath {
   '/playground/rack-builder': typeof PlaygroundRackBuilderRoute
   '/playground/room-load': typeof PlaygroundRoomLoadRoute
   '/supply-chain/$slug': typeof SupplyChainSlugRoute
+  '/supply-chain/report-2026': typeof SupplyChainReport2026Route
   '/ar/': typeof ArIndexRoute
   '/es/': typeof EsIndexRoute
   '/playground/': typeof PlaygroundIndexRoute
@@ -390,6 +397,7 @@ export interface FileRoutesByTo {
   '/playground/rack-builder': typeof PlaygroundRackBuilderRoute
   '/playground/room-load': typeof PlaygroundRoomLoadRoute
   '/supply-chain/$slug': typeof SupplyChainSlugRoute
+  '/supply-chain/report-2026': typeof SupplyChainReport2026Route
   '/ar': typeof ArIndexRoute
   '/es': typeof EsIndexRoute
   '/playground': typeof PlaygroundIndexRoute
@@ -440,6 +448,7 @@ export interface FileRoutesById {
   '/playground/rack-builder': typeof PlaygroundRackBuilderRoute
   '/playground/room-load': typeof PlaygroundRoomLoadRoute
   '/supply-chain/$slug': typeof SupplyChainSlugRoute
+  '/supply-chain/report-2026': typeof SupplyChainReport2026Route
   '/ar/': typeof ArIndexRoute
   '/es/': typeof EsIndexRoute
   '/playground/': typeof PlaygroundIndexRoute
@@ -491,6 +500,7 @@ export interface FileRouteTypes {
     | '/playground/rack-builder'
     | '/playground/room-load'
     | '/supply-chain/$slug'
+    | '/supply-chain/report-2026'
     | '/ar/'
     | '/es/'
     | '/playground/'
@@ -540,6 +550,7 @@ export interface FileRouteTypes {
     | '/playground/rack-builder'
     | '/playground/room-load'
     | '/supply-chain/$slug'
+    | '/supply-chain/report-2026'
     | '/ar'
     | '/es'
     | '/playground'
@@ -589,6 +600,7 @@ export interface FileRouteTypes {
     | '/playground/rack-builder'
     | '/playground/room-load'
     | '/supply-chain/$slug'
+    | '/supply-chain/report-2026'
     | '/ar/'
     | '/es/'
     | '/playground/'
@@ -639,6 +651,7 @@ export interface RootRouteChildren {
   PlaygroundRackBuilderRoute: typeof PlaygroundRackBuilderRoute
   PlaygroundRoomLoadRoute: typeof PlaygroundRoomLoadRoute
   SupplyChainSlugRoute: typeof SupplyChainSlugRoute
+  SupplyChainReport2026Route: typeof SupplyChainReport2026Route
   ArIndexRoute: typeof ArIndexRoute
   EsIndexRoute: typeof EsIndexRoute
   PlaygroundIndexRoute: typeof PlaygroundIndexRoute
@@ -976,6 +989,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SupplyChainSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/supply-chain/report-2026': {
+      id: '/supply-chain/report-2026'
+      path: '/supply-chain/report-2026'
+      fullPath: '/supply-chain/report-2026'
+      preLoaderRoute: typeof SupplyChainReport2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1023,6 +1043,7 @@ const rootRouteChildren: RootRouteChildren = {
   PlaygroundRackBuilderRoute: PlaygroundRackBuilderRoute,
   PlaygroundRoomLoadRoute: PlaygroundRoomLoadRoute,
   SupplyChainSlugRoute: SupplyChainSlugRoute,
+  SupplyChainReport2026Route: SupplyChainReport2026Route,
   ArIndexRoute: ArIndexRoute,
   EsIndexRoute: EsIndexRoute,
   PlaygroundIndexRoute: PlaygroundIndexRoute,

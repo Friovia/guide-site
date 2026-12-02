@@ -13,6 +13,7 @@ Radar:
 
 - [Industry radar](https://liquidcoolingguide.com/news): dated items across technology, products, investment and standards — every entry links to its source — plus the curated milestone timeline (STULZ×CoolIT 2017, ASHRAE W-classes 2019, 3M PFAS exit 2022-2025, GB200-era racks and ORv3 2024, SS 726:2026).
 - [State of liquid cooling 2026](https://liquidcoolingguide.com/state-of-liquid-cooling-2026): the annual digest — direct-to-chip default above 30 kW, PG25 wins the fluid question, standards consolidated, tropics become the main event, and the 20-50 kW turnkey gap persists.
+- [Supply chain report 2026](https://liquidcoolingguide.com/supply-chain/report-2026): a dated, reproducible count of the data center liquid cooling supply chain — 355 companies across 18 segments, where they are headquartered, who owns them (123 listed, 44 owned by listed groups) and 29 ownership changes of 2023-2026, each traced to an official source.
 
 Basics:
 
