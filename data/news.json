@@ -1,24 +1,23 @@
 {
   "note": "Industry radar data layer. Facts policy applies here too: every item links to a source; nothing is invented. items[] = dated news events; milestones[] = the curated industry timeline (high GEO value, feed-agnostic). The fetch-news pipeline (scripts/fetch-news.mjs) merges automated items in and preserves pinned/manual entries.",
   "curated": false,
-  "last_fetched": "2026-12-05",
+  "last_fetched": "2026-12-06",
   "items": [
     {
       "date": "2026-12-05",
-      "title": "Cooling the AI Servers... Korean and Chinese Home Appliance Giants Clash Over Liquid Cooling 'CDUs' [Into the Issue]",
-      "source": "머니투데이",
+      "title": "Korean and Chinese appliance makers compete in liquid cooling market for AI servers [Into the Issue]",
+      "source": "Bing News",
       "url": "https://www.mt.co.kr/en/industry/2026/12/05/2026120414244111727",
       "channel": "technology",
-      "note": ""
+      "note": "Images of core HVAC products from Flex Group, Samsung Electronics' heating, ventilation and air conditioning subsidiary (clockwise from top left): AHU, FWU, CDU, CRAH / Courtesy of"
     },
     {
       "date": "2026-12-05",
-      "title": "Samsung Electronics in final talks to acquire data center cooling firm Modexus",
-      "source": "Chosunbiz",
-      "url": "https://biz.chosun.com/en/en-industry/2026/12/05/UL7DRWL6DJFN7HB3YBCIMFYYKQ/",
-      "channel": "investment",
-      "note": "",
-      "image": "https://www.asiabusinessoutlook.com/uploaded_images/newstransfer/kpwocsvggfg.jpg"
+      "title": "One Minute Matters [Video]: Are Data Centers Overlooking The Legal Risks Of Liquid Cooling? (With Rick Darke)",
+      "source": "Legal 500",
+      "url": "https://www.legal500.com/intelligence/united-states/real-estate-and-construction/one-minute-matters-video-are-data-centers-overlooking-the-legal-risks-of-liquid-cooling-with-rick-darke",
+      "channel": "technology",
+      "note": ""
     },
     {
       "date": "2026-12-04",
@@ -26,23 +25,25 @@
       "source": "Panasonic Newsroom Global",
       "url": "https://news.panasonic.com/global/stories/19208",
       "channel": "product",
-      "note": ""
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Veolia partners with Schneider Electric on data center cooling services - Waste Today -",
-      "source": "Google News",
-      "url": "https://www.wastetodaymagazine.com/news/veolia-partners-with-schneider-electric-on-data-center-cooling-services/",
-      "channel": "technology",
-      "note": ""
+      "note": "",
+      "image": "https://news.panasonic.com/uploads/tmg_block_page/ogp_image/19208/cdu-hvac-cc-main.jpg"
     },
     {
       "date": "2026-12-04",
       "title": "Best Technology Expands Passivation Systems into Data Center Liquid Cooling",
-      "source": "IndyStar",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHN4ZGxkOFNnQjBBNzhYaXMzbXRodHpraGxvdzNZc29CT25tREY1YlFkM2pWQ0tFcHVQbUhva2pmdEIweFRadFVpR2lsR29RTjhHNk5kNzVlNjU5UGxfWnFOMm9kM3Zjd01BbVI5M2dVM1lKVThQWUw5UVNCb0xVU3R1T3VfV0IwTjFLdVhzcHlhNnlzczZHWE52cUR1VFZEczhMeFRmV1ljZUp5em42bGw2Q3o3STROSUNyMmp0ODN3VHJwZV9v?oc=5",
+      "source": "Bing News",
+      "url": "https://www.oklahoman.com/press-release/story/264493/best-technology-expands-passivation-systems-into-data-center-liquid-cooling/",
       "channel": "product",
-      "note": ""
+      "note": "Custom manual and automated passivation systems support corrosion resistance in stainless steel piping and manifolds ..."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Veolia partners with Schneider Electric on data center cooling services",
+      "source": "Recycling Today",
+      "url": "https://www.recyclingtoday.com/news/veolia-partners-with-schneider-electric-on-data-center-cooling-services/",
+      "channel": "technology",
+      "note": "",
+      "image": "https://www.wastetodaymagazine.com/fileuploads/image/2026/12/04/adobe-stock-data-center-cooling-by-cantarela-web.jpg"
     },
     {
       "date": "2026-12-03",
@@ -54,11 +55,21 @@
     },
     {
       "date": "2026-12-03",
+      "title": "Evonik’s VISCOBASE 11-263 passes immersion cooling qualification with MIDAS",
+      "source": "Indian Chemical News",
+      "url": "https://www.indianchemicalnews.com/general/evoniks-viscobase-11-263-passes-immersion-cooling-qualification-with-midas-32889",
+      "channel": "product",
+      "note": "",
+      "image": "https://www.indianchemicalnews.com/public/uploads/article/Evonik_MIDAS.jpg"
+    },
+    {
+      "date": "2026-12-03",
       "title": "Why AI Data Centres Are Moving to Liquid Cooling",
       "source": "Tech Guide",
       "url": "https://www.techguide.com.au/news/computers-news/why-ai-data-centres-are-moving-to-liquid-cooling/",
       "channel": "technology",
-      "note": ""
+      "note": "",
+      "image": "https://www.techguide.com.au/wp-content/uploads/2026/12/ismail-enes-ayhan-lVZjvw-u9V8-unsplash.jpeg"
     },
     {
       "date": "2026-12-03",
@@ -71,11 +82,20 @@
     },
     {
       "date": "2026-12-03",
+      "title": "Running the AI Data Center: A CIO Playbook",
+      "source": "Bing News",
+      "url": "https://www.electronicdesign.com/technologies/embedded/machine-learning/article/55423089/supermicro-running-the-ai-data-center-a-cio-playbook",
+      "channel": "investment",
+      "note": "As AI workloads grow more demanding, CIOs are rethinking data center strategy around three urgent priorities: liquid cooling, operational cost reduction, and long-term ..."
+    },
+    {
+      "date": "2026-12-03",
       "title": "Future-Proof Your Computing Infrastructure with Ruggedized Liquid Immersion Cooling",
       "source": "Defense News",
       "url": "https://www.defensenews.com/native/leonardo-drs/future-proof-your-computing-infrastructure-with-ruggedized-liquid-immersion-cooling/",
       "channel": "product",
-      "note": ""
+      "note": "",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/11/AdobeStock_491718238.jpeg"
     },
     {
       "date": "2026-12-03",
@@ -83,33 +103,8 @@
       "source": "Refindustry",
       "url": "https://refindustry.com/news/stulz-launches-cybercool-cdu-for-ai-data-center-liquid-cooling/",
       "channel": "product",
-      "note": ""
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Mitsubishi Chemical backs ZutaCore's Series C for AI data center cooling",
-      "source": "Dealroom",
-      "url": "https://app.dealroom.co/news/note/mitsubishi-chemical-backs-zutacore-s-series-c-for-ai-data-center-cooling",
-      "channel": "investment",
-      "note": ""
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Data center liquid cooling is forecast to grow ...",
-      "source": "Pluang",
-      "url": "https://pluang.com/en/news-feed/pasar-pendingin-cair-pusat-data-tumbuh-didorong-ai",
-      "channel": "technology",
       "note": "",
-      "image": "https://image-cdn.pluang.com/web/news-cards/v2/GSS/f8306947cfaab6ff272f31a62c514be4e4c4e17c0488b8369af727b8ec9b742d-en.webp"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Cooling Distribution Unit Market to Reach USD 6.08 Billion",
-      "source": "openPR.com",
-      "url": "https://www.openpr.com/news/4705830/cooling-distribution-unit-market-to-reach-usd-6-08-billion",
-      "channel": "technology",
-      "note": "",
-      "image": "https://cdn.open-pr.com/L/c/Lc02643113_g.jpg"
+      "image": "https://refindustry.com/wp-content/uploads/2026/12/STULZ-launches-CyberCool-CDU-for-AI-data-center-liquid-cooling.jpg"
     },
     {
       "date": "2026-12-02",
@@ -122,20 +117,38 @@
     },
     {
       "date": "2026-12-02",
+      "title": "Cooling Distribution Unit Market to Reach USD 6.08 Billion",
+      "source": "openPR.com",
+      "url": "https://www.openpr.com/news/4705830/cooling-distribution-unit-market-to-reach-usd-6-08-billion",
+      "channel": "technology",
+      "note": "",
+      "image": "https://cdn.open-pr.com/L/c/Lc02643113_g.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Data center liquid cooling is forecast to grow ...",
+      "source": "Pluang",
+      "url": "https://pluang.com/en/news-feed/pasar-pendingin-cair-pusat-data-tumbuh-didorong-ai",
+      "channel": "technology",
+      "note": "",
+      "image": "https://image-cdn.pluang.com/web/news-cards/v2/GSS/f8306947cfaab6ff272f31a62c514be4e4c4e17c0488b8369af727b8ec9b742d-en.webp"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Mitsubishi Chemical backs ZutaCore's Series C for AI data center cooling",
+      "source": "Dealroom",
+      "url": "https://app.dealroom.co/news/note/mitsubishi-chemical-backs-zutacore-s-series-c-for-ai-data-center-cooling",
+      "channel": "investment",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
       "title": "Data Center Cooling Market Forecast (2026–2036)",
       "source": "Future Market Insights",
       "url": "https://www.futuremarketinsights.com/reports/data-center-cooling-market",
       "channel": "technology",
       "note": "",
       "image": "https://www.futuremarketinsights.com/report-images/image/data-center-cooling-market-snapshot-2026-2036-fmi.webp"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Evonik’s VISCOBASE 11-263 passes immersion cooling qualification with MIDAS",
-      "source": "Indian Chemical News",
-      "url": "https://www.indianchemicalnews.com/general/lite/evoniks-viscobase-11-263-passes-immersion-cooling-qualification-with-midas-32889",
-      "channel": "product",
-      "note": ""
     },
     {
       "date": "2026-12-02",
@@ -152,7 +165,8 @@
       "source": "Data Centre Solutions",
       "url": "https://datacentre.solutions/index.php/blogs/25005-schneider-electric-on-how-liquid-cooling-and-ai-are-reshaping-data-centre-design",
       "channel": "technology",
-      "note": ""
+      "note": "",
+      "image": "https://r2.digitalinfrastructure.news/og/article/01M8VR299CYR4AFQQ49MFW18N9.jpg"
     },
     {
       "date": "2026-12-02",
@@ -165,38 +179,12 @@
     },
     {
       "date": "2026-12-01",
-      "title": "World Liquid Cooling Pumps - Market Analysis, Forecast, Size, Trends and Insights",
-      "source": "IndexBox",
-      "url": "https://www.indexbox.io/blog/liquid-cooling-pumps-market-to-accelerate-through-2035-as-ai-data-center-thermal-demands-reshape-procurement/",
+      "title": "Aeroflex Industries completes expansion for 15,000 liquid cooling units yearly",
+      "source": "scanx.trade",
+      "url": "https://scanx.trade/stock-market-news/companies/aeroflex-industries-completes-expansion-15-000-liquid-cooling-units/57651984",
       "channel": "technology",
       "note": "",
-      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-liquid-cooling-pumps-market-analysis-forecast-size-trends-and-insights-1796169087.webp"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Schneider, Veolia Team Up on Liquid-Cooled Data Centers",
-      "source": "Wisevoter",
-      "url": "https://wisevoter.com/world/2026/12/01/schneider-veolia-liquid-cooled-data-center-partnership",
-      "channel": "technology",
-      "note": "",
-      "image": "https://images.highwise.com/stories/463697-1796125095049.jpg"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Data Center Immersion Cooling Market to Reach USD 8.1 Billion by 2032, Says Stratview Research",
-      "source": "openPR.com",
-      "url": "https://www.openpr.com/news/4704539/data-center-immersion-cooling-market-to-reach-usd-8-1-billion",
-      "channel": "technology",
-      "note": ""
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Mitsubishi Electric and Taikisha Partner on Two-Phase Cooling for AI Data Centers",
-      "source": "https://megaproject.com/",
-      "url": "https://megaproject.com/news/HVAC/mitsubishi-electric-and-taikisha-partner-on-two-phase-cooling-for-ai-data-centers",
-      "channel": "technology",
-      "note": "",
-      "image": "https://d.jp.ibtimes.com/en/full/1007349/mitsubishi-electric-taikisha-team-ai-data-center-cooling.jpg"
+      "image": "https://news-images.dhan.co/aeroflex-industries-completes-expansion-15-000-liquid-cooling-units.jpg"
     },
     {
       "date": "2026-12-01",
@@ -209,12 +197,29 @@
     },
     {
       "date": "2026-12-01",
-      "title": "Aeroflex Industries completes expansion for 15,000 liquid cooling units yearly",
-      "source": "scanx.trade",
-      "url": "https://scanx.trade/stock-market-news/companies/aeroflex-industries-completes-expansion-15-000-liquid-cooling-units/57651984",
+      "title": "Mitsubishi Electric and Taikisha Partner on Two-Phase Cooling for AI Data Centers",
+      "source": "https://megaproject.com/",
+      "url": "https://megaproject.com/news/HVAC/mitsubishi-electric-and-taikisha-partner-on-two-phase-cooling-for-ai-data-centers",
       "channel": "technology",
       "note": "",
-      "image": "https://news-images.dhan.co/aeroflex-industries-completes-expansion-15-000-liquid-cooling-units.jpg"
+      "image": "https://d.jp.ibtimes.com/en/full/1007349/mitsubishi-electric-taikisha-team-ai-data-center-cooling.jpg"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Data Center Immersion Cooling Market to Reach USD 8.1 Billion by 2032, Says Stratview Research",
+      "source": "openPR.com",
+      "url": "https://www.openpr.com/news/4704539/data-center-immersion-cooling-market-to-reach-usd-8-1-billion",
+      "channel": "technology",
+      "note": ""
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Schneider, Veolia Team Up on Liquid-Cooled Data Centers",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/01/schneider-veolia-liquid-cooled-data-center-partnership",
+      "channel": "technology",
+      "note": "",
+      "image": "https://images.highwise.com/stories/463697-1796125095049.jpg"
     },
     {
       "date": "2026-12-01",
@@ -227,21 +232,30 @@
     },
     {
       "date": "2026-12-01",
-      "title": "Schneider Electric and Veolia Announce Partnership to Advance Lifecycle Services for Data Center Liquid Cooling",
-      "source": "veolia.com",
-      "url": "https://www.veolia.com/en/our-media/news/schneider-electric-and-veolia-partnership-services-data-center-liquid-cooling",
-      "channel": "product",
-      "note": "",
-      "image": "https://www.coolingpost.com/wp-content/uploads/2026/12/214267095_l.jpg"
-    },
-    {
-      "date": "2026-12-01",
       "title": "AI Data Center Liquid Cooling Market Size, Forecasts Report 2026-2035",
       "source": "Global Market Insights Inc.",
       "url": "https://www.gminsights.com/industry-analysis/ai-data-center-liquid-cooling-market",
       "channel": "technology",
       "note": "",
       "image": "https://cdn.gminsights.com/cdn-cgi/image/fit=scale-down,format=webp,quality=60,width=1200/image/rd/semiconductors-and-electronics/ai-data-center-liquid-cooling-market-size-by-component-2025-and-2035-usd-billion.webp"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "LG Electronics AI Data Center Cooling: 1.5 MW Lab",
+      "source": "shattered.io",
+      "url": "https://shattered.io/lg-electronics-ai-data-center-cooling-lab-1-5-mw-changwon-dec-1/",
+      "channel": "technology",
+      "note": "",
+      "image": "https://www.asiabusinessoutlook.com/uploaded_images/newstransfer/kpwocsvggfg.jpg"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "World Liquid Cooling Pumps - Market Analysis, Forecast, Size, Trends and Insights",
+      "source": "IndexBox",
+      "url": "https://www.indexbox.io/blog/liquid-cooling-pumps-market-to-accelerate-through-2035-as-ai-data-center-thermal-demands-reshape-procurement/",
+      "channel": "technology",
+      "note": "",
+      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-liquid-cooling-pumps-market-analysis-forecast-size-trends-and-insights-1796169087.webp"
     },
     {
       "date": "2026-11-30",
@@ -253,21 +267,21 @@
     },
     {
       "date": "2026-11-29",
-      "title": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/be4bcc7a-5e62-454d-8aa1-4686d21fb021",
-      "channel": "technology",
-      "note": "",
-      "image": "https://img.biggo.com/DWlkgiWjMNuyHOb7Tq8S_yDsCflsGhNkoepXJrQI4r4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2JlNGJjYzdhLTVlNjItNDU0ZC04YWExLTQ2ODZkMjFmYjAyMV8xNzk1OTk1NjM5X2RlZmF1bHQuanBn.jpg"
-    },
-    {
-      "date": "2026-11-29",
       "title": "Midea Presents HVAC and Data Center Cooling Solutions for Extreme Heat",
       "source": "Refindustry",
       "url": "https://refindustry.com/news/midea-presents-hvac-and-data-center-cooling-solutions-for-extreme-heat/",
       "channel": "technology",
       "note": "",
       "image": "https://refindustry.com/wp-content/uploads/2026/11/Midea-Presents-HVAC-and-Data-Center-Cooling-Solutions-for-Extreme-Heat.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/be4bcc7a-5e62-454d-8aa1-4686d21fb021",
+      "channel": "technology",
+      "note": "",
+      "image": "https://img.biggo.com/DWlkgiWjMNuyHOb7Tq8S_yDsCflsGhNkoepXJrQI4r4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2JlNGJjYzdhLTVlNjItNDU0ZC04YWExLTQ2ODZkMjFmYjAyMV8xNzk1OTk1NjM5X2RlZmF1bHQuanBn.jpg"
     },
     {
       "date": "2026-11-29",
@@ -295,12 +309,20 @@
     },
     {
       "date": "2026-11-27",
-      "title": "AI, Olchini (Schneider Electric): \"Liquid more effective than air in data center cooling\"",
-      "source": "jiji press",
-      "url": "https://jen.jiji.com/partners/adnkronos/20261127KRONOS-202611121735583146_eng/",
+      "title": "Mitsubishi signs two-phase liquid cooling agreement",
+      "source": "Cooling Post",
+      "url": "https://www.coolingpost.com/world-news/mitsubishi-signs-two-phase-liquid-cooling-agreement/",
       "channel": "technology",
       "note": "",
-      "image": "https://jen.jiji.com/wp-content/uploads/jiji/manual/2026/11/13133706/ogp-1200x630-1.jpg"
+      "image": "https://www.coolingpost.com/wp-content/uploads/2026/11/Mitsubishi-Taikisha.jpg"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Nvidia 45C Chip Target Challenges Data Center Cooling Systems",
+      "source": "Demokratis.co.id",
+      "url": "https://demokratis.co.id/en/nvidia-45c-data-center-cooling",
+      "channel": "technology",
+      "note": ""
     },
     {
       "date": "2026-11-27",
@@ -313,20 +335,12 @@
     },
     {
       "date": "2026-11-27",
-      "title": "Nvidia 45C Chip Target Challenges Data Center Cooling Systems",
-      "source": "Demokratis.co.id",
-      "url": "https://demokratis.co.id/en/nvidia-45c-data-center-cooling",
-      "channel": "technology",
-      "note": ""
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Mitsubishi signs two-phase liquid cooling agreement",
-      "source": "Cooling Post",
-      "url": "https://www.coolingpost.com/world-news/mitsubishi-signs-two-phase-liquid-cooling-agreement/",
+      "title": "AI, Olchini (Schneider Electric): \"Liquid more effective than air in data center cooling\"",
+      "source": "jiji press",
+      "url": "https://jen.jiji.com/partners/adnkronos/20261127KRONOS-202611121735583146_eng/",
       "channel": "technology",
       "note": "",
-      "image": "https://www.coolingpost.com/wp-content/uploads/2026/11/Mitsubishi-Taikisha.jpg"
+      "image": "https://jen.jiji.com/wp-content/uploads/jiji/manual/2026/11/13133706/ogp-1200x630-1.jpg"
     },
     {
       "date": "2026-11-27",
@@ -348,74 +362,12 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Direct-to-chip cooling leads for AI data centres",
-      "source": "ET Datacenters",
-      "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/direct-to-chip-cooling-leads-for-ai-data-centres/136178165",
-      "channel": "technology",
-      "note": "",
-      "image": "https://etimg.etb2bimg.com/thumb/msid-136178165,imgsize-541184,width-1200,height=627,overlay-etdatacenters,resizemode-75/news/energy-cooling-sustainability/direct-to-chip-cooling-leads-for-ai-data-centres.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Nvidia backs startup developing chiller-free data center cooling system",
-      "source": "DCD",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-backs-startup-developing-chiller-free-data-center-cooling-system/",
-      "channel": "investment",
-      "note": "Y Combinator venture Madrone secures $500k seed funding",
-      "image": "https://media.datacenterdynamics.com/media/images/munters_chillers.2e16d0ba.fill-750x500.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Liquid-Cooled Motherboard Assemblies Market To 2035: Data Center Thermal Density Drives Growth",
-      "source": "News and Statistics",
-      "url": "https://www.indexbox.io/blog/liquid-cooled-motherboard-assemblies-market-forecast-to-2035-growth-accelerates-as-data-center-thermal-density-rises/",
-      "channel": "technology",
-      "note": "",
-      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-liquid-cooled-motherboard-assemblies-market-analysis-forecast-size-trends-and-insights-1795703181.webp"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Data Center Liquid Cooling Valves Market Trends, AI Data Center",
-      "source": "openPR.com",
-      "url": "https://www.openpr.com/news/4701129/data-center-liquid-cooling-valves-market-trends-ai-data-center",
-      "channel": "technology",
-      "note": "",
-      "image": "https://cdn.open-pr.com/L/b/Lb26142176_g.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Compal Introduced Rack-Scale Liquid Cooling for NVIDIA Rubin AI Servers",
-      "source": "Refindustry",
-      "url": "https://refindustry.com/news/compal-introduced-rack-scale-liquid-cooling-for-nvidia-rubin-ai-servers/",
+      "title": "Nidec expands liquid cooling push as AI demand rises",
+      "source": "DataCenterNews Asia Pacific",
+      "url": "https://datacenternews.asia/story/nidec-expands-liquid-cooling-push-as-ai-demand-rises",
       "channel": "product",
       "note": "",
-      "image": "https://refindustry.com/wp-content/uploads/2026/11/Compal-Introduced-Rack-Scale-Liquid-Cooling-for-NVIDIA-Rubin-AI-Servers.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Nvidia sets 45&#176;C liquid inlet temperature, putting datacenter chillers on notice",
-      "source": "Bing News",
-      "url": "https://cryptobriefing.com/nvidia-45c-liquid-cooling-datacenter-chillers/",
-      "channel": "technology",
-      "note": "Nvidia's Rubin racks accept 45&#176;C coolant, letting data centers swap chillers for dry coolers and potentially cut water use to near zero.",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26063633/library-nvidia-sets-45-c-liquid-inlet-temperature-putting-datace-800x450.jpg"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Direct to Chip Liquid Cooling Market in Canada: Size, Trends and Forecast to 2035",
-      "source": "IndexBox",
-      "url": "https://www.indexbox.io/store/canada-direct-to-chip-liquid-cooling-market-analysis-forecast-size-trends-and-insights/",
-      "channel": "technology",
-      "note": "",
-      "image": "https://www.indexbox.io/landing/img/reports/canada-direct-to-chip-liquid-cooling-market-analysis-forecast-size-trends-and-insights.webp?v=1777696068"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "nVent Electric (NVT) Brings AI Data Center Cooling And Power Systems To SC26",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvent-electric-nvt-brings-ai-171331695.html",
-      "channel": "technology",
-      "note": ""
+      "image": "https://datacenternews.asia/uploads/story/2026/10/13/compatible_nobuyasu-nozawa-thumbnail-story-321270.jpg"
     },
     {
       "date": "2026-11-26",
@@ -428,6 +380,77 @@
     },
     {
       "date": "2026-11-26",
+      "title": "nVent Electric (NVT) Brings AI Data Center Cooling And Power Systems To SC26",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvent-electric-nvt-brings-ai-171331695.html",
+      "channel": "technology",
+      "note": ""
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Direct to Chip Liquid Cooling Market in Canada: Size, Trends and Forecast to 2035",
+      "source": "IndexBox",
+      "url": "https://www.indexbox.io/store/canada-direct-to-chip-liquid-cooling-market-analysis-forecast-size-trends-and-insights/",
+      "channel": "technology",
+      "note": "",
+      "image": "https://www.indexbox.io/landing/img/reports/canada-direct-to-chip-liquid-cooling-market-analysis-forecast-size-trends-and-insights.webp?v=1777696068"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Nvidia sets 45&#176;C liquid inlet temperature, putting datacenter chillers on notice",
+      "source": "Bing News",
+      "url": "https://cryptobriefing.com/nvidia-45c-liquid-cooling-datacenter-chillers/",
+      "channel": "technology",
+      "note": "Nvidia's Rubin racks accept 45&#176;C coolant, letting data centers swap chillers for dry coolers and potentially cut water use to near zero.",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26063633/library-nvidia-sets-45-c-liquid-inlet-temperature-putting-datace-800x450.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Compal Introduced Rack-Scale Liquid Cooling for NVIDIA Rubin AI Servers",
+      "source": "Refindustry",
+      "url": "https://refindustry.com/news/compal-introduced-rack-scale-liquid-cooling-for-nvidia-rubin-ai-servers/",
+      "channel": "product",
+      "note": "",
+      "image": "https://refindustry.com/wp-content/uploads/2026/11/Compal-Introduced-Rack-Scale-Liquid-Cooling-for-NVIDIA-Rubin-AI-Servers.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Data Center Liquid Cooling Valves Market Trends, AI Data Center",
+      "source": "openPR.com",
+      "url": "https://www.openpr.com/news/4701129/data-center-liquid-cooling-valves-market-trends-ai-data-center",
+      "channel": "technology",
+      "note": "",
+      "image": "https://cdn.open-pr.com/L/b/Lb26142176_g.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Liquid-Cooled Motherboard Assemblies Market To 2035: Data Center Thermal Density Drives Growth",
+      "source": "News and Statistics",
+      "url": "https://www.indexbox.io/blog/liquid-cooled-motherboard-assemblies-market-forecast-to-2035-growth-accelerates-as-data-center-thermal-density-rises/",
+      "channel": "technology",
+      "note": "",
+      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-liquid-cooled-motherboard-assemblies-market-analysis-forecast-size-trends-and-insights-1795703181.webp"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Nvidia backs startup developing chiller-free data center cooling system",
+      "source": "DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-backs-startup-developing-chiller-free-data-center-cooling-system/",
+      "channel": "investment",
+      "note": "Y Combinator venture Madrone secures $500k seed funding",
+      "image": "https://media.datacenterdynamics.com/media/images/munters_chillers.2e16d0ba.fill-750x500.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Direct-to-chip cooling leads for AI data centres",
+      "source": "ET Datacenters",
+      "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/direct-to-chip-cooling-leads-for-ai-data-centres/136178165",
+      "channel": "technology",
+      "note": "",
+      "image": "https://etimg.etb2bimg.com/thumb/msid-136178165,imgsize-541184,width-1200,height=627,overlay-etdatacenters,resizemode-75/news/energy-cooling-sustainability/direct-to-chip-cooling-leads-for-ai-data-centres.jpg"
+    },
+    {
+      "date": "2026-11-26",
       "title": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand",
       "source": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/9021020/schneider-electric-industrializes-european-liquid-cooling-manufacturing-capacity-to-underpin-ai-data-center-demand/",
@@ -436,31 +459,13 @@
       "image": "https://business-review.eu/wp-content/uploads/2026/11/Schneider-Electric-Conselve-1.jpg"
     },
     {
-      "date": "2026-11-26",
-      "title": "Nidec expands liquid cooling push as AI demand rises",
-      "source": "DataCenterNews Asia Pacific",
-      "url": "https://datacenternews.asia/story/nidec-expands-liquid-cooling-push-as-ai-demand-rises",
-      "channel": "product",
-      "note": "",
-      "image": "https://datacenternews.asia/uploads/story/2026/10/13/compatible_nobuyasu-nozawa-thumbnail-story-321270.jpg"
-    },
-    {
       "date": "2026-11-25",
-      "title": "Schneider Electric doubles liquid cooling capacity at Italian facility to meet AI demand",
-      "source": "Data Centre Solutions",
-      "url": "https://datacentre.solutions/news/24989-schneider-electric-doubles-liquid-cooling-capacity-at-italian-facility-to-meet-ai-demand",
-      "channel": "technology",
-      "note": "",
-      "image": "https://r2.digitalinfrastructure.news/og/article/01M8955KN24648XZGFGFYW6G3B.jpg"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "AI compute delivery shifts from \"selling racks\" to \"selling cabinets,\" liquid cooling supply chain moves to stake out early positions",
+      "title": "China's Gree, Midea and Haier Race into AI Liquid Cooling as a 100-Billion-Yuan Market Battle Begins",
       "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/e9ee192f-b827-4bf5-a882-192f691094de",
+      "url": "https://finance.biggo.com/news/ca1688b1-e778-4403-b774-e0e31fa259f1",
       "channel": "technology",
       "note": "",
-      "image": "https://img.biggo.com/HYvQxeW8RofOCCjOnpeTny3f12jqh0O7gNgZIyKPpFs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2U5ZWUxOTJmLWI4MjctNGJmNS1hODgyLTE5MmY2OTEwOTRkZV8xNzk1NjAxNjcyX2RlZmF1bHQuanBn.jpg"
+      "image": "https://img.biggo.com/rcaZSLZoadyN4ZvEv75EnoSKiJA5bVUNSow19w2HEJU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2NhMTY4OGIxLWU3NzgtNDQwMy1iNzc0LWUwZTMxZmEyNTlmMV8xNzk1NTk2NjU0X2RlZmF1bHQuanBn.jpg"
     },
     {
       "date": "2026-11-25",
@@ -473,39 +478,30 @@
     },
     {
       "date": "2026-11-25",
-      "title": "China's Gree, Midea and Haier Race into AI Liquid Cooling as a 100-Billion-Yuan Market Battle Begins",
+      "title": "AI compute delivery shifts from \"selling racks\" to \"selling cabinets,\" liquid cooling supply chain moves to stake out early positions",
       "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/ca1688b1-e778-4403-b774-e0e31fa259f1",
+      "url": "https://finance.biggo.com/news/e9ee192f-b827-4bf5-a882-192f691094de",
       "channel": "technology",
       "note": "",
-      "image": "https://img.biggo.com/rcaZSLZoadyN4ZvEv75EnoSKiJA5bVUNSow19w2HEJU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2NhMTY4OGIxLWU3NzgtNDQwMy1iNzc0LWUwZTMxZmEyNTlmMV8xNzk1NTk2NjU0X2RlZmF1bHQuanBn.jpg"
+      "image": "https://img.biggo.com/HYvQxeW8RofOCCjOnpeTny3f12jqh0O7gNgZIyKPpFs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2U5ZWUxOTJmLWI4MjctNGJmNS1hODgyLTE5MmY2OTEwOTRkZV8xNzk1NjAxNjcyX2RlZmF1bHQuanBn.jpg"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Schneider Electric doubles liquid cooling capacity at Italian facility to meet AI demand",
+      "source": "Data Centre Solutions",
+      "url": "https://datacentre.solutions/news/24989-schneider-electric-doubles-liquid-cooling-capacity-at-italian-facility-to-meet-ai-demand",
+      "channel": "technology",
+      "note": "",
+      "image": "https://r2.digitalinfrastructure.news/og/article/01M8955KN24648XZGFGFYW6G3B.jpg"
     },
     {
       "date": "2026-11-24",
-      "title": "Schneider Electric doubles CDU manufacturing capacity at factory in Conselve, Italy",
-      "source": "Bing News",
-      "url": "https://www.datacenterdynamics.com/en/news/schneider-electric-liquid-cooling-conselve-italy-cdu/",
-      "channel": "technology",
-      "note": "",
-      "image": "https://media.datacenterdynamics.com/media/images/motivair-schneider-electric-image.2e16d0ba.fill-1200x630.jpg"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "AI Data Center Coolant Monitoring Equipment Market to Reach USD",
-      "source": "openPR.com",
-      "url": "https://www.openpr.com/news/4698428/ai-data-center-coolant-monitoring-equipment-market-to-reach-usd",
-      "channel": "technology",
-      "note": "",
-      "image": "https://cdn.open-pr.com/L/b/Lb24584359_g.jpg"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "nVent Electric (NVT) Stock Looks About Right On AI Data Center Cooling News",
-      "source": "Simply Wall St",
-      "url": "https://simplywall.st/stocks/us/capital-goods/nyse-nvt/nvent-electric/news/nvent-electric-nvt-stock-looks-about-right-on-ai-data-center",
+      "title": "Server Backplane Cooling Channels Market To 2035: AI Thermal Loads Drive Liquid Cooling Shift",
+      "source": "News and Statistics",
+      "url": "https://www.indexbox.io/blog/server-backplane-cooling-channels-market-forecast-to-2035-liquid-cooled-demand-accelerates-as-ai-server-thermal-loads-surge/",
       "channel": "product",
       "note": "",
-      "image": "https://images.simplywall.st/asset/industry/3051000-choice2-card/1788932508819?w=1600&amp;h=900&amp;fit=cover"
+      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-server-backplane-cooling-channels-market-analysis-forecast-size-trends-and-insights-1795527984.webp"
     },
     {
       "date": "2026-11-24",
@@ -518,12 +514,21 @@
     },
     {
       "date": "2026-11-24",
-      "title": "Server Backplane Cooling Channels Market To 2035: AI Thermal Loads Drive Liquid Cooling Shift",
-      "source": "News and Statistics",
-      "url": "https://www.indexbox.io/blog/server-backplane-cooling-channels-market-forecast-to-2035-liquid-cooled-demand-accelerates-as-ai-server-thermal-loads-surge/",
+      "title": "nVent Electric (NVT) Stock Looks About Right On AI Data Center Cooling News",
+      "source": "Simply Wall St",
+      "url": "https://simplywall.st/stocks/us/capital-goods/nyse-nvt/nvent-electric/news/nvent-electric-nvt-stock-looks-about-right-on-ai-data-center",
       "channel": "product",
       "note": "",
-      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-server-backplane-cooling-channels-market-analysis-forecast-size-trends-and-insights-1795527984.webp"
+      "image": "https://images.simplywall.st/asset/industry/3051000-choice2-card/1788932508819?w=1600&amp;h=900&amp;fit=cover"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "AI Data Center Coolant Monitoring Equipment Market to Reach USD",
+      "source": "openPR.com",
+      "url": "https://www.openpr.com/news/4698428/ai-data-center-coolant-monitoring-equipment-market-to-reach-usd",
+      "channel": "technology",
+      "note": "",
+      "image": "https://cdn.open-pr.com/L/b/Lb24584359_g.jpg"
     }
   ],
   "milestones": [
