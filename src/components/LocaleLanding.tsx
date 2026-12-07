@@ -6,6 +6,7 @@ import { seoHead } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
 import { locales } from '~/lib/i18n'
+import { homeCounts } from '~/lib/home-data'
 import metaNow from '~/data/meta.json'
 import nav from '~/data/nav.json'
 
@@ -17,9 +18,13 @@ function ui(locale: string): { meta: typeof locales.list[number], s: UiStrings }
   return { meta, s }
 }
 
+// Feature captions carry placeholders ("{companies} empresas · {segments} segmentos") so the
+// numbers come from the data layer (src/lib/home-data.ts) instead of a typed-in count.
+const fill = (tpl: string) => tpl.replace(/\{(\w+)\}/g, (_, key: string) => String(homeCounts[key as keyof typeof homeCounts]))
+
 export function localeHead(locale: string) {
   const { s } = ui(locale)
-  return seoHead({ title: s.seoTitle, description: s.seoDesc, path: `/${locale}` })
+  return seoHead({ title: s.seoTitle, description: s.seoDesc, path: `/${locale}`, type: 'website' })
 }
 
 export function LocaleLanding({ locale }: { locale: string }): ReactNode {
@@ -53,17 +58,17 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
 
         <div className="feat-band">
           <div className="feat">
-            <span className="fic">{s.feat1c}</span>
+            <span className="fic">{fill(s.feat1c)}</span>
             <h3>{s.feat1k}</h3>
             <p>{s.feat1d}</p>
           </div>
           <div className="feat">
-            <span className="fic">{s.feat2c}</span>
+            <span className="fic">{fill(s.feat2c)}</span>
             <h3>{s.feat2k}</h3>
             <p>{s.feat2d}</p>
           </div>
           <div className="feat">
-            <span className="fic">{s.feat3c}</span>
+            <span className="fic">{fill(s.feat3c)}</span>
             <h3>{s.feat3k}</h3>
             <p>{s.feat3d}</p>
           </div>

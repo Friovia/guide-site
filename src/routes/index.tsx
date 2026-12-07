@@ -3,13 +3,15 @@ import { seoHead } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
 import meta from '~/data/meta.json'
+import { FORMULAS, homeCounts } from '~/lib/home-data'
 
 export const Route = createFileRoute('/')({
   head: () => ({
     ...seoHead({
-      title: 'Liquid cooling for micro data centers — an independent guide',
-      description: 'What liquid cooling is, liquid vs air, the formulas with live calculators, and a sourced comparison of small-scale cooling cabinets. Independent reference for hospitals, universities and edge deployments.',
+      title: 'Liquid cooling for micro data centers',
+      description: `Independent, sourced guide to liquid cooling for micro data centers: formulas with live calculators, a ${homeCounts.companies}-company supply chain map, and standards explained.`,
       path: '/',
+      type: 'website',
     }),
   }),
   component: HomePage,
@@ -19,6 +21,8 @@ const Row = ({ href, title, desc }: { href: string, title: string, desc: React.R
   <a href={href} className="idx-row"><span className="idx-title">{title}</span><span className="idx-desc">{desc}</span><span className="idx-arrow">→</span></a>
 )
 const F = ({ children }: { children: React.ReactNode }) => <span className="f">{children}</span>
+
+const { companies: companyCount, segments: segmentCount, formulas: formulaCount, tools: toolCount } = homeCounts
 
 function HomePage() {
   return (
@@ -56,19 +60,19 @@ function HomePage() {
 
         <div className="feat-band">
           <div className="feat">
-            <span className="fic">FORMULAS × 11</span>
+            <span className="fic">FORMULAS × {formulaCount}</span>
             <h3>Verifiable</h3>
             <p>Every formula with worked examples and a live calculator — real numbers you can check, not marketing curves.</p>
           </div>
           <div className="feat">
-            <span className="fic">97 COMPANIES · 16 SEGMENTS</span>
+            <span className="fic">{companyCount} COMPANIES · {segmentCount} SEGMENTS</span>
             <h3>Sourced</h3>
             <p>Product and supply-chain data linked to official sources on every row; unverifiable data is marked, never invented.</p>
           </div>
           <div className="feat">
-            <span className="fic">4 TOOLS · ALL IN-BROWSER</span>
+            <span className="fic">{toolCount} TOOLS · ALL IN-BROWSER</span>
             <h3>Interactive</h3>
-            <p>Rack builder, derating simulator, room-load calculator and an animated coolant loop — learn by moving numbers.</p>
+            <p>Rack configurator, rack builder, derating simulator, room-load calculator and an animated coolant loop — learn by moving numbers.</p>
           </div>
         </div>
 
@@ -82,23 +86,16 @@ function HomePage() {
 
         <h2 className="idx-sec" style={{ marginTop:"56px" }}>Formulas</h2>
         <p className="src" style={{ margin:"4px 0 0" }}>One formula per page: definition → worked example with real numbers → live calculator → the mistakes that cost money.</p>
+        <p className="src" style={{ margin:"6px 0 0" }}>Every formula with a live tool is indexed on the <a href="/engineering">engineering hub</a>; to size a whole rack in one pass, start from the <a href="/playground/configurator">rack configurator</a>.</p>
         <div className="idx">
-          <Row href="/coolant-flow-rate" title="Coolant flow rate" desc={<><F>L/min = kW × 60 / (4.186 × ΔT)</F> — 50 kW at ΔT 8 °C → 89.6 L/min</>} />
-          <Row href="/heat-capture-split" title="Heat capture split" desc={<><F>P_liq = capture × P_IT</F> — 60-80% leaves through liquid; the rest still heats the room</>} />
-          <Row href="/tdp-to-rack-kw" title="TDP → rack kW" desc={<><F>P_rack ≈ nodes × (Σ GPU + Σ CPU) × 1.2</F> — chip power to a rack budget</>} />
-          <Row href="/room-ac-load" title="Room AC load" desc={<><F>P_AC ≈ 1.1 × P_IT</F> — 30 kW rack → 33 kW ≈ 9.4 tons of room cooling</>} />
-          <Row href="/kw-to-tons" title="kW ↔ refrigeration tons" desc={<><F>1 ton = 3.517 kW = 12,000 BTU/h</F> — cooling units ≠ electrical draw</>} />
-          <Row href="/approach-temperature" title="Approach temperature" desc={<><F>capacity ≈ rated × approach / 20 K</F> — why 35 °C halves a 50 kW cabinet</>} />
-          <Row href="/pressure-drop" title="Pressure drop" desc={<><F>ΔP = f × (L/D) × ρv²/2</F> — 90 L/min in 25 mm hose loses ≈20 kPa over 3 m</>} />
-          <Row href="/floor-loading" title="Floor loading" desc={<><F>kN/m² = kg × 9.81 ÷ m²</F> — a full rack prints ~5× an office floor's rating</>} />
-          <Row href="/pue-math" title="PUE math" desc={<><F>PUE = total ÷ IT energy</F> — 1.05-1.2 liquid vs 1.4-1.6 air, and what the number hides</>} />
-          <Row href="/ashrae-w-classes" title="ASHRAE W-classes" desc={<><F>W17 · W27 · W32 · W40 · W45</F> — the number ≈ max facility water supply °C</>} />
-          <Row href="/wet-bulb-free-cooling" title="Wet-bulb & free cooling" desc={<><F>free cooling ⇔ wb + 6 K ≤ coolant °C</F> — why the tropics can't economize</>} />
+          {FORMULAS.map(f => <Row key={f.path} href={f.path} title={f.title} desc={<><F>{f.formula}</F> — {f.note}</>} />)}
         </div>
 
         <h2 className="idx-sec" style={{ marginTop:"56px" }}>Choosing</h2>
         <div className="idx">
           <Row href="/cabinet-comparison" title="Cabinet comparison" desc="Every small-scale cooling cabinet we could verify — power class, cooling type, facility needs, per-row sources" />
+          <Row href="/liquid-to-air-vs-liquid-to-liquid" title="L2A vs L2L" desc="Liquid-to-air rejects heat into room air with no facility water; liquid-to-liquid scales to megawatts — which one a 20–50 kW site needs" />
+          <Row href="/what-is-a-micro-data-center" title="What is a micro data center?" desc="The self-contained enclosure defined, the size spectrum from server closet to edge pod, and the 20–50 kW density gap" />
           <Row href="/liquid-cooling-cost" title="What drives the cost" desc="Why nobody publishes prices, the cost stack, and how to make quotes comparable" />
           <Row href="/rfq-scope-checklist" title="RFQ scope checklist" desc="Twelve line items that turn two incomparable quotes into one comparable table" />
           <Row href="/liquid-ready-servers" title="Liquid-ready servers" desc="The five compatibility checks — plates, couplings, W-class, flow, serviceability" />
@@ -121,13 +118,16 @@ function HomePage() {
 
         <h2 className="idx-sec" style={{ marginTop:"56px" }}>Reference</h2>
         <div className="idx">
-          <Row href="/supply-chain" title="Supply chain map" desc="355 companies across 18 segments, chips to heat rejection — every row sourced; free listings, never paid" />
+          <Row href="/supply-chain" title="Supply chain map" desc={`${companyCount} companies across ${segmentCount} segments, chips to heat rejection — every row sourced; free listings, never paid`} />
+          <Row href="/supply-chain/report-2026" title="Supply chain report 2026" desc="A dated, reproducible count of the directory: who owns whom, 29 ownership changes of 2023–2026, geography and age of the industry — each traced to an official source" />
           <Row href="/news" title="Industry radar" desc="News plus the curated milestone timeline — every item sourced, nothing invented" />
           <Row href="/state-of-liquid-cooling-2026" title="State of 2026" desc="The annual digest: what changed, and the 20-50 kW turnkey gap that still doesn't exist" />
           <Row href="/glossary" title="Glossary" desc="50+ self-contained, anchorable definitions — DLC, UQD, W-class, approach temperature…" />
           <Row href="/uqd-quick-disconnects" title="UQD quick disconnects" desc="The OCP coupling family UQD04-UQD40, tabulated by nominal flow" />
+          <Row href="/orv3-manifold" title="ORv3 manifold spec" desc="The OCP Open Rack V3 blind-mate manifold in numbers: pressures, ports, valves and flow distribution" />
           <Row href="/liquid-cooling-fluids" title="Fluids & PFAS" desc="PG25 vs oils vs fluorinated fluids — chemistry as a buying decision" />
           <Row href="/liquid-cooling-standards" title="Standards" desc="OCP, ASHRAE W-classes, IEC 62368-1, SS 726 — mapped to a buying checklist" />
+          <Row href="/ss726-liquid-cooling-standard" title="SS 726:2026 deep dive" desc="Singapore's tropical liquid cooling standard, explained from the official preview and launch release" />
           <Row href="/changelog" title="Changelog" desc="Data-layer versions and article updates" />
         </div>
       </main>

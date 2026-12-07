@@ -9,24 +9,62 @@ export const SITE = {
   tagline: 'Independent guide to liquid cooling for micro data centers',
 }
 
-export interface SeoOptions { title: string; description: string; path: string }
+/**
+ * The path that actually serves a page. Cloudflare Pages answers every non-root path
+ * without a trailing slash with a 308 to the slashed form, so the slashed form is the
+ * only URL that returns 200 — and the one canonical, og:url, the sitemap and JSON-LD
+ * have to name. Until 2026-12-07 all of them named the unslashed form, which redirects;
+ * Search Console showed Google overriding it and selecting the slashed URL itself.
+ */
+export function canonicalPath(path: string): string {
+  if (path === '' || path === '/') return '/'
+  return path.endsWith('/') ? path : `${path}/`
+}
 
-/** head() fragment for page SEO — <title> mirrors the old '%s · Liquid Cooling Guide' template. */
+export const canonicalUrl = (path: string) => SITE.url + canonicalPath(path)
+
+export interface SeoOptions {
+  /** Search title, without the site name. */
+  title: string
+  description: string
+  path: string
+  /** Append " · Liquid Cooling Guide" (default). Off only when the title already is the site name. */
+  brandSuffix?: boolean
+  /** Open Graph type — 'website' for the home, hub and tool pages, 'article' otherwise. */
+  type?: 'article' | 'website'
+}
+
+/** hreflang for the three routes that are translations of each other (en home ↔ es ↔ ar).
+ *  The language menu is client-side, so without these the es/ar landings are reachable
+ *  only through the sitemap. */
+export function hreflangLinks(path: string): { rel: 'alternate'; hreflang: string; href: string }[] {
+  const p = canonicalPath(path)
+  if (p !== '/' && p !== '/es/' && p !== '/ar/') return []
+  return [
+    ['en', '/'],
+    ['es', '/es'],
+    ['ar', '/ar'],
+    ['x-default', '/'],
+  ].map(([hreflang, target]) => ({ rel: 'alternate' as const, hreflang, href: canonicalUrl(target as string) }))
+}
+
+/** head() fragment for page SEO — <title> is `${title} · ${SITE.name}`. */
 export function seoHead(o: SeoOptions) {
-  const url = SITE.url + o.path
+  const url = canonicalUrl(o.path)
+  const fullTitle = o.brandSuffix === false ? o.title : `${o.title} · ${SITE.name}`
   return {
-    links: [{ rel: 'canonical', href: url }],
+    links: [{ rel: 'canonical', href: url }, ...hreflangLinks(o.path)],
     meta: [
-      { title: `${o.title} · ${SITE.name}` },
+      { title: fullTitle },
       { name: 'description', content: o.description },
-      { property: 'og:title', content: `${o.title} · ${SITE.name}` },
+      { property: 'og:title', content: fullTitle },
       { property: 'og:description', content: o.description },
-      { property: 'og:type', content: 'article' },
+      { property: 'og:type', content: o.type ?? 'article' },
       { property: 'og:url', content: url },
       { property: 'og:site_name', content: SITE.name },
       { property: 'og:image', content: `${SITE.url}/og-image.png` },
       { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: `${o.title} · ${SITE.name}` },
+      { name: 'twitter:title', content: fullTitle },
       { name: 'twitter:description', content: o.description },
     ],
   }
@@ -39,7 +77,7 @@ export function articleJsonLd(o: { path: string; title: string; description: str
     '@type': 'TechArticle',
     headline: o.title,
     description: o.description,
-    url: SITE.url + o.path,
+    url: canonicalUrl(o.path),
     datePublished: o.datePublished ?? '2026-09-09',
     dateModified: o.dateModified ?? '2026-09-09',
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url },

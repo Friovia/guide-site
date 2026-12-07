@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import { jsonLdHead, webSiteJsonLd } from '~/lib/seo'
 import { AppShell } from '~/components/AppShell'
 import { UiProvider, useLocaleCode } from '~/lib/i18n'
+import { NotFoundPage } from '~/components/NotFound'
 import appCss from '~/app.css?url'
 
 export const Route = createRootRoute({
@@ -28,7 +29,7 @@ export const Route = createRootRoute({
     ...jsonLdHead(webSiteJsonLd()),
   }),
   shellComponent: RootDocument,
-  notFoundComponent: NotFound,
+  notFoundComponent: NotFoundPage,
 })
 
 function RootDocument({ children }: { children: ReactNode }) {
@@ -47,14 +48,5 @@ function RootDocument({ children }: { children: ReactNode }) {
         <Scripts />
       </body>
     </html>
-  )
-}
-
-function NotFound() {
-  return (
-    <main className="container" style={{ padding: '40px 20px' }}>
-      <h1>404</h1>
-      <p>This page does not exist — the sidebar map lists every page on the site.</p>
-    </main>
   )
 }

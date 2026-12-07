@@ -1,0 +1,7 @@
+# Chinese pages were retired on 2026-11-09 (the site is en/es/ar). Send them to the English
+# equivalents instead of a 404. Destinations carry the trailing slash Cloudflare Pages serves.
+/zh/glossary                /glossary/                301
+/zh/what-is-liquid-cooling  /what-is-liquid-cooling/  301
+/zh/playground              /playground/              301
+/zh                         /                         301
+/zh/*                       /                         301

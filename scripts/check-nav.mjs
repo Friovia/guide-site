@@ -27,14 +27,15 @@ const isLocalePath = (p) => {
 }
 
 // ---- collect routes from src/routes/ (React port; previously pages/*.vue) ----
-// __root.tsx is the layout, not a route; routeTree.gen.ts is generated.
+// __root.tsx is the layout, not a route; 404.tsx is the not-found page (kept out of nav.json
+// and the sitemap on purpose); routeTree.gen.ts is generated.
 const routes = new Set()
 function walk(dir, base) {
   for (const f of readdirSync(dir)) {
     const full = join(dir, f)
     const rel = base + '/' + f.replace(/\.tsx$/, '')
     if (statSync(full).isDirectory()) { walk(full, rel); continue }
-    if (!f.endsWith('.tsx') || f === '__root.tsx') continue
+    if (!f.endsWith('.tsx') || f === '__root.tsx' || f === '404.tsx' || f === 'routeTree.gen.ts') continue
     if (f === 'index.tsx') { routes.add(base === '' ? '/' : base); continue }
     routes.add(rel)
   }
@@ -54,8 +55,16 @@ for (const r of routes) if (!navPaths.has(r)) errors.push(`orphan page (missing 
 for (const p of navPaths) if (!routes.has(p)) errors.push(`nav.json points at nonexistent route: ${p}`)
 
 // ---- sitemap ----
+// Written by scripts/gen-sitemap.mjs. URLs carry the trailing slash Cloudflare Pages serves;
+// route paths in nav.json and the route files do not — compare without it.
+const stripSlash = (u) => (u !== '/' && u.endsWith('/') ? u.slice(0, -1) : u)
 const sitemap = readFileSync(join(ROOT, 'public/sitemap.xml'), 'utf8')
-const locs = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace('https://liquidcoolingguide.com', '') || '/'))
+const locs = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => stripSlash(m[1].replace('https://liquidcoolingguide.com', '') || '/')))
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
+for (const u of sitemapUrls) {
+  if (u === 'https://liquidcoolingguide.com/' || u.endsWith('/')) continue
+  errors.push(`sitemap.xml URL without trailing slash (it would 308): ${u}`)
+}
 for (const r of routes) if (!locs.has(r)) errors.push(`page missing from sitemap.xml: ${r}`)
 for (const l of locs) {
   // /supply-chain/* subpages are vendor profiles — validated against the data layer below

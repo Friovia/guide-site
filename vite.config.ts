@@ -40,9 +40,15 @@ export default defineConfig({
     tanstackStart({
       // Explicit page list (only routes whose file exists during the migration);
       // crawlLinks off — the nav.json-derived list IS the full URL truth.
-      pages: PRERENDER_ROUTES
-        .filter(r => r === '/' || routeFilesExist(r))
-        .map(p => ({ path: p })),
+      // /404 is a real route (src/routes/404.tsx) that nav.json does not list; it is
+      // prerendered here, and scripts/build.mjs turns the output into /404.html, which
+      // Cloudflare Pages serves with a real 404 status.
+      pages: [
+        ...PRERENDER_ROUTES
+          .filter(r => r === '/' || routeFilesExist(r))
+          .map(p => ({ path: p })),
+        { path: '/404' },
+      ],
       prerender: {
         enabled: true,
         crawlLinks: false,

@@ -1,0 +1,178 @@
+{
+  "_note": "Per-route content dates, generated from git history by scripts/page-dates.mjs — do not edit by hand; re-run the script. Read by src/lib/page-dates.ts and scripts/gen-sitemap.mjs.",
+  "generatedAt": "2026-12-07",
+  "pages": {
+    "/": {
+      "modified": "2026-12-06"
+    },
+    "/approach-temperature": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/ar": {
+      "published": "2026-11-09",
+      "modified": "2026-11-10"
+    },
+    "/ashrae-w-classes": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/cabinet-comparison": {
+      "modified": "2026-11-23"
+    },
+    "/changelog": {
+      "modified": "2026-12-02"
+    },
+    "/cold-plate-vs-immersion": {
+      "modified": "2026-11-17"
+    },
+    "/commissioning": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/coolant-flow-rate": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/engineering": {
+      "published": "2026-11-13",
+      "modified": "2026-11-17"
+    },
+    "/es": {
+      "published": "2026-11-09",
+      "modified": "2026-11-10"
+    },
+    "/floor-loading": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/glossary": {
+      "modified": "2026-10-08"
+    },
+    "/heat-capture-split": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/kw-to-tons": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/liquid-cooling-cost": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-cooling-fluids": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-cooling-hot-climates": {
+      "modified": "2026-11-13"
+    },
+    "/liquid-cooling-leaks": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-cooling-standards": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-cooling-vs-air": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-ready-servers": {
+      "modified": "2026-11-17"
+    },
+    "/liquid-to-air-vs-liquid-to-liquid": {
+      "published": "2026-11-17",
+      "modified": "2026-11-17"
+    },
+    "/maintenance-schedule": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/news": {
+      "published": "2026-10-08",
+      "modified": "2026-11-23"
+    },
+    "/orv3-manifold": {
+      "published": "2026-11-17",
+      "modified": "2026-11-17"
+    },
+    "/playground": {
+      "modified": "2026-11-23"
+    },
+    "/playground/configurator": {
+      "modified": "2026-11-23"
+    },
+    "/playground/derating": {
+      "modified": "2026-11-23"
+    },
+    "/playground/rack-builder": {
+      "modified": "2026-11-23"
+    },
+    "/playground/room-load": {
+      "published": "2026-10-08",
+      "modified": "2026-10-08"
+    },
+    "/pressure-drop": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/pue-math": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/rfq-scope-checklist": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/room-ac-load": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/room-load-calculation": {
+      "modified": "2026-11-17"
+    },
+    "/site-survey": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/ss726-liquid-cooling-standard": {
+      "published": "2026-11-13",
+      "modified": "2026-11-13"
+    },
+    "/state-of-liquid-cooling-2026": {
+      "published": "2026-10-08",
+      "modified": "2026-11-23"
+    },
+    "/supply-chain": {
+      "published": "2026-10-08",
+      "modified": "2026-12-02"
+    },
+    "/supply-chain/report-2026": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02"
+    },
+    "/tdp-to-rack-kw": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/uqd-quick-disconnects": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/wet-bulb-free-cooling": {
+      "published": "2026-10-08",
+      "modified": "2026-11-17"
+    },
+    "/what-is-a-cdu": {
+      "modified": "2026-11-17"
+    },
+    "/what-is-a-micro-data-center": {
+      "published": "2026-11-17",
+      "modified": "2026-11-17"
+    },
+    "/what-is-liquid-cooling": {
+      "modified": "2026-11-17"
+    },
+    "/supply-chain/*": {
+      "modified": "2026-12-02"
+    }
+  }
+}
