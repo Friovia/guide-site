@@ -27,6 +27,7 @@ function ChangelogPage() {
         <li><b>Search listings</b>: every page's search title and description now fits what search engines display (60 and 160 characters). Before: 40 of 46 content pages had titles of 61–96 characters and 39 had descriptions of 165–385; all 296 supply-chain pages had both.</li>
         <li><b>Addresses and dates</b>: canonical, sitemap and structured-data URLs now carry the trailing slash Cloudflare Pages serves; unknown addresses answer with a real 404 instead of 200 with the app shell; the retired /zh pages redirect to their English counterparts; the sitemap is generated from the data layer and page dates come from git history (30 pages still declared September 2026). The home page and the Spanish and Arabic landings showed "97 companies · 16 segments" and "4 tools" next to a 355-company directory; the numbers are now computed.</li>
         <li><b>Vendor profiles</b>: 32 FAQ answers and product notes no longer describe the research process ("pages opened", internal markers). No fact changed.</li>
+        <li><b>www address</b>: www.liquidcoolingguide.com now redirects to liquidcoolingguide.com with a permanent redirect (301) on every path. It had served the site a second time, and Search Console had begun taking www addresses as canonical. The redirect is a small script that runs at the edge (<code>public/_worker.js</code>); every other request is served as static files, exactly as before.</li>
       </ul>
 
       <h2 style={{ marginTop: 24 }}>2026-12-02</h2>
