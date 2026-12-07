@@ -28,6 +28,7 @@ export const Route = createFileRoute('/news')({
     path: '/news',
     title: 'Liquid cooling industry radar — news, milestones, standards',
     description: 'What is moving in data center liquid cooling: a curated industry timeline (STULZ×CoolIT 2017, ASHRAE W-classes, 3M PFAS exit, GB200-era 120 kW racks, OCP ORv3, SS 726:2026) plus dated items across technology, products, investment and standards — every entry sourced.',
+    seo: { title: 'Liquid cooling news & industry radar', description: 'What is moving in liquid cooling: dated news across technology, products, investment and standards, plus a curated milestone timeline — every entry sourced.' },
     article: { title: 'Industry radar', description: 'Liquid cooling news and the curated milestone timeline.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: NewsPage,

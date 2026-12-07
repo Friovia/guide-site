@@ -26,6 +26,7 @@ export const Route = createFileRoute('/liquid-cooling-vs-air')({
     path: '/liquid-cooling-vs-air',
     title: 'Liquid cooling vs air cooling',
     description: 'When liquid cooling becomes necessary (and the 30 kW crossover myth), tropical-climate derating physics, room AC load math, and what PUE comparisons actually assume.',
+    seo: { title: 'Liquid cooling vs air cooling', description: 'When liquid cooling becomes necessary, the 30 kW crossover myth, tropical derating physics, room AC load math, and what PUE comparisons actually assume.' },
     article: { title: 'Liquid cooling vs air: where the crossover really is', description: 'Physics-based guidance on choosing between air and liquid cooling for small server rooms.' },
     faq: faqs,
     component: VsAirPage,

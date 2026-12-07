@@ -8,6 +8,7 @@ export const Route = createFileRoute('/cabinet-comparison')({
     path: '/cabinet-comparison',
     title: 'Small-scale cooling cabinet comparison',
     description: 'Verified comparison of rack-level cooling products for micro data centers — Schneider, Vertiv, STULZ×CoolIT, Rittal, Asetek, nVent: power class, cooling type, facility requirements, per-row sources.',
+    seo: { title: 'Small-scale cooling cabinets compared', description: 'Verified comparison of rack-level cooling products for micro data centers — power class, cooling type, facility requirements, with a source on every row.' },
     article: { title: 'Small-scale cooling cabinet comparison', description: 'Every verifiable rack-level cooling product for micro data centers, with sources.' },
     component: CabinetComparisonPage,
   }),

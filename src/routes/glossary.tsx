@@ -64,6 +64,7 @@ export const Route = createFileRoute('/glossary')({
     path: '/glossary',
     title: 'Liquid cooling glossary (DLC, CDU, UQD, W-class, PUE…)',
     description: 'Fifty-plus self-contained liquid cooling definitions: direct-to-chip, CDU, TCS/FWS, UQD sizes, blind-mate, manifold, cold plate, L2A/L2L, ASHRAE W-classes, approach temperature, capture ratio, PUE, PG25, ORv3, derating, wet-bulb, TDP, N+1, floor loading.',
+    seo: { title: 'Liquid cooling glossary: 50+ terms', description: 'Fifty-plus self-contained liquid cooling definitions: DLC, CDU, TCS/FWS, UQD, blind-mate, cold plate, L2A/L2L, W-class, approach temperature, PUE, PG25, ORv3.' },
     article: { title: 'Glossary of liquid cooling terms', description: 'Self-contained definitions for every term on this site.', dateModified: '2026-10-08' },
     component: GlossaryPage,
   }),

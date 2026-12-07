@@ -30,6 +30,7 @@ export const Route = createFileRoute('/what-is-a-micro-data-center')({
     path: '/what-is-a-micro-data-center',
     title: 'What is a micro data center?',
     description: 'A micro data center is a self-contained enclosure — rack, cooling, power, monitoring, security — deployed where no machine room exists. The definition, the size spectrum from server closet to edge pod, the 20–50 kW density gap, and what "unattended" really requires.',
+    seo: { title: 'What is a micro data center?', description: 'A self-contained enclosure — rack, cooling, power, monitoring — deployed where no machine room exists: definition, size spectrum, and the 20–50 kW density gap.' },
     article: { title: 'What is a micro data center?', description: 'Definition, size spectrum and the 20–50 kW gap.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
     component: MicroDcPage,

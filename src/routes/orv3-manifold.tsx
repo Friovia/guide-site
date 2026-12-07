@@ -26,6 +26,7 @@ export const Route = createFileRoute('/orv3-manifold')({
     path: '/orv3-manifold',
     title: 'ORv3 blind-mate manifold — the spec in numbers',
     description: 'The OCP Open Rack V3 liquid manifold spec, quoted: 50 psig working pressure, 60 °C max fluid, PG25 coolant, 24-valve reference design, 3/4-16 UNF ports, ≤5% flow distribution target, W45-class 17–65 °C operation — plus the OAI flow rules of thumb and what the spec deliberately does not publish.',
+    seo: { title: 'ORv3 blind-mate manifold spec', description: 'The OCP Open Rack V3 liquid manifold spec: 50 psig working pressure, 60 °C max fluid, PG25 coolant, 24-valve reference design, ≤5% flow distribution.' },
     article: { title: 'ORv3 blind-mate manifold spec', description: 'The OCP ORv3 liquid manifold, quoted with sources.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
     component: Orv3ManifoldPage,

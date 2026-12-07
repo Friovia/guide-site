@@ -11,11 +11,12 @@ import {
 
 export const Route = createFileRoute('/playground/configurator')({
   head: () => ({
-    ...seoHead({
-      title: 'Rack configurator — scenario to feasibility note, kernel-driven',
-      description: 'Pick a scenario, node platform, rack load and CDU; the same liquid-cooling simulation kernel that powers our playground solves the pump operating point, hydraulic network and thermal chain live — flow distribution, OAI flow window, dew-point red line, ASHRAE W-class — and writes a downloadable calculation note. Every curve carries its datasheet source.',
-      path: '/playground/configurator',
-    }),
+      ...seoHead({
+        title: 'Liquid cooling rack configurator',
+        description: 'Pick a scenario, node platform, rack load and CDU; an open-source simulation kernel solves the hydraulics and thermal chain live and writes a calculation note.',
+        path: '/playground/configurator',
+        type: 'website',
+      }),
   }),
   component: ConfiguratorPage,
 })

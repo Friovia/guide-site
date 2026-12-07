@@ -19,6 +19,7 @@ export const Route = createFileRoute('/pressure-drop')({
     path: '/pressure-drop',
     title: 'Coolant pressure drop formula (Darcy–Weisbach calculator)',
     description: 'Pressure drop ΔP = f × (L/D) × ρv²/2: 90 L/min through 25 mm hose loses ≈20 kPa over 3 m. Live calculator with velocity check against CDU available head, plus the undersized-hose and UQD traps.',
+    seo: { title: 'Coolant pressure drop calculator', description: 'Pressure drop ΔP = f × (L/D) × ρv²/2: 90 L/min through 25 mm hose loses ≈20 kPa over 3 m. Live calculator with a velocity check against CDU available head.' },
     article: { title: 'Pressure drop (Darcy–Weisbach)', description: 'Why the loop eats pump head, quantified.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: PressurePage,

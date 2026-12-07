@@ -22,6 +22,7 @@ export const Route = createFileRoute('/state-of-liquid-cooling-2026')({
     path: '/state-of-liquid-cooling-2026',
     title: 'State of liquid cooling 2026 — annual digest',
     description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW; PG25 water-glycol wins the fluid question after 3M\u2019s PFAS exit; OCP/ASHRAE/SS 726 standards consolidate; the tropics become the main event; and the 20-50 kW turnkey cabinet gap persists.',
+    seo: { title: 'State of liquid cooling 2026', description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW, PG25 wins the fluid question after 3M\'s PFAS exit, standards consolidate and the tropics lead.' },
     article: { title: 'State of liquid cooling, 2026', description: 'The annual digest: what changed and what still does not exist.', datePublished: '2026-10-08', dateModified: '2026-10-12' },
     faq: faqs,
     component: State2026Page,

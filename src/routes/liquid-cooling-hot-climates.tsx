@@ -22,6 +22,7 @@ export const Route = createFileRoute('/liquid-cooling-hot-climates')({
     path: '/liquid-cooling-hot-climates',
     title: 'Liquid cooling in hot and tropical climates',
     description: 'Tropical liquid cooling physics: why free cooling fails at high wet-bulb, how L2A capacity derates with room temperature (with published numbers), SS 726:2026 scope, and a hot-climate buying checklist.',
+    seo: { title: 'Liquid cooling in tropical climates', description: 'Tropical liquid cooling: why free cooling fails at high wet-bulb, how L2A capacity derates with room temperature, SS 726:2026 scope, and a buying checklist.' },
     article: { title: 'Liquid cooling in hot and tropical climates', description: 'Derating physics, SS 726 and the hot-climate buying checklist.' },
     faq: faqs,
     component: HotClimatesPage,

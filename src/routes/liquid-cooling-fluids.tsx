@@ -28,6 +28,7 @@ export const Route = createFileRoute('/liquid-cooling-fluids')({
     path: '/liquid-cooling-fluids',
     title: 'Liquid cooling fluids: PG25 vs fluorinated (PFAS)',
     description: 'PG25 water-glycol vs immersion oils vs fluorinated fluids: PFAS regulation, 3M\u2019s exit, transport and disposal rules, and what a buyer should specify.',
+    seo: { title: 'Liquid cooling fluids: PG25 vs PFAS', description: 'PG25 water-glycol vs immersion oils vs fluorinated fluids: PFAS regulation, 3M\'s exit, transport and disposal rules, and what a buyer should specify.' },
     article: { title: 'Liquid cooling fluids: PG25, oils and the PFAS problem', description: 'Fluid chemistry as a buying decision.' },
     faq: faqs,
     component: FluidsPage,

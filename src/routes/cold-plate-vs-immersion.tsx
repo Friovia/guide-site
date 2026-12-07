@@ -22,6 +22,7 @@ export const Route = createFileRoute('/cold-plate-vs-immersion')({
     path: '/cold-plate-vs-immersion',
     title: 'Cold plate vs immersion cooling',
     description: 'Direct-to-chip cold plates vs immersion: heat capture, fluids and PFAS regulation, serviceability, standards, and which one small deployments should choose.',
+    seo: { title: 'Cold plate vs immersion cooling', description: 'Direct-to-chip cold plates vs immersion: heat capture, fluids and PFAS regulation, serviceability, standards, and which one small deployments should choose.' },
     article: { title: 'Cold plate vs immersion cooling', description: 'The two liquid cooling architectures compared honestly.' },
     faq: faqs,
     component: ColdPlateVsImmersionPage,

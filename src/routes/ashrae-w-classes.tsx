@@ -25,6 +25,7 @@ export const Route = createFileRoute('/ashrae-w-classes')({
     path: '/ashrae-w-classes',
     title: 'ASHRAE W-classes explained (W17, W27, W32, W40, W45)',
     description: 'ASHRAE W-class table: W17/W27/W32/W40/W45 — the number is the maximum facility water supply temperature in °C. Higher classes enable chiller-free warm-water cooling; lookup tool, what each class implies, and the quality/tropical caveats.',
+    seo: { title: 'ASHRAE W-classes (W17, W27, W32…)', description: 'ASHRAE W-class table: W17, W27, W32, W40 and W45 — the number is the maximum facility water supply temperature in °C. Lookup tool and what each class implies.' },
     article: { title: 'ASHRAE W-classes (W17–W45)', description: 'Coolant supply temperature classes, tabulated.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: WClassesPage,

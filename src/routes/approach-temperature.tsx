@@ -25,6 +25,7 @@ export const Route = createFileRoute('/approach-temperature')({
     path: '/approach-temperature',
     title: 'Approach temperature and liquid cooling derating explained',
     description: 'Approach temperature = coolant supply minus room air temperature; liquid-to-air capacity scales roughly linearly with it. Why an 86.5 kW cabinet (Vertiv XDU070, 45 °C/25 °C) halves at 35 °C ambient — formula, live simulator, and the dew-point trap.',
+    seo: { title: 'Approach temperature and derating', description: 'Approach temperature = coolant supply minus room air temperature; liquid-to-air capacity scales roughly with it. Why an 86.5 kW cabinet halves at 35 °C air.' },
     article: { title: 'Approach temperature & derating', description: 'Why liquid cooling capacity halves at 35 °C ambient.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: ApproachPage,

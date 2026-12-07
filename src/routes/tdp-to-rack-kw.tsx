@@ -19,6 +19,7 @@ export const Route = createFileRoute('/tdp-to-rack-kw')({
     path: '/tdp-to-rack-kw',
     title: 'TDP to rack kW — power budgeting for liquid-cooled racks',
     description: 'Rack power budget formula: P_node ≈ (Σ GPU + Σ CPU) × 1.2, P_rack = N × P_node. Worked example — 8×1 kW GPUs + 2×360 W CPUs = 10.5 kW/node, 42 kW/rack — plus live calculator and the nameplate trap.',
+    seo: { title: 'TDP to rack kW: power budget formula', description: 'Rack power budget: P_node ≈ (Σ GPU + Σ CPU) × 1.2, P_rack = N × P_node. Worked example — 8×1 kW GPUs + 2×360 W CPUs = 10.5 kW/node — plus a live calculator.' },
     article: { title: 'TDP → rack kW budget', description: 'From chip power ratings to a rack-level cooling budget.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: TdpPage,

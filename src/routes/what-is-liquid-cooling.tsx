@@ -31,6 +31,7 @@ export const Route = createFileRoute('/what-is-liquid-cooling')({
     path: '/what-is-liquid-cooling',
     title: 'What is liquid cooling?',
     description: 'Direct-to-chip liquid cooling explained: cold plates, CDUs, manifolds, UQD quick disconnects, PG25 fluid, and the relevant standards (OCP, ASHRAE, IEC, SS 726).',
+    seo: { title: 'What is liquid cooling? (data center)', description: 'Direct-to-chip liquid cooling explained: cold plates, CDUs, manifolds, UQD quick disconnects and PG25 fluid — how the loop works and which standards apply.' },
     article: { title: 'What is liquid cooling?', description: 'Direct-to-chip liquid cooling explained without vendor spin.' },
     faq: faqs,
     component: WhatIsPage,

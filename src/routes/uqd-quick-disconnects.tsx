@@ -24,6 +24,7 @@ export const Route = createFileRoute('/uqd-quick-disconnects')({
     path: '/uqd-quick-disconnects',
     title: 'UQD quick disconnects — OCP sizes (UQD04–UQD40) explained',
     description: 'UQD is the OCP-standardized dripless coolant coupling family: sizes UQD04 to UQD40, where the number ≈ nominal flow in L/min. Size table, per-loop guidance, why interoperability prevents vendor lock-in, and the pressure-drop trap.',
+    seo: { title: 'UQD quick disconnects (UQD04–UQD40)', description: 'UQD is the OCP-standardized dripless coolant coupling family: sizes UQD04 to UQD40, where the number ≈ nominal flow in L/min. Size table and per-loop guidance.' },
     article: { title: 'UQD quick disconnects', description: 'OCP-standardized dripless couplings, by size.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: UqdPage,

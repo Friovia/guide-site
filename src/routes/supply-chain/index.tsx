@@ -52,6 +52,10 @@ export const Route = createFileRoute('/supply-chain/')({
     path: '/supply-chain',
     title: `Liquid cooling supply chain — ${companyCount} companies across the full chain`,
     description: `Who makes what in data center liquid cooling: ${data.segments.length} segments from chips (NVIDIA, AMD, Intel) through cold plates and CDUs (CoolIT, Asetek, Vertiv, Motivair, Boyd), interconnects (Stäubli, CPC, nVent), fluids, heat rejection (BAC, EVAPCO, Alfa Laval) and liquid-cooled servers to the operators that buy them and the networks that reuse the heat — every entry linked to its official source.`,
+    seo: {
+      title: 'Liquid cooling supply chain map',
+      description: `Who makes what in liquid cooling: ${companyCount} companies in ${data.segments.length} segments, from chips and cold plates to CDUs, fluids, heat rejection and operators — every row sourced.`,
+    },
     article: { title: 'Liquid cooling supply chain', description: 'The industry mapped upstream to downstream.', datePublished: '2026-10-08', dateModified: data.updated },
     faq: faqs,
     component: SupplyChainPage,

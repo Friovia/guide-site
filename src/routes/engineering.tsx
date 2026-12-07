@@ -1,20 +1,22 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { seoHead, articleJsonLd, jsonLdHead } from '~/lib/seo'
+import { latest, pageDate } from '~/lib/page-dates'
 import { PageToc } from '~/components/PageToc'
 
 export const Route = createFileRoute('/engineering')({
   head: () => ({
     ...seoHead({
-      title: 'Engineering & calculators — every liquid cooling formula with live tools',
-      description: 'The engineering channel: TDP-to-rack-kW budgets, coolant flow, heat capture split, approach-temperature derating, ASHRAE W-classes, wet-bulb free cooling, room AC load (1.1× rule), UQD interfaces and PG25 fluids — one concept per page, live calculators, sourced.',
+      title: 'Liquid cooling calculators & formulas',
+      description: 'Every liquid cooling formula with a live tool: rack kW budgets, coolant flow, heat capture split, derating, W-classes, wet-bulb free cooling and room AC load.',
       path: '/engineering',
+      type: 'website',
     }),
     ...jsonLdHead(articleJsonLd({
       path: '/engineering',
       title: 'Engineering & calculators',
       description: 'Channel hub: every formula with a live tool.',
       datePublished: '2026-11-13',
-      dateModified: '2026-11-13',
+      dateModified: latest('2026-11-13', pageDate('/engineering').modified),
     })),
   }),
   component: EngineeringPage,

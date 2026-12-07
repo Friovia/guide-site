@@ -28,6 +28,7 @@ export const Route = createFileRoute('/what-is-a-cdu')({
     path: '/what-is-a-cdu',
     title: 'What is a CDU (coolant distribution unit)?',
     description: 'CDU explained: pumps, heat exchangers, TCS vs facility loops, in-rack/in-row/facility form factors, and liquid-to-air vs liquid-to-liquid trade-offs.',
+    seo: { title: 'What is a CDU? Coolant distribution unit', description: 'CDU explained: pumps, heat exchangers, TCS vs facility loops, in-rack, in-row and facility form factors, and liquid-to-air vs liquid-to-liquid trade-offs.' },
     article: { title: 'What is a CDU (coolant distribution unit)?', description: 'The component at the heart of rack liquid cooling.' },
     faq: faqs,
     component: CduPage,

@@ -8,11 +8,12 @@ const vStyle = (c: string) => ({ border: `1px solid ${c}`, padding: '12px 16px',
 
 export const Route = createFileRoute('/playground/rack-builder')({
   head: () => ({
-    ...seoHead({
-      title: 'Rack builder — pick real servers and cooling products',
-      description: 'Product-picker simulator: choose real server platforms (GB200 NVL72, HGX B200/H100, MI300X) and real cooling products (Vertiv CoolChip CDU 70, STULZ Micro DC, Asetek L2L), set room temperature, watch derated capacity, coolant flow and facility requirements settle live. TDP-budget watts, every selection sourced.',
-      path: '/playground/rack-builder',
-    }),
+      ...seoHead({
+        title: 'Liquid cooling rack builder',
+        description: 'Pick real server platforms and real cooling products, set room temperature, and watch derated capacity, coolant flow and room AC requirement update live.',
+        path: '/playground/rack-builder',
+        type: 'website',
+      }),
   }),
   component: RackBuilderTool,
 })

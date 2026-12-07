@@ -7,11 +7,12 @@ const l2aProducts = hw.cooling.filter(c => c.type === 'L2A')
 
 export const Route = createFileRoute('/playground/derating')({
   head: () => ({
-    ...seoHead({
-      title: 'Liquid cooling derating simulator (capacity vs room temperature)',
-      description: 'Pick a real product (Vertiv CoolChip CDU 70 and more) or a custom rating point, then drag the operating point along the capacity-vs-room-temperature curve — approach-temperature model anchored to published vendor data.',
-      path: '/playground/derating',
-    }),
+      ...seoHead({
+        title: 'Liquid cooling derating simulator',
+        description: 'Pick a real product or a custom rating point, then drag the operating point along the capacity-vs-room-temperature curve — derating on published vendor data.',
+        path: '/playground/derating',
+        type: 'website',
+      }),
   }),
   component: DeratingTool,
 })

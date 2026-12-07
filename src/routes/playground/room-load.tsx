@@ -4,11 +4,12 @@ import { seoHead } from '~/lib/seo'
 
 export const Route = createFileRoute('/playground/room-load')({
   head: () => ({
-    ...seoHead({
-      title: 'Room load calculator (interactive)',
-      description: 'Can your room host a liquid cooling cabinet? Live heat-to-reject, refrigeration tons, AC spare capacity comparison bar and margin verdict — math shown with your numbers.',
-      path: '/playground/room-load',
-    }),
+      ...seoHead({
+        title: 'Room load calculator (interactive)',
+        description: 'Can your room host a liquid cooling cabinet? Live heat-to-reject, refrigeration tons, AC spare-capacity bar and margin verdict — with the math shown.',
+        path: '/playground/room-load',
+        type: 'website',
+      }),
   }),
   component: RoomLoadTool,
 })

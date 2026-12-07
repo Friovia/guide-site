@@ -19,6 +19,7 @@ export const Route = createFileRoute('/wet-bulb-free-cooling')({
     path: '/wet-bulb-free-cooling',
     title: 'Wet-bulb temperature and free cooling limits (formula + calculator)',
     description: 'Free cooling works when wet-bulb + ~6 K ≤ required coolant temperature. Tropical design wet-bulbs of 28-30 °C leave no margin even for 35 °C loops — the physics behind tropical derating, SS 726 and W-class selection. Live calculator included.',
+    seo: { title: 'Wet-bulb temperature and free cooling', description: 'Free cooling works when wet-bulb + ~6 K ≤ required coolant temperature. Tropical design wet-bulbs of 28–30 °C leave no margin even for 35 °C loops.' },
     article: { title: 'Wet-bulb temperature & free cooling', description: 'Why the tropics cannot free-cool.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: WetBulbPage,

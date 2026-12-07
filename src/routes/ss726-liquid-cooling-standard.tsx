@@ -30,6 +30,7 @@ export const Route = createFileRoute('/ss726-liquid-cooling-standard')({
     path: '/ss726-liquid-cooling-standard',
     title: 'SS 726:2026 explained — Singapore\u2019s tropical liquid cooling standard',
     description: 'SS 726:2026 "Liquid Cooling in Tropical Data Centres", explained from the official preview and launch release: verbatim scope (direct-to-chip; rear-door and two-phase excluded), clause structure (facilities/equipment/commissioning/O&M/risk/sustainability), OCP+ASHRAE references, working group (STT GDC, AirTrunk, Meta, OCP) — and what it means for buyers outside Singapore.',
+    seo: { title: 'SS 726:2026 liquid cooling standard', description: 'Singapore\'s SS 726:2026 "Liquid Cooling in Tropical Data Centres", explained from the official preview and launch release: verbatim scope and clause structure.' },
     article: { title: 'SS 726:2026 — tropical liquid cooling standard', description: 'The world\u2019s first tropical liquid cooling standard, explained from official sources.', datePublished: '2026-11-13', dateModified: '2026-11-13' },
     faq: faqs,
     component: Ss726Page,

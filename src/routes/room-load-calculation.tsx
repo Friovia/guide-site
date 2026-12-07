@@ -22,6 +22,7 @@ export const Route = createFileRoute('/room-load-calculation')({
     path: '/room-load-calculation',
     title: 'Room load calculation for liquid cooling cabinets (with worksheet)',
     description: 'How to check if a room can host a liquid-to-air cooling cabinet: 1.1× IT load rule, refrigeration-ton conversion, worked hospital example, and the full site survey checklist.',
+    seo: { title: 'Room load calculation worksheet', description: 'How to check if a room can host a liquid-to-air cooling cabinet: the 1.1× IT load rule, refrigeration-ton conversion and a worked hospital example.' },
     article: { title: 'Room load calculation: can your room host a liquid cooling cabinet?', description: 'A worksheet, a worked example and a site survey.' },
     faq: faqs,
     component: RoomLoadCalcPage,

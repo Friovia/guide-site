@@ -22,6 +22,7 @@ export const Route = createFileRoute('/liquid-cooling-standards')({
     path: '/liquid-cooling-standards',
     title: 'Liquid cooling standards explained (OCP, ASHRAE, IEC 62368-1, SS 726)',
     description: 'The four standard families governing rack liquid cooling — OCP interconnects, ASHRAE W-classes, IEC 62368-1 Ed.4 safety, SS 726 tropical — and the buying checklist they imply.',
+    seo: { title: 'Liquid cooling standards explained', description: 'Four standard families for rack liquid cooling — OCP interconnects, ASHRAE W-classes, IEC 62368-1 safety, SS 726 tropical — and the buying checklist they imply.' },
     article: { title: 'Liquid cooling standards, explained', description: 'OCP, ASHRAE, IEC 62368-1 and SS 726 mapped to buying decisions.' },
     faq: faqs,
     component: StandardsPage,

@@ -22,6 +22,7 @@ export const Route = createFileRoute('/liquid-cooling-leaks')({
     path: '/liquid-cooling-leaks',
     title: 'Liquid cooling leaks: risk, detection and response',
     description: 'Where liquid cooling leaks actually happen (couplings, clamps, corrosion), how dripless UQD and blind-mate designs mitigate them, and the four-layer detection/response model buyers should demand.',
+    seo: { title: 'Liquid cooling leak detection and risk', description: 'Where liquid cooling leaks happen (couplings, clamps, corrosion), how dripless UQD and blind-mate designs limit them, and the detection model to demand.' },
     article: { title: 'Liquid cooling leaks: risk, detection and response', description: 'Failure points, layered detection, and the questions to ask vendors.' },
     faq: faqs,
     component: LeaksPage,

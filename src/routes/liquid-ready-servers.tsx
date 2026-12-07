@@ -26,6 +26,7 @@ export const Route = createFileRoute('/liquid-ready-servers')({
     path: '/liquid-ready-servers',
     title: 'Liquid-ready servers: the five compatibility checks',
     description: 'What "DLC-ready" means, the five compatibility checks (cold plate coverage, UQD couplings, W-class, flow/pressure, serviceability), and why OCP-standard interfaces protect you from vendor lock-in.',
+    seo: { title: 'Liquid-ready server compatibility', description: 'What "DLC-ready" means and the five compatibility checks: cold plate coverage, UQD couplings, W-class, flow and pressure, and serviceability.' },
     article: { title: 'Liquid-ready servers: what to check before you buy', description: 'The five checks that make a server compatible with a liquid cooling rack.' },
     faq: faqs,
     component: LiquidReadyServersPage,

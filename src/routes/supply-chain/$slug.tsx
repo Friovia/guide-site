@@ -1,7 +1,28 @@
 import { createFileRoute, notFound, Link } from '@tanstack/react-router'
 import { pageRoute } from '~/lib/page'
+import { SITE } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { getProfile, profilesUpdated, segmentContext, factValue, type VendorProfile } from '~/lib/vendor-profiles'
+
+// Search listing for a profile: at most 60 characters including the site name, and a
+// description of at most 160. A long company name drops the "vendor profile" qualifier
+// before it drops the site name; the description leads with the name and carries as much
+// of the tagline as fits, cut at a word boundary.
+const SITE_SUFFIX = ` · ${SITE.name}`
+function profileTitle(name: string): string {
+  const options = [`${name} — liquid cooling vendor profile`, `${name} liquid cooling profile`, name]
+  return options.find(t => [...t].length + [...SITE_SUFFIX].length <= 60) ?? name
+}
+const DESC_TAIL = ' Sourced facts: headquarters, ownership, liquid cooling products, key events.'
+function profileDescription(name: string, tagline: string): string {
+  const room = 160 - [...DESC_TAIL].length
+  const chars = [...`${name}: ${tagline.trim()}`]
+  if (chars.length <= room) return chars.join('') + DESC_TAIL
+  const cut = chars.slice(0, room - 1).join('')
+  const lastSpace = cut.lastIndexOf(' ')
+  const head = (lastSpace > name.length ? cut.slice(0, lastSpace) : cut).trimEnd()
+  return head + (/[.!?]$/.test(head) ? '' : '…') + DESC_TAIL
+}
 
 // Segment → related concept pages on this site. Engineering navigation, not a claim.
 const SEGMENT_RELATED: Record<string, { path: string; label: string }[]> = {
@@ -32,8 +53,8 @@ export const Route = createFileRoute('/supply-chain/$slug')({
     if (!p) return {}
     return pageRoute({
       path: `/supply-chain/${p.slug}`,
-      title: `${p.name} — liquid cooling vendor profile`,
-      description: `${p.tagline} Verified facts only: HQ, ownership, liquid-cooling product lines and key events, each with a source link. Part of the liquid cooling supply chain map.`,
+      title: profileTitle(p.name),
+      description: profileDescription(p.name, p.tagline),
       article: { title: `${p.name} vendor profile`, description: p.tagline, datePublished: profilesUpdated, dateModified: profilesUpdated },
       faq: p.faq,
       component: () => null, // head-only use; the real component is bound below

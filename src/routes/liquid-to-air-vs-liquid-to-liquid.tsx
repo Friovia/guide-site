@@ -26,6 +26,7 @@ export const Route = createFileRoute('/liquid-to-air-vs-liquid-to-liquid')({
     path: '/liquid-to-air-vs-liquid-to-liquid',
     title: 'Liquid-to-air vs liquid-to-liquid (L2A vs L2L) — the CDU form factor axis',
     description: 'L2A rejects rack heat into room air through a sealed loop — no facility water. L2L hands the heat to facility water and scales to megawatts. The comparison table, the room rule (1.1 × IT), derating behavior, and which one a 20–50 kW micro data center needs.',
+    seo: { title: 'Liquid-to-air vs liquid-to-liquid CDU', description: 'L2A (liquid-to-air) rejects rack heat into room air through a sealed loop; L2L (liquid-to-liquid) hands it to facility water. Comparison table and room rule.' },
     article: { title: 'L2A vs L2L — the CDU form factor axis', description: 'The two direct-to-chip heat rejection architectures compared.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
     component: L2aVsL2lPage,

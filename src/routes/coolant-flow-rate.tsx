@@ -19,6 +19,7 @@ export const Route = createFileRoute('/coolant-flow-rate')({
     path: '/coolant-flow-rate',
     title: 'Coolant flow rate formula (L/min from kW and ΔT)',
     description: 'Coolant flow rate formula: flow [L/min] = P [kW] × 60 / (4.186 × ΔT [°C]). Worked example — 50 kW at ΔT 8 °C needs 89.6 L/min — plus a live calculator and the three mistakes that oversize loops.',
+    seo: { title: 'Coolant flow rate calculator (L/min)', description: 'Flow [L/min] = P [kW] × 60 / (4.186 × ΔT [°C]). Worked example — 50 kW at ΔT 8 °C needs 89.6 L/min — plus a live calculator and three common mistakes.' },
     article: { title: 'Coolant flow rate', description: 'L/min from kW and ΔT, with a live calculator.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: FlowPage,

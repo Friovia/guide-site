@@ -4,11 +4,12 @@ import { LoopSim } from '~/components/LoopSim'
 
 export const Route = createFileRoute('/playground/')({
   head: () => ({
-    ...seoHead({
-      title: 'Playground — interactive liquid cooling tools',
-      description: 'Interactive liquid cooling playground: kernel-driven rack configurator, live coolant-loop simulator, rack builder, capacity derating simulator, room load calculator — learn by moving numbers, all in-browser.',
-      path: '/playground',
-    }),
+      ...seoHead({
+        title: 'Interactive liquid cooling tools',
+        description: 'Interactive liquid cooling tools: a kernel-driven rack configurator, a live coolant-loop simulator, rack builder, derating simulator and room load calculator.',
+        path: '/playground',
+        type: 'website',
+      }),
   }),
   component: PlaygroundPage,
 })

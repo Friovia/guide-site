@@ -28,6 +28,7 @@ export const Route = createFileRoute('/liquid-cooling-cost')({
     path: '/liquid-cooling-cost',
     title: 'What drives the cost of liquid cooling?',
     description: 'Why nobody publishes liquid cooling prices: the cost stack (capacity, architecture, redundancy, monitoring, certification, install) and how to make vendors quote comparable scopes.',
+    seo: { title: 'What drives liquid cooling cost?', description: 'Why nobody publishes liquid cooling prices: the cost stack (capacity, architecture, redundancy, monitoring, install) and how to get comparable quotes.' },
     article: { title: 'What drives the cost of liquid cooling?', description: 'The cost stack and fair quote comparison.' },
     faq: faqs,
     component: CostPage,

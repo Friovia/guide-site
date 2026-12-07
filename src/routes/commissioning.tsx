@@ -18,6 +18,7 @@ export const Route = createFileRoute('/commissioning')({
     path: '/commissioning',
     title: 'Commissioning a liquid-cooled rack — 8-step acceptance sequence',
     description: 'Liquid cooling commissioning: dry pressure test, fill & purge, flow verification against the calculated L/min, pressure survey, dew-point check, leak-system test, staged load ramp, baseline snapshot — with pass criteria for each step.',
+    seo: { title: 'Liquid cooling commissioning: 8 steps', description: 'Liquid cooling commissioning in eight steps, from the dry pressure test and fill-and-purge to the leak-system test, staged load ramp and baseline snapshot.' },
     article: { title: 'Commissioning a liquid-cooled rack', description: 'From empty pipes to signed acceptance.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: CommissioningPage,

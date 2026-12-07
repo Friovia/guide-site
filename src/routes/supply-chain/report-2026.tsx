@@ -98,6 +98,10 @@ export const Route = createFileRoute('/supply-chain/report-2026')({
     path: '/supply-chain/report-2026',
     title: `State of the liquid cooling supply chain 2026 — ${fmt(s.companies)} companies, ${s.segments} segments`,
     description: `A dated, reproducible count of the data center liquid cooling supply chain: ${fmt(s.companies)} companies across ${s.segments} segments, where they are headquartered${o ? `, who owns them (${pctText(listedShare)} listed or owned by listed groups)` : ''} and the ownership changes of 2023-2026, each traced to an official source.`,
+    seo: {
+      title: 'Liquid cooling supply chain report 2026',
+      description: `A dated, reproducible count of the liquid cooling supply chain: ${fmt(s.companies)} companies in ${s.segments} segments — where they are headquartered, who owns them and who bought whom.`,
+    },
     article: { title: 'State of the liquid cooling supply chain, 2026', description: 'A dated count of who makes data center liquid cooling.', datePublished: '2026-12-02', dateModified: report.generatedAt },
     faq: faqs,
     component: ReportPage,

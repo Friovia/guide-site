@@ -18,6 +18,7 @@ export const Route = createFileRoute('/rfq-scope-checklist')({
     path: '/rfq-scope-checklist',
     title: 'Liquid cooling RFQ scope checklist — 12 line items',
     description: 'RFQ checklist that makes liquid cooling quotes comparable: capacity at your ambient, heat capture %, facility interfaces, redundancy, UQD/ORv3 interconnects, fluid warranty terms, monitoring scope, leak response, certifications, commissioning acceptance, service SLA, and written derating curves.',
+    seo: { title: 'Liquid cooling RFQ scope checklist', description: 'Twelve line items that make liquid cooling quotes comparable: capacity at your ambient, heat capture, facility interfaces, redundancy, interconnects and SLAs.' },
     article: { title: 'RFQ scope checklist', description: 'Twelve line items that make quotes comparable.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
     component: RfqPage,
