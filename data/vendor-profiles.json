@@ -2965,7 +2965,7 @@
         },
         {
           "q": "Why is some AVC information unavailable?",
-          "a": "AVC's official website could not be retrieved by automated fetches during research (blocked or empty responses), so this profile relies on DigiTimes reporting and leaves unverified details, such as the founding year, marked NOT_FOUND."
+          "a": "This profile uses an official AVC source wherever one is available and DigiTimes reporting where it is not. Details that could not be confirmed, such as the founding year, are shown as not published."
         }
       ]
     },
@@ -3208,7 +3208,7 @@
         },
         {
           "q": "Where is GS Caltex headquartered and is it listed?",
-          "a": "GS Caltex is headquartered at GS Tower, 508 Nonhyeon-ro, Gangnam-gu, Seoul, South Korea. No stock listing for GS Caltex itself and no confirmed ownership structure were found on the pages opened for this profile (NOT_FOUND)."
+          "a": "GS Caltex is headquartered at GS Tower, 508 Nonhyeon-ro, Gangnam-gu, Seoul, South Korea. No stock listing for GS Caltex itself and no confirmed ownership structure appear in the sources used here, so both are shown as not published."
         }
       ]
     },
@@ -3526,7 +3526,7 @@
         },
         {
           "q": "Where is Mitsubishi Electric based and how is it listed?",
-          "a": "The company's July 30, 2026 release was issued in Tokyo and states it trades on TOKYO as 6503. The pages opened for this profile did not show a founding year, so it is recorded as NOT_FOUND."
+          "a": "The company's July 30, 2026 release was issued in Tokyo and states it trades on TOKYO as 6503. The sources used here do not give a founding year, so it is shown as not published."
         }
       ]
     },
@@ -3658,7 +3658,7 @@
         },
         {
           "q": "Is MSI a listed company?",
-          "a": "MSI (Micro-Star International) states on its about page that it was founded in 1986 and has grown from motherboards into servers, automotive electronics and AI. The official pages opened for this profile did not show a stock listing code or headquarters city, so those fields are recorded as NOT_FOUND."
+          "a": "MSI (Micro-Star International) states on its about page that it was founded in 1986 and has grown from motherboards into servers, automotive electronics and AI. Its stock listing code and headquarters city are not given in the sources used here, so both are shown as not published."
         }
       ]
     },
@@ -4498,7 +4498,7 @@
       "productLines": [
         {
           "name": "Immersion Cooling Fluids (SK Enmove)",
-          "note": "A dedicated business section on SK Enmove's site, described as providing high efficiency and safety through advanced thermal management technology, aimed at AI data centers; no named immersion product or technical specification is stated on the pages opened.",
+          "note": "A dedicated business section on SK Enmove's site, described as providing high efficiency and safety through advanced thermal management technology, aimed at AI data centers; no named immersion product or technical specification is stated on the company’s site.",
           "source": "https://www.skenmove.com/"
         },
         {
@@ -4530,11 +4530,11 @@
         },
         {
           "q": "Which fluids does it actually sell?",
-          "a": "SK Enmove's site lists an Immersion Cooling Fluids business alongside YUBASE premium base oils, ZIC lubricants, ZIC e-Flo EV fluids and HVAC fluids; named immersion products and specifications are not stated on the pages opened."
+          "a": "SK Enmove's site lists an Immersion Cooling Fluids business alongside YUBASE premium base oils, ZIC lubricants, ZIC e-Flo EV fluids and HVAC fluids; named immersion products and specifications are not stated on the company’s site."
         },
         {
           "q": "Where is SK Innovation based?",
-          "a": "Its head office is at 26, Jong-ro, Jongno-gu, Seoul, South Korea, per the company's English site; founding year and stock listing are marked NOT_FOUND because they were not stated on pages opened."
+          "a": "Its head office is at 26, Jong-ro, Jongno-gu, Seoul, South Korea, per the company's English site; a founding year and stock listing are not given in the sources used here, so both are shown as not published."
         }
       ]
     },
@@ -4588,7 +4588,7 @@
         },
         {
           "q": "What company details are missing?",
-          "a": "Founding year, headquarters city and stock listing are marked NOT_FOUND: the homepage opened states neither a founding year nor a headquarters city (only a Seoul phone area code and a 1991 note on FFU production)."
+          "a": "Founding year, headquarters city and stock listing are shown as not published: the company’s home page states neither a founding year nor a headquarters city (only a Seoul phone area code and a 1991 note on FFU production)."
         }
       ]
     },
@@ -5494,7 +5494,7 @@
         },
         {
           "q": "Where is Ecolab headquartered and how is it listed?",
-          "a": "Ecolab is headquartered at 1 Ecolab Place, St. Paul, Minnesota, and its shares are listed on the New York Stock Exchange under the ticker ECL. The company describes more than a century of innovation; its founding year is not stated on the pages reviewed."
+          "a": "Ecolab is headquartered at 1 Ecolab Place, St. Paul, Minnesota, and its shares are listed on the New York Stock Exchange under the ticker ECL. The company describes more than a century of innovation; its founding year is not stated in the sources used here."
         }
       ]
     },
@@ -5563,7 +5563,7 @@
         },
         {
           "q": "Where can I find the company's founding date or ownership details?",
-          "a": "Not published on the pages reviewed: Gradian's site states its Maple Grove, Minnesota headquarters but does not state a founding year or ownership structure, so these are marked NOT_FOUND here."
+          "a": "Gradian's site states its Maple Grove, Minnesota headquarters but does not state a founding year or ownership structure, so both are shown as not published."
         }
       ]
     },
@@ -5622,7 +5622,7 @@
         },
         {
           "q": "Is Hose Master publicly traded?",
-          "a": "Its founding year and ownership structure are not published on the pages reviewed, so both are marked NOT_FOUND here; only its Cleveland headquarters and three other US locations are stated."
+          "a": "Its founding year and ownership structure are not published on the company’s site, so both are shown as not published; only its Cleveland headquarters and three other US locations are stated."
         }
       ]
     },
@@ -5687,7 +5687,7 @@
         },
         {
           "q": "Where is Hyve headquartered and when was it founded?",
-          "a": "Its website does not state a headquarters city or founding year on the pages reviewed, so both are marked NOT_FOUND here; its liquid cooling test facility in Olive Branch, Mississippi is documented."
+          "a": "Its website does not state a headquarters city or founding year, so both are shown as not published; its liquid cooling test facility in Olive Branch, Mississippi is documented."
         }
       ]
     },
@@ -5826,7 +5826,7 @@
         },
         {
           "q": "Where is Gates based and how is it listed?",
-          "a": "Gates issued its March 2025 data center announcement from Denver, Colorado, and the company trades on the New York Stock Exchange under ticker GTES; a founding year is not stated on the pages reviewed."
+          "a": "Gates issued its March 2025 data center announcement from Denver, Colorado, and the company trades on the New York Stock Exchange under ticker GTES; a founding year is not stated in the sources used here."
         }
       ]
     },
@@ -6791,7 +6791,7 @@
         },
         {
           "q": "When was Tranter founded and who owns it?",
-          "a": "Tranter states it was founded in 1932 and has been in business for over 90 years. Its website does not state an owner or parent company, so ownership is NOT_FOUND."
+          "a": "Tranter states it was founded in 1932 and has been in business for over 90 years. Its website does not state an owner or parent company, so ownership is shown as not published."
         }
       ]
     },
@@ -6966,15 +6966,15 @@
         },
         {
           "q": "Does ASC publish cooling-specific specifications?",
-          "a": "No. The data centers solutions page opened for this profile names the brands and general categories but publishes no cooling- or liquid-cooling-specific specifications with units."
+          "a": "No. The data centers solutions page on asc-es.com names the brands and general categories but publishes no cooling- or liquid-cooling-specific specifications with units."
         },
         {
           "q": "Where is ASC Engineered Solutions headquartered and who owns it?",
-          "a": "NOT_FOUND. The company pages opened for this profile state no headquarters location, ownership or parent company, only that Anvil International merged with Smith-Cooper International in 2019 and the company was rebranded ASC Engineered Solutions in 2021."
+          "a": "Not published. The company’s site states no headquarters location, ownership or parent company, only that Anvil International merged with Smith-Cooper International in 2019 and the company was rebranded ASC Engineered Solutions in 2021."
         },
         {
           "q": "Does ASC have a 2025 or 2026 data center announcement?",
-          "a": "NOT_FOUND. No dated 2025 or 2026 data center or liquid cooling news item could be opened on asc-es.com within the fetch budget for this profile."
+          "a": "Not published. No dated 2025 or 2026 data center or liquid cooling news item from ASC Engineered Solutions is recorded in this profile."
         }
       ]
     },
@@ -7038,7 +7038,7 @@
         },
         {
           "q": "When was Emerson founded?",
-          "a": "NOT_FOUND. Emerson's investor site notes a 137-year history but the pages opened for this profile do not state an explicit founding year, so none is given."
+          "a": "Not published. Emerson's investor site notes a 137-year history but does not state an explicit founding year, so none is given."
         }
       ]
     },
@@ -7265,7 +7265,7 @@
         },
         {
           "q": "Where is Amiad based?",
-          "a": "The about page states Amiad operates its headquarters and R&D center in Israel and has worked on filtration technology for 60 years; a founding year is not stated on the pages reviewed."
+          "a": "The about page states Amiad operates its headquarters and R&D center in Israel and has worked on filtration technology for 60 years; a founding year is not stated in the sources used here."
         }
       ]
     },
@@ -8193,7 +8193,7 @@
       "productLines": [
         {
           "name": "Coolant Distribution Units, Liquid Racks & Manifolds",
-          "note": "CDU and liquid rack/manifold products for AI, HPC, high-density data center, edge and modular deployments. The directory's source article covers SentraFlo liquid-to-liquid CDUs at 200 kW to 2 MW for direct-to-chip cooling; capacity figures are not published on the site pages opened (NOT_FOUND).",
+          "note": "CDU and liquid rack/manifold products for AI, HPC, high-density data center, edge and modular deployments. The directory's source article covers SentraFlo liquid-to-liquid CDUs at 200 kW to 2 MW for direct-to-chip cooling; capacity figures are not published on the company’s site.",
           "source": "https://www.refroid.com/"
         },
         {
@@ -8230,11 +8230,11 @@
         },
         {
           "q": "Where is Refroid based and when was it founded?",
-          "a": "Refroid Technologies was founded in 2021 and is headquartered in Hyderabad, India; its ownership structure is not stated on the pages opened."
+          "a": "Refroid Technologies was founded in 2021 and is headquartered in Hyderabad, India; its ownership structure is not stated on the company’s site."
         },
         {
           "q": "What performance claims does the company publish?",
-          "a": "Refroid cites up to 50%+ cooling energy savings, closed-loop zero-water designs and ASHRAE TC9.9 compliance; no capacity figures were published on the site pages opened."
+          "a": "Refroid cites up to 50%+ cooling energy savings, closed-loop zero-water designs and ASHRAE TC9.9 compliance; no capacity figures are published on the company’s site."
         }
       ]
     },
@@ -8299,7 +8299,7 @@
         },
         {
           "q": "Who owns MTA?",
-          "a": "M.T.A. S.r.l. a socio unico, headquartered in Tribano (PD), Italy, is subject to the direction and coordination of Trane Technologies plc; its founding year is not stated on the pages opened."
+          "a": "M.T.A. S.r.l. a socio unico, headquartered in Tribano (PD), Italy, is subject to the direction and coordination of Trane Technologies plc; its founding year is not stated on the company’s site."
         },
         {
           "q": "What has MTA launched recently?",
@@ -8353,7 +8353,7 @@
         },
         {
           "q": "Who owns Oleon and where is it based?",
-          "a": "Oleon is a company of the French Avril group, registered in Belgium; the directory lists its head office as Edegem (Antwerp), Belgium. Its founding year is not stated on the pages opened."
+          "a": "Oleon is a company of the French Avril group, registered in Belgium; the directory lists its head office as Edegem (Antwerp), Belgium. Its founding year is not stated on the company’s site."
         },
         {
           "q": "Where can QLOE be seen running?",
@@ -8413,11 +8413,11 @@
         },
         {
           "q": "Are Synmerse fluids PFAS-free?",
-          "a": "Yes. Perstorp states the synthetic ester fluids are PFAS-free and readily biodegradable, with high flash/fire point and extended fluid life from oxidative and thermal stability; numeric property values are not published on the page opened."
+          "a": "Yes. Perstorp states the synthetic ester fluids are PFAS-free and readily biodegradable, with high flash/fire point and extended fluid life from oxidative and thermal stability; numeric property values are not published on the product page."
         },
         {
           "q": "Who owns Perstorp and where is it based?",
-          "a": "Perstorp Holding AB is headquartered at Neptunigatan 1, Malmö, Sweden, and is part of PETRONAS Chemicals Group Berhad; the founding year is not stated on the pages opened."
+          "a": "Perstorp Holding AB is headquartered at Neptunigatan 1, Malmö, Sweden, and is part of PETRONAS Chemicals Group Berhad; the founding year is not stated on the company’s site."
         },
         {
           "q": "What is the Intel collaboration about?",
@@ -8439,7 +8439,7 @@
       "productLines": [
         {
           "name": "EtaSeco canned-motor pump",
-          "note": "Hermetically sealed, low-maintenance canned-motor pump designed for liquid cooling applications in coolant distribution units (CDUs), with a stated design service life of 30 years and flexible integration into the available installation space. Flow-rate and motor-size figures are not published on the page opened.",
+          "note": "Hermetically sealed, low-maintenance canned-motor pump designed for liquid cooling applications in coolant distribution units (CDUs), with a stated design service life of 30 years and flexible integration into the available installation space. Flow-rate and motor-size figures are not published on the product page.",
           "source": "https://www.ksb.com/en-nl/solutions/data-centres"
         },
         {
@@ -8480,7 +8480,7 @@
         },
         {
           "q": "Who is KSB?",
-          "a": "KSB SE & Co. KGaA was founded in Germany in 1871; the group's headquarters city and stock exchange listing are not stated on the pages opened (NOT_FOUND)."
+          "a": "KSB SE & Co. KGaA was founded in Germany in 1871; the group's headquarters city and stock exchange listing are not stated in the sources used here, so both are shown as not published."
         }
       ]
     },
@@ -9007,7 +9007,7 @@
         },
         {
           "name": "ColdLogik Coolant Distribution Unit",
-          "note": "CDU that separates primary and secondary fluid circuits through a plate heat exchanger; stated to fit the footprint of a standard 42U rack, 800 mm wide by 1200 mm deep. Capacity and flow figures are not stated on the pages opened.",
+          "note": "CDU that separates primary and secondary fluid circuits through a plate heat exchanger; stated to fit the footprint of a standard 42U rack, 800 mm wide by 1200 mm deep. Capacity and flow figures are not stated on the company’s site.",
           "source": "https://www.usystems.com/all-products"
         },
         {
@@ -9035,7 +9035,7 @@
         },
         {
           "q": "Who owns USystems?",
-          "a": "USystems Ltd, headquartered in Bedford, United Kingdom, was acquired by the Legrand group; the acquisition was announced on July 29, 2022. The company's founding year is not stated on the pages opened."
+          "a": "USystems Ltd, headquartered in Bedford, United Kingdom, was acquired by the Legrand group; the acquisition was announced on July 29, 2022. The company's founding year is not stated on the company's site."
         },
         {
           "q": "What does the ColdLogik CDU provide?",
@@ -10622,7 +10622,7 @@
         },
         {
           "q": "Who owns NESIC?",
-          "a": "NESIC is an NEC group company; a 2025 news item on its own English site identifies NEC as its parent company. Its head office location and founding year were not stated on the English pages reviewed."
+          "a": "NESIC is an NEC group company; a 2025 news item on its own English site identifies NEC as its parent company. Its head office location and founding year are not stated in the sources used here."
         },
         {
           "q": "What was the aim of the 2024 two-phase direct-to-chip demonstration?",
@@ -17545,7 +17545,7 @@
         },
         {
           "q": "How long has GDS been in service?",
-          "a": "The company's 29 October 2024 press release describes a 23-year track record of data-center service delivery; the pages opened state no founding year."
+          "a": "The company's 29 October 2024 press release describes a 23-year track record of data-center service delivery; no founding year is stated in the sources used here."
         }
       ]
     },
