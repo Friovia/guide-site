@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'How much compute fits in a micro data center?',
-    a: 'Air-cooled micro enclosures top out around 6–10 kW per rack (48 kW pods aggregate several racks); above that, physics moves you to direct-to-chip liquid. A single liquid-cooled cabinet carries 20–50 kW of IT — the density band where GPU inference clusters live.',
+    a: 'Air-cooled micro data centers reach about 20 kW per rack (the STULZ Micro DC C-series is rated 4–20 kW, Rittal\u2019s RiMatrix <1–20 kW); larger pods aggregate several racks. Above that, heat moves to liquid: a single liquid-cooled cabinet can carry 20–50 kW of IT — the density band where GPU inference clusters live.',
   },
   {
     q: 'Are micro data centers and edge data centers the same thing?',
@@ -29,9 +29,9 @@ export const Route = createFileRoute('/what-is-a-micro-data-center')({
   ...pageRoute({
     path: '/what-is-a-micro-data-center',
     title: 'What is a micro data center?',
-    description: 'A micro data center is a self-contained enclosure — rack, cooling, power, monitoring, security — deployed where no machine room exists. The definition, the size spectrum from server closet to edge pod, the 20–50 kW density gap, and what "unattended" really requires.',
-    seo: { title: 'What is a micro data center?', description: 'A self-contained enclosure — rack, cooling, power, monitoring — deployed where no machine room exists: definition, size spectrum, and the 20–50 kW density gap.' },
-    article: { title: 'What is a micro data center?', description: 'Definition, size spectrum and the 20–50 kW gap.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
+    description: 'A micro data center is a self-contained enclosure — rack, cooling, power, monitoring, security — deployed where no machine room exists. The definition, the size spectrum from server closet to edge pod, what exists in the 20–50 kW band, and what "unattended" really requires.',
+    seo: { title: 'What is a micro data center?', description: 'A self-contained enclosure — rack, cooling, power, monitoring — deployed where no machine room exists: definition, size spectrum, and the 20–50 kW band.' },
+    article: { title: 'What is a micro data center?', description: 'Definition, size spectrum and the 20–50 kW band.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
     component: MicroDcPage,
   }),
@@ -63,7 +63,7 @@ function MicroDcPage() {
           <tbody>
             <tr><th>Class</th><th>Scale</th><th>What it looks like</th><th>Named examples (sourced)</th></tr>
             <tr><td><b>Server closet / IT room</b></td><td>1–10 kW</td><td>Racks in a repurposed room; building AC does the cooling</td><td>What ~10% of enterprise IT runs on (Uptime 2025)</td></tr>
-            <tr><td><b>Micro data center</b></td><td>1–50 kW per enclosure</td><td>Sealed enclosure with integrated cooling, UPS, monitoring</td><td>Schneider/Vertiv micro enclosures; sealed liquid cabinets at 20–50 kW</td></tr>
+            <tr><td><b>Micro data center</b></td><td>1–50 kW per enclosure</td><td>Sealed enclosure with integrated cooling, UPS, monitoring</td><td>Schneider and Vertiv micro enclosures (≈3.5 kW); STULZ Micro DC to 20 kW on air</td></tr>
             <tr><td><b>Edge pod / container</b></td><td>48–150+ kW</td><td>Containerized multi-rack modules at tower/aggregation sites</td><td>EdgeMicro 48 kW pods; Vapor IO VEM-150 (150 kW, lights-out)</td></tr>
             <tr><td><b>Modular DC building</b></td><td>100 kW–MW</td><td>Purpose-built modular buildings on campus or national-lab sites</td><td>HPE POD hosting Bristol's Isambard-AI (~5 MW, DLC)</td></tr>
           </tbody>
@@ -71,14 +71,15 @@ function MicroDcPage() {
         <figcaption>Not official standards — working classes anchored to named, sourced deployments.</figcaption>
       </figure>
 
-      <h2>The density gap nobody packaged</h2>
+      <h2>The 20–50 kW band</h2>
       <p style={{ maxWidth: '680px' }}>
-        Air-cooled micro enclosures cluster at <b>6–10 kW per rack</b> — beyond that, server fans
-        and room AC stop cooperating. Facility-water liquid cooling starts where rows of racks
-        justify the plumbing (~70 kW+ as components, not cabinets). Between them sits the
-        <b> 20–50 kW band</b>: exactly what a GPU inference cluster occupies. Sealed liquid-to-air
-        cabinets exist to fill that band — <a href="/liquid-to-air-vs-liquid-to-liquid">L2A
-        architecture</a>, no facility water.
+        Air-cooled micro data centers reach about <b>20 kW per rack</b> (STULZ Micro DC C-series
+        4–20 kW, Rittal &lt;1–20 kW). Facility-water liquid cooling starts with rack-level CDUs at
+        about 40 kW and scales up from there. Between them sits the <b>20–50 kW band</b> — exactly
+        what a GPU inference cluster occupies. <a href="/liquid-to-air-vs-liquid-to-liquid">Liquid-to-air</a> is
+        the architecture that fits it, and it exists as a component (rack-level CDUs from 22 kW); a
+        single turnkey cabinet built on it we could not find — the{' '}
+        <a href="/cabinet-comparison">cabinet comparison</a> lists what does exist, with sources.
       </p>
 
       <h2>What "unattended" actually requires</h2>

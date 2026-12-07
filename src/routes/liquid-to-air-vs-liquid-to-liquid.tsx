@@ -88,9 +88,12 @@ function L2aVsL2lPage() {
         A single 20–50 kW cabinet in a hospital technical room, a department lab or an edge site has
         no facility water — and should not build any. <b>L2A is the architecture of rooms that were
         never meant to be data centers;</b> L2L is the architecture of buildings that already are.
-        The scaling break is real: air-based micro enclosures cluster around 6–10 kW per rack, and
-        facility-water liquid starts where rows of racks justify the plumbing. The 20–50 kW band is
-        exactly the gap L2A cabinets exist to fill.
+        The scaling break is real: air-based micro data centers reach about 20 kW per rack, and
+        facility-water liquid starts with rack-level CDUs at about 40 kW. The 20–50 kW band is where
+        L2A fits. As a component it is there — <a href="https://info.boydcorp.com/hubfs/Thermal/Liquid-Cooling/CDU-Comparison.pdf" rel="noopener">Boyd&rsquo;s
+        RAA22 and RAA32</a> are in-rack liquid-to-air CDUs rated 22 and 32 kW. As a single turnkey
+        cabinet we could not find one; the <a href="/cabinet-comparison">cabinet comparison</a> shows
+        what does exist.
       </p>
 
       <h2>Related pages</h2>

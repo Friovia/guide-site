@@ -20,8 +20,9 @@ function CabinetComparisonPage() {
       <p className="updated">Data layer updated {data.updated} · every row links to its source</p>
       <h1>Small-scale cooling cabinet comparison</h1>
       <p style={{ maxWidth:"700px" }}>
-        Every rack-level cooling product we could verify for micro data center use (≤120 kW class).
-        This segment does not publish prices — treat any number a vendor gives you as an opening position.
+        Every rack-level cooling product we could verify for micro data center use (about 120 kW and
+        below), plus the closest liquid-to-air product above that class. This segment does not publish
+        prices — treat any number a vendor gives you as an opening position.
       </p>
 
       <figure className="fig" style={{ marginInline:"0" }}>
@@ -51,16 +52,28 @@ function CabinetComparisonPage() {
 
       <h2>The gap</h2>
       <p style={{ maxWidth:"700px" }}>{data.gap_statement}</p>
+      <ul style={{ maxWidth:"700px" }}>
+        {data.gap_context.map(g => (
+          <li key={g.text}>
+            {g.text}{' '}
+            {g.sources.map((s, i) => (
+              <span key={s.url}>{i > 0 && ' · '}<a className="src" href={s.url} rel="noopener">{s.label} ↗</a></span>
+            ))}
+          </li>
+        ))}
+      </ul>
 
       <h2>Caveats</h2>
       <ul className="src">
         {data.caveats.map(c => <li key={c}>{c}</li>)}
       </ul>
 
-      <h2>Looking for a turnkey 20-50 kW cabinet?</h2>
+      <h2>Looking for a 20-50 kW cabinet that plugs in?</h2>
       <p style={{ maxWidth:"700px" }}>
-        This guide stays vendor-neutral. Vendors building in this gap can be found via search;
-        we don't endorse listings here. Methodology: manufacturer pages, datasheets and trade press only.
+        The question to put to any vendor is where the heat goes and what has to be built for it —
+        the <a href="/rfq-scope-checklist">RFQ checklist</a> turns that into line items. This guide stays
+        vendor-neutral and does not endorse listings. Methodology: manufacturer pages, datasheets and
+        trade press only.
       </p>
     </main>
   )

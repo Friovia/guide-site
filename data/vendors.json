@@ -1,6 +1,6 @@
 {
   "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-12-01.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "segments": [
     {
       "id": "materials",
@@ -2551,7 +2551,7 @@
     {
       "id": "micro-dc",
       "label": "Small-scale / micro DC (the 20-50 kW frontier)",
-      "note": "Our comparison data layer tracks this segment: air-cooled micro DCs stop ~10 kW; liquid turnkey starts at component level. The middle is the gap.",
+      "note": "Our comparison data tracks this segment: air-cooled micro data centers reach about 20 kW, and the liquid products inside 20-50 kW are mostly components. A single plug-and-play cabinet that rejects its heat into room air we could not find.",
       "companies": [
         {
           "name": "Schneider Electric",

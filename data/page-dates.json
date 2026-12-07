@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-07",
   "pages": {
     "/": {
-      "modified": "2026-12-06"
+      "modified": "2026-12-07"
     },
     "/approach-temperature": {
       "published": "2026-10-08",
@@ -11,17 +11,17 @@
     },
     "/ar": {
       "published": "2026-11-09",
-      "modified": "2026-11-10"
+      "modified": "2026-12-07"
     },
     "/ashrae-w-classes": {
       "published": "2026-10-08",
       "modified": "2026-11-17"
     },
     "/cabinet-comparison": {
-      "modified": "2026-11-23"
+      "modified": "2026-12-07"
     },
     "/changelog": {
-      "modified": "2026-12-02"
+      "modified": "2026-12-07"
     },
     "/cold-plate-vs-immersion": {
       "modified": "2026-11-17"
@@ -40,7 +40,7 @@
     },
     "/es": {
       "published": "2026-11-09",
-      "modified": "2026-11-10"
+      "modified": "2026-12-07"
     },
     "/floor-loading": {
       "published": "2026-10-08",
@@ -80,7 +80,7 @@
     },
     "/liquid-to-air-vs-liquid-to-liquid": {
       "published": "2026-11-17",
-      "modified": "2026-11-17"
+      "modified": "2026-12-07"
     },
     "/maintenance-schedule": {
       "published": "2026-10-08",
@@ -101,7 +101,7 @@
       "modified": "2026-11-23"
     },
     "/playground/derating": {
-      "modified": "2026-11-23"
+      "modified": "2026-12-07"
     },
     "/playground/rack-builder": {
       "modified": "2026-11-23"
@@ -120,7 +120,7 @@
     },
     "/rfq-scope-checklist": {
       "published": "2026-10-08",
-      "modified": "2026-11-17"
+      "modified": "2026-12-07"
     },
     "/room-ac-load": {
       "published": "2026-10-08",
@@ -139,11 +139,11 @@
     },
     "/state-of-liquid-cooling-2026": {
       "published": "2026-10-08",
-      "modified": "2026-11-23"
+      "modified": "2026-12-07"
     },
     "/supply-chain": {
       "published": "2026-10-08",
-      "modified": "2026-12-02"
+      "modified": "2026-12-07"
     },
     "/supply-chain/report-2026": {
       "published": "2026-12-02",
@@ -151,7 +151,7 @@
     },
     "/tdp-to-rack-kw": {
       "published": "2026-10-08",
-      "modified": "2026-11-17"
+      "modified": "2026-12-07"
     },
     "/uqd-quick-disconnects": {
       "published": "2026-10-08",
@@ -166,7 +166,7 @@
     },
     "/what-is-a-micro-data-center": {
       "published": "2026-11-17",
-      "modified": "2026-11-17"
+      "modified": "2026-12-07"
     },
     "/what-is-liquid-cooling": {
       "modified": "2026-11-17"

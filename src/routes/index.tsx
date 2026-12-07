@@ -121,7 +121,7 @@ function HomePage() {
           <Row href="/supply-chain" title="Supply chain map" desc={`${companyCount} companies across ${segmentCount} segments, chips to heat rejection — every row sourced; free listings, never paid`} />
           <Row href="/supply-chain/report-2026" title="Supply chain report 2026" desc="A dated, reproducible count of the directory: who owns whom, 29 ownership changes of 2023–2026, geography and age of the industry — each traced to an official source" />
           <Row href="/news" title="Industry radar" desc="News plus the curated milestone timeline — every item sourced, nothing invented" />
-          <Row href="/state-of-liquid-cooling-2026" title="State of 2026" desc="The annual digest: what changed, and the 20-50 kW turnkey gap that still doesn't exist" />
+          <Row href="/state-of-liquid-cooling-2026" title="State of 2026" desc="The annual digest: what changed in 2026, and the 20-50 kW plug-and-play cabinet we still could not find" />
           <Row href="/glossary" title="Glossary" desc="50+ self-contained, anchorable definitions — DLC, UQD, W-class, approach temperature…" />
           <Row href="/uqd-quick-disconnects" title="UQD quick disconnects" desc="The OCP coupling family UQD04-UQD40, tabulated by nominal flow" />
           <Row href="/orv3-manifold" title="ORv3 manifold spec" desc="The OCP Open Rack V3 blind-mate manifold in numbers: pressures, ports, valves and flow distribution" />

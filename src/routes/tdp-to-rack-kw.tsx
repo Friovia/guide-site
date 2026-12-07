@@ -36,9 +36,9 @@ function TdpPage() {
   const nodeKw = ((gN * gW + cN * cW) * 1.2) / 1000
   const rackKw = nodeKw * Math.max(nodes || 1, 1)
   const verdict =
-    rackKw > 50 ? { text: `❌ ${rackKw.toFixed(0)} kW — beyond single-cabinet liquid-to-air territory; needs liquid-to-liquid and facility water`, style: { borderColor: 'var(--heat)', color: 'var(--heat)' } }
+    rackKw > 50 ? { text: `❌ ${rackKw.toFixed(0)} kW — beyond the 20-50 kW single-cabinet band; larger liquid-to-air CDUs exist, but facility-water liquid-to-liquid is the usual route at this size`, style: { borderColor: 'var(--heat)', color: 'var(--heat)' } }
     : rackKw > 30 ? { text: `⚠️ ${rackKw.toFixed(0)} kW — 50 kW-class cabinet territory, and only in a cool room (derating!)`, style: { borderColor: 'var(--warn)', color: 'var(--warn)' } }
-    : { text: `✅ ${rackKw.toFixed(0)} kW — inside the 20-50 kW turnkey cabinet band`, style: { borderColor: 'var(--ok)', color: 'var(--ok)' } }
+    : { text: `✅ ${rackKw.toFixed(0)} kW — inside the 20-50 kW single-cabinet liquid-to-air band`, style: { borderColor: 'var(--ok)', color: 'var(--ok)' } }
 
   return (
     <main className="container" style={{ padding:"40px 20px" }}>

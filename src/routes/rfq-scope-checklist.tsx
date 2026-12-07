@@ -64,7 +64,7 @@ function RfqPage() {
       <h2>How to run it</h2>
       <ul>
         <li>Send the table as a mandatory annex; "see datasheet" is not an answer to item 1 or 12.</li>
-        <li>Score vendors on the <a href="/cabinet-comparison">comparison table</a> after answers arrive — gaps become visible, e.g. the 20-50 kW turnkey void.</li>
+        <li>Score vendors on the <a href="/cabinet-comparison">comparison table</a> after answers arrive — gaps become visible, for example whether a 20-50 kW offer is one cabinet or a set of components.</li>
         <li>Walk the site with the <a href="/site-survey">survey checklist</a> before the RFQ so items in line 3 are your numbers, not the vendor's assumptions.</li>
       </ul>
 

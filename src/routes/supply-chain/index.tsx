@@ -148,7 +148,7 @@ function SupplyChainPage() {
       <ul>
         <li><b>Consolidation is real:</b> Schneider took control of Motivair (2025), Eaton bought Boyd Thermal and Ecolab bought CoolIT (2026). Ownership shifts faster than this page — verify before contracting.</li>
         <li><b>Interop lives in the middle boxes.</b> If your cold plates, CDU and couplings all speak OCP (UQD, ORv3), you can mix rows across vendors — that is the whole lock-in defense (<a href="/uqd-quick-disconnects">UQD table</a>).</li>
-        <li><b>The 20-50 kW frontier is thin.</b> The micro-DC segment still shows the gap our <a href="/cabinet-comparison">comparison data</a> documents — air cabinets stop ~10 kW, liquid turnkeys barely exist.</li>
+          <li><b>The 20–50 kW band is thinly served.</b> The micro-DC segment shows the same pattern as our <a href="/cabinet-comparison">comparison data</a>: air-cooled cabinets reach about 20 kW, and the liquid products inside the band are mostly components.</li>
       </ul>
 
       <h2>List your company</h2>

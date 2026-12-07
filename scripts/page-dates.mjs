@@ -76,6 +76,10 @@ const PROFILE_FILES = ['data/vendor-profiles.json', 'src/routes/supply-chain/$sl
 // content; those commits are skipped, except the de-CJK pass, which did edit page text.
 const PORT_WINDOW = ['2026-11-13T17:00', '2026-11-13T23:59']
 const inPortWindow = (when, subject) => when >= PORT_WINDOW[0] && when <= PORT_WINDOW[1] && !/^de-CJK/.test(subject)
+// Commits that changed only head metadata or JSON-LD wording, not what a reader sees on the
+// page. They must not make every page look freshly rewritten.
+const METADATA_ONLY = [/^Search titles and descriptions within 60/, /^Vendor profiles: take the research process/]
+const isMetadataOnly = (subject) => METADATA_ONLY.some(re => re.test(subject ?? ''))
 const log = execFileSync('git', ['log', '--no-merges', '--format=%x01%aI%x02%s', '--name-only'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 })
 const lastCommit = new Map()
 for (const record of log.split('\x01')) {
@@ -83,7 +87,7 @@ for (const record of log.split('\x01')) {
   if (nl < 0) continue
   const [when, subject] = record.slice(0, nl).split('\x02')
   const date = when.slice(0, 10)
-  if (inPortWindow(when, subject ?? '')) continue
+  if (inPortWindow(when, subject ?? '') || isMetadataOnly(subject)) continue
   for (let file of record.slice(nl + 1).split('\n')) {
     file = file.trim().replace(/^"|"$/g, '')
     if (!file || lastCommit.has(file)) continue
@@ -94,11 +98,20 @@ for (const record of log.split('\x01')) {
     lastCommit.set(file, date)
   }
 }
+// Uncommitted edits count too, so the file can be regenerated in the same commit as the
+// content change it describes. (The news-bot workflow rewrites data/news.json and
+// data/meta.json every day; those two are handled at build time and are not "dirty" here.)
+const TODAY = new Date().toISOString().slice(0, 10)
+const NEWS_FILES = new Set(['data/news.json', 'data/meta.json', 'public/newsfeed.xml'])
+const dirty = new Set(execFileSync('git', ['status', '--porcelain', '--untracked-files=all'], { cwd: ROOT, encoding: 'utf8' })
+  .split('\n').map(l => l.slice(3).trim().replace(/^"|"$/g, '')).filter(f => f && !NEWS_FILES.has(f)))
 const lastContentCommit = (files) => {
   let newest
   for (const abs of files) {
-    const d = lastCommit.get(rel(abs))
+    const path = rel(abs)
+    const d = lastCommit.get(path)
     if (d && d >= CONTENT_EPOCH && (!newest || d > newest)) newest = d
+    if (dirty.has(path) && (!newest || TODAY > newest)) newest = TODAY
   }
   return newest
 }

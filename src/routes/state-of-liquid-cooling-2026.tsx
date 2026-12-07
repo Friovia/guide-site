@@ -5,7 +5,7 @@ import { PageToc } from '~/components/PageToc'
 const faqs = [
   {
     q: 'Is liquid cooling mainstream in 2026?',
-    a: 'Above roughly 30 kW per rack, yes — direct-to-chip is the default once accelerators pass 700 W and rack-scale systems pass 100 kW. Below 30 kW, sealed air-cooled micro data centers remain viable, and the turnkey liquid cabinet for the 20-50 kW middle ground is still an open market gap.',
+      a: 'Above roughly 30 kW per rack, yes — direct-to-chip is the default once accelerators pass 700 W and rack-scale systems pass 100 kW. Below 30 kW, sealed air-cooled micro data centers remain viable, with current lines reaching about 20 kW. For the 20–50 kW middle ground the components exist — liquid-to-air CDUs down to 22 kW — but we could not find a single cabinet that connects to power and network and rejects its heat into room air.',
   },
   {
     q: 'Has the Rubin generation started shipping?',
@@ -21,9 +21,9 @@ export const Route = createFileRoute('/state-of-liquid-cooling-2026')({
   ...pageRoute({
     path: '/state-of-liquid-cooling-2026',
     title: 'State of liquid cooling 2026 — annual digest',
-    description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW; PG25 water-glycol wins the fluid question after 3M\u2019s PFAS exit; OCP/ASHRAE/SS 726 standards consolidate; the tropics become the main event; and the 20-50 kW turnkey cabinet gap persists.',
-    seo: { title: 'State of liquid cooling 2026', description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW, PG25 wins the fluid question after 3M\'s PFAS exit, standards consolidate and the tropics lead.' },
-    article: { title: 'State of liquid cooling, 2026', description: 'The annual digest: what changed and what still does not exist.', datePublished: '2026-10-08', dateModified: '2026-10-12' },
+      description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW; PG25 water-glycol wins the fluid question after 3M\u2019s PFAS exit; OCP/ASHRAE/SS 726 standards consolidate; the tropics become the main event; and the 20-50 kW plug-and-play cabinet that rejects heat into room air still did not turn up.',
+      seo: { title: 'State of liquid cooling 2026', description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW, PG25 wins the fluid question after 3M\'s PFAS exit, standards consolidate and the tropics lead.' },
+      article: { title: 'State of liquid cooling, 2026', description: 'The annual digest: what changed, and what we still could not find.', datePublished: '2026-10-08', dateModified: '2026-10-12' },
     faq: faqs,
     component: State2026Page,
   }),
@@ -43,8 +43,9 @@ function State2026Page() {
             racks NVIDIA rates at up to 227 kW, 100%-liquid and fed with 45 °C warm water — is in
             production shipping (Supermicro, September 2026). Fluorinated fluids are gone
             (3M exited PFAS manufacturing at end-2025), leaving PG25 water-glycol as the default.
-            Standards matured (OCP ORv3, SS 726:2026 for the tropics). What still does not exist:
-            a turnkey, facility-free liquid cabinet in the 20-50 kW class — the gap this site tracks.
+            Standards matured (OCP ORv3, SS 726:2026 for the tropics). What we still could not
+            find: a single 20–50 kW cabinet that connects to power and network and rejects its
+            heat into room air — the thin spot this site tracks.
           </p>
         </div>
       </div>
@@ -110,13 +111,15 @@ function State2026Page() {
         the single most common procurement mistake this site exists to prevent.
       </p>
 
-      <h2>What still doesn't exist</h2>
+      <h2>What we still could not find</h2>
       <p style={{ maxWidth:"680px" }}>
-        Verified in our <a href="/cabinet-comparison">comparison data</a>: major-vendor
-        micro data centers stop at ~10 kW on air, and their liquid products start at 40-70 kW as
-        components for AI halls. A turnkey, facility-free liquid cabinet for 20-50 kW — the
-        hospital-edge, factory-edge, campus-edge case — remains essentially uncovered since the
-        2017 STULZ×CoolIT attempt. Whoever fills it defines the category.
+        Checked against manufacturer pages in December 2026 (the <a href="/cabinet-comparison">comparison
+        data</a> has a source on every row): air-cooled micro data centers from major vendors reach about
+        20 kW; facility-water CDUs start at about 40 kW; liquid-to-air CDUs exist as components, down to
+        22 kW from Boyd; a 13 kW immersion cabinet and a 20-foot liquid-to-air container rated to 60 kW
+        per rack are on sale. What did not turn up is a single 20–50 kW cabinet that connects to power and
+        network and rejects its heat into room air — the hospital-edge, factory-edge, campus-edge case.
+        Whoever builds it defines the category.
       </p>
 
       <h2>Related</h2>

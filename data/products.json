@@ -1,17 +1,17 @@
 {
-  "updated": "2026-09-09",
-  "scope": "Small-scale / micro data center cooling products (rack-level, ≤120 kW class). Compiled from manufacturer pages and trade press. Prices are generally not published in this industry (❌).",
+  "updated": "2026-12-07",
+  "scope": "Small-scale / micro data center cooling products (rack-level, about 120 kW and below), plus the closest liquid-to-air products above that class. Compiled from manufacturer pages and trade press. Prices are generally not published in this industry (❌).",
   "products": [
     {
       "vendor": "Schneider Electric",
       "product": "EcoStruxure Micro Data Center",
       "form": "Single enclosed cabinet, 6U-43U",
       "cooling": "Air (sealed loop / built-in AC / DX)",
-      "power_class": "~3.5-10 kW per cabinet",
+      "power_class": "0.8-3.6 kW cooling per cabinet",
       "liquid": false,
       "facility_free": "Fully plug-and-play",
-      "note": "No liquid-cooled micro DC models — stops at air-cooling limits",
-      "source": "https://www.se.com/ww/en/work/solutions/data-centers-and-networks/micro/"
+      "note": "Air only: the largest cooling option in the line is a 3.5 kW split DX unit",
+      "source": "https://australia.a.bigcontent.io/v1/static/14356364_1_P_PROD_DET_EDMS811704"
     },
     {
       "vendor": "Vertiv",
@@ -25,26 +25,26 @@
       "source": "https://www.vertiv.com/en-emea/solutions/micro-data-centers/"
     },
     {
-      "vendor": "Vertiv",
-      "product": "CoolChip CDU 70 (XDU070)",
-      "form": "In-row CDU unit (liquid-to-air)",
-      "cooling": "Direct liquid cooling, liquid-to-air",
-      "power_class": "60-100 kW (depends on ambient/approach)",
+      "vendor": "STULZ",
+      "product": "Micro DC (P/C series)",
+      "form": "Single enclosed cabinet with integrated cooling",
+      "cooling": "Air: chilled water, direct expansion, glycol economizer; liquid chip cooling is a listed option",
+      "power_class": "4-20 kW (C-series; P-series 4-11 kW)",
       "liquid": true,
-      "facility_free": "No facility water, but needs room AC headroom",
-      "note": "Component-level product for AI racks; publishes capacity-vs-ambient curves (rare!)",
-      "source": "https://www.vertiv.com/4a4963/globalassets/shared/vertiv-coolchip-cdu-70-data-sheet-sl-71252.pdf"
+      "facility_free": "Air-cooled models: yes. Water needs of the liquid option: not published",
+      "note": "Liquid chip cooling is a listed option on the product page",
+      "source": "https://www.stulz.com/products/detail/micro-dc"
     },
     {
-      "vendor": "STULZ × CoolIT",
-      "product": "Micro DC (liquid-cooled)",
-      "form": "42U/48U one-cabinet data center",
-      "cooling": "Direct-to-chip liquid (60-80%) + built-in AC (rest)",
-      "power_class": "~27 kW typical, up to 80 kW",
-      "liquid": true,
-      "facility_free": "Largely (27 kW config)",
-      "note": "Closest comparable product; launched 2018, limited updates since; channels mostly EU/US",
-      "source": "https://www.stulz.com/products/detail/micro-dc/"
+      "vendor": "Rittal",
+      "product": "RiMatrix Micro Data Center",
+      "form": "Single enclosed cabinet with integrated climate control",
+      "cooling": "Air (self-contained climate control)",
+      "power_class": "<1-20 kW",
+      "liquid": false,
+      "facility_free": "Self-contained climate control",
+      "note": "Air only — a cabinet range that reaches 20 kW",
+      "source": "https://www.rittal.com/us-en_US/Solutions/IT-Infrastructure-Product-Solutions/RiMatrix-Micro-Data-Center"
     },
     {
       "vendor": "Rittal",
@@ -58,6 +58,50 @@
       "source": "https://www.rittal.com/us-en_US/products/PG20231215ITI101/PG20240426ITI301"
     },
     {
+      "vendor": "Boyd",
+      "product": "In-Rack CDU RAA22 / RAA32",
+      "form": "In-rack CDU",
+      "cooling": "Direct liquid cooling, liquid-to-air",
+      "power_class": "22 kW / 32 kW (nominal, at 24 °C approach)",
+      "liquid": true,
+      "facility_free": "Yes (liquid-to-air)",
+      "note": "Rack-level liquid-to-air CDUs inside the 20-50 kW band — a component, not a cabinet",
+      "source": "https://info.boydcorp.com/hubfs/Thermal/Liquid-Cooling/CDU-Comparison.pdf"
+    },
+    {
+      "vendor": "nVent",
+      "product": "RackChiller CDU40",
+      "form": "4U in-rack CDU",
+      "cooling": "Direct liquid cooling, liquid-to-liquid (ASHRAE W4 warm water)",
+      "power_class": "40 kW+",
+      "liquid": true,
+      "facility_free": "No — needs a facility warm-water loop",
+      "note": "The smallest facility-water CDU from a major vendor we could verify",
+      "source": "https://www.nvent.com/en-us/data-solutions/products/rackchiller-cdu40-coolant-distribution-unit"
+    },
+    {
+      "vendor": "Vertiv",
+      "product": "CoolChip CDU 70 (XDU070)",
+      "form": "In-row CDU unit (liquid-to-air)",
+      "cooling": "Direct liquid cooling, liquid-to-air",
+      "power_class": "60-100 kW (depends on ambient/approach)",
+      "liquid": true,
+      "facility_free": "No facility water, but needs room AC headroom",
+      "note": "Component-level product for AI racks; publishes capacity-vs-ambient curves (rare!)",
+      "source": "https://www.vertiv.com/4a4963/globalassets/shared/vertiv-coolchip-cdu-70-data-sheet-sl-71252.pdf"
+    },
+    {
+      "vendor": "CoolIT Systems",
+      "product": "AHx180",
+      "form": "Self-contained liquid-to-air CDU (two cabinet footprints)",
+      "cooling": "Direct liquid cooling, liquid-to-air",
+      "power_class": "180 kW (at 15 °C approach)",
+      "liquid": true,
+      "facility_free": "Yes — facility water not required",
+      "note": "Above this table's class, included to show where liquid-to-air stops being small",
+      "source": "https://www.coolitsystems.com/cdu-product/ahx180"
+    },
+    {
       "vendor": "Asetek",
       "product": "InRackCDU / RackCDU",
       "form": "In-rack CDU + distributed cold plates",
@@ -69,21 +113,105 @@
       "source": "https://www.asetek.com/"
     },
     {
-      "vendor": "nVent / Hoffman",
-      "product": "RackChiller / Rackmount CDU",
-      "form": "Edge rack liquid cooling portfolio",
-      "cooling": "Rear-door / in-rack / chip-level, liquid",
-      "power_class": "10-40 kW+ tiers",
+      "vendor": "GRC",
+      "product": "ICEraQ Nano",
+      "form": "10U immersion-cooled edge cabinet",
+      "cooling": "Single-phase immersion",
+      "power_class": "Up to 13 kW at 34 °C room ambient",
       "liquid": true,
-      "facility_free": "Varies (liquid-to-air options)",
-      "note": "Explicit edge framing: 'add liquid cooling without changing the room'",
-      "source": "https://www.nvent.com/en-us/hoffman/liquid-cooling-solutions"
+      "facility_free": "Yes — no chilled water infrastructure",
+      "note": "A turnkey liquid-cooled cabinet, below the 20-50 kW band",
+      "source": "https://www.grcooling.com/learning-center/iceraq-nano"
+    },
+    {
+      "vendor": "Delta",
+      "product": "AI Containerized Data Center",
+      "form": "20-foot ISO container, pre-integrated (power, cooling, racks, monitoring)",
+      "cooling": "Direct liquid cooling, liquid-to-air",
+      "power_class": "Up to 60 kW per rack",
+      "liquid": true,
+      "facility_free": "Yes — no facility water piping",
+      "note": "Turnkey and facility-water-free, but a container, not a single cabinet",
+      "source": "https://www.deltaww.com/en-US/solutions/ai-containerized-data-center-solutions"
+    },
+    {
+      "vendor": "Envicool",
+      "product": "Coolinside integrated liquid cooling cabinet (42U)",
+      "form": "42U single cabinet with in-rack CDU, quick disconnects, manifold and leak detection",
+      "cooling": "Direct-to-chip liquid; heat rejection by cooling tower, dry cooler or refrigeration system",
+      "power_class": "Not published on the product page; 20-200 kW per rack on the company's news page (August 2025)",
+      "liquid": true,
+      "facility_free": "Not published",
+      "note": "A single-cabinet liquid product inside the band; how the heat leaves the cabinet is not stated on the product page",
+      "source": "https://www.envicool.com/productinfo69.html"
     }
   ],
-  "gap_statement": "Turnkey, facility-free liquid-cooled cabinets in the 20-50 kW class are essentially uncovered: major-vendor micro DCs stop at ~10 kW air cooling, and their liquid products start at 40-70 kW as components for AI data centers. The only full predecessor is the 2018 STULZ×CoolIT Micro DC.",
+  "gap_statement": "What we could not find, checking manufacturer pages in December 2026: a single cabinet in the 20-50 kW class that connects to power and network and rejects its heat into room air — no facility water, no outdoor unit, no plant room. The band is thin, not empty. Around it:",
+  "gap_context": [
+    {
+      "text": "Air-cooled micro data centers reach about 20 kW: the STULZ Micro DC C-series is rated 4–20 kW, Rittal's RiMatrix micro data centers <1–20 kW. The STULZ I-series reaches 35 kW on direct expansion; its condenser type is not stated.",
+      "sources": [
+        {
+          "label": "STULZ Micro DC",
+          "url": "https://www.stulz.com/products/detail/micro-dc"
+        },
+        {
+          "label": "Rittal RiMatrix",
+          "url": "https://www.rittal.com/us-en_US/Solutions/IT-Infrastructure-Product-Solutions/RiMatrix-Micro-Data-Center"
+        },
+        {
+          "label": "STULZ Micro DC I-series",
+          "url": "https://www.stulz.com/en-in/products/detail/micro-dc-i-series"
+        }
+      ]
+    },
+    {
+      "text": "Facility-water (liquid-to-liquid) CDUs start at about 40 kW: nVent's 4U RackChiller CDU40 is rated 40 kW+ on ASHRAE W4 warm water.",
+      "sources": [
+        {
+          "label": "nVent RackChiller CDU40",
+          "url": "https://www.nvent.com/en-us/data-solutions/products/rackchiller-cdu40-coolant-distribution-unit"
+        }
+      ]
+    },
+    {
+      "text": "Liquid-to-air CDUs that need no facility water exist as components: Boyd RAA22 and RAA32 at 22 and 32 kW, Vertiv's CoolChip CDU 70 at 70 kW, CoolIT's AHx180 at 180 kW.",
+      "sources": [
+        {
+          "label": "Boyd CDU comparison",
+          "url": "https://info.boydcorp.com/hubfs/Thermal/Liquid-Cooling/CDU-Comparison.pdf"
+        },
+        {
+          "label": "Vertiv CoolChip CDU 70",
+          "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/high-density-solutions/vertiv-coolchip-cdu"
+        },
+        {
+          "label": "CoolIT AHx180",
+          "url": "https://www.coolitsystems.com/cdu-product/ahx180"
+        }
+      ]
+    },
+    {
+      "text": "Turnkey, facility-water-free whole products exist around the band: GRC's ICEraQ Nano, a 13 kW immersion cabinet; Delta's 20-foot AI containerized data center, liquid-to-air up to 60 kW per rack; Envicool's 42U integrated liquid cabinet and STULZ's liquid chip-cooling option, whose heat-rejection hookup is not published.",
+      "sources": [
+        {
+          "label": "GRC ICEraQ Nano",
+          "url": "https://www.grcooling.com/learning-center/iceraq-nano"
+        },
+        {
+          "label": "Delta AI Containerized Data Center",
+          "url": "https://www.deltawww.com/en-US/solutions/ai-containerized-data-center-solutions"
+        },
+        {
+          "label": "Envicool Coolinside",
+          "url": "https://www.envicool.com/productinfo69.html"
+        }
+      ]
+    }
+  ],
   "caveats": [
     "Prices are not publicly listed by any vendor in this segment (❌) — budget via RFQ.",
     "Certification status (CE/UL/local) must be confirmed per market with each vendor.",
-    "Data compiled 2026-09; verify currency before citing in procurement documents."
+    "Rows first compiled in September 2026; power classes and the gap statement were re-checked against the linked manufacturer pages in December 2026. Verify currency before citing in procurement documents."
   ]
 }
