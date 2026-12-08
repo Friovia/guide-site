@@ -2,6 +2,7 @@
 
 > Independent technical reference on liquid cooling for micro data centers: how it works, the formulas, and a sourced comparison of small-scale cooling cabinets. One concept per page, worked examples with real numbers, live calculators. Data compiled from manufacturer pages, datasheets and trade press only; unpublished prices are marked, never invented.
 > Published by Friovia, a liquid-cooling cabinet maker. Editorial policy: every claim sourced; vendors listed whether we compete or not; no paid placements.
+> Contact: vendor listings and corrections go to vendors@liquidcoolingguide.com. Listings are free, editorially reviewed and never paid; a listing is not an endorsement.
 
 Locales:
 

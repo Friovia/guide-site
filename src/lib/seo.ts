@@ -7,6 +7,8 @@ export const SITE = {
   url: 'https://liquidcoolingguide.com',
   name: 'Liquid Cooling Guide',
   tagline: 'Independent guide to liquid cooling for micro data centers',
+  /** Where vendor listings and corrections go. */
+  contact: 'vendors@liquidcoolingguide.com',
 }
 
 /**
@@ -106,7 +108,15 @@ export function jsonLdHead(...nodes: Record<string, unknown>[]) {
   }
 }
 
-/** Sitewide WebSite schema (the old app.vue used useJsonLd once globally — kept neutral on purpose). */
+/** Sitewide WebSite schema (the old app.vue used useJsonLd once globally — kept neutral on purpose).
+ *  The publisher carries the contact address because Cloudflare rewrites every mailto link in the
+ *  HTML: readers without scripts, crawlers and AI assistants see "[email protected]" there. */
 export function webSiteJsonLd() {
-  return { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url }
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: SITE.url,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, email: SITE.contact },
+  }
 }

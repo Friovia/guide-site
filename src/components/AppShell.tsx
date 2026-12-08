@@ -185,19 +185,19 @@ function LangMenu() {
       <button className="langbtn" aria-label="Change language">
         {code === 'en' ? 'EN' : code.toUpperCase()} <span className="chev">▾</span>
       </button>
-      {open && (
-        <div className="langpop">
-          {locales.map(l => (
-            // onMouseDown preventDefault keeps focus on the button so the wrap's
-            // blur-timer can't unmount the menu mid-click (same pattern as pop-item);
-            // without it any click slower than the 150ms blur delay lands on removed DOM.
-            <a key={l.code} href={l.code === 'en' ? '/' : `/${l.code}/`} onMouseDown={e => e.preventDefault()} className={`langopt${l.code === code ? ' cur' : ''}`}>
-              {l.native}
-            </a>
-          ))}
-          <a className="langopt help" href="mailto:vendors@liquidcoolingguide.com" onMouseDown={e => e.preventDefault()}>Help us translate!</a>
-        </div>
-      )}
+      {/* Always rendered and hidden while closed, so the Spanish and Arabic landings have real
+          links in the static HTML instead of only after the menu is opened. */}
+      <div className="langpop" hidden={!open}>
+        {locales.map(l => (
+          // onMouseDown preventDefault keeps focus on the button so the wrap's
+          // blur-timer can't hide the menu mid-click (same pattern as pop-item);
+          // without it any click slower than the 150ms blur delay lands on a hidden link.
+          <a key={l.code} href={l.code === 'en' ? '/' : `/${l.code}/`} onMouseDown={e => e.preventDefault()} className={`langopt${l.code === code ? ' cur' : ''}`}>
+            {l.native}
+          </a>
+        ))}
+        <a className="langopt help" href="mailto:vendors@liquidcoolingguide.com" onMouseDown={e => e.preventDefault()}>Help us translate!</a>
+      </div>
     </div>
   )
 }
