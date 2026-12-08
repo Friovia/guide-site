@@ -74,7 +74,16 @@ function SiteSidebar({ onNavigate }: { onNavigate: () => void }) {
   const [q, setQ] = useState('')
   const [expanded, setExpanded] = useState<Set<string>>(new Set())
   const pathname = useRouterState({ select: s => s.location.pathname })
-  const currentSection = nav.sections.find(s => s.items.some(it => it.path === pathname))?.id
+  // nav.json paths carry no trailing slash; the address bar does (the slashed form is the
+  // one the host serves and the canonical names). Compare without it: until 2026-12-08 a
+  // direct landing on any inner page matched nothing, so every channel rendered collapsed
+  // after hydration. A page nested under an item (vendor profiles under /supply-chain)
+  // opens that item's channel.
+  const here = pathname.replace(/\/+$/, '') || '/'
+  const items = nav.sections.flatMap(s => s.items)
+  const exact = items.some(it => it.path === here)
+  const holds = (path: string) => here === path || (!exact && here.startsWith(path + '/'))
+  const currentSection = nav.sections.find(s => s.items.some(it => holds(it.path)))?.id
 
   const visible = nav.sections
     .map(s => ({ ...s, items: q ? s.items.filter(it => (it.title + ' ' + it.desc).toLowerCase().includes(q.toLowerCase())) : s.items }))
@@ -115,7 +124,10 @@ function SiteSidebar({ onNavigate }: { onNavigate: () => void }) {
             <Link
               key={it.path}
               to={it.path}
-              className={`navitem${it.path === pathname ? ' active' : ''}`}
+              className={`navitem${holds(it.path) ? ' active' : ''}`}
+              // Exact only: by default the router also marks a page nested under an item
+              // (the configurator under the playground) as that item being active.
+              activeOptions={{ exact: true }}
               style={{ display: isOpen(s.id) ? undefined : 'none' }}
               onClick={onNavigate}
             >
