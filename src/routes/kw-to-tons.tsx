@@ -55,6 +55,26 @@ function KwToTonsPage() {
       <h2>Worked example</h2>
       <div className="formula">70 kW ÷ 3.517 = <b>19.9 tons</b>&nbsp;&nbsp;·&nbsp;&nbsp;12 tons × 3.517 = 42.2 kW</div>
 
+      <h2>Quick table</h2>
+      <figure className="fig" style={{ marginInline:"0" }}>
+        <table style={{ maxWidth:"420px" }}>
+          <tbody>
+            <tr><th>Heat to remove (kW)</th><th>Cooling (tons)</th></tr>
+            {[10, 20, 30, 50, 100, 200].map(kw => (
+              <tr key={kw}><td>{kw}</td><td>{(kw / 3.517).toFixed(1)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <figcaption>tons = kW ÷ 3.517, rounded to one decimal.</figcaption>
+      </figure>
+
+      <h2>Which kilowatts to convert</h2>
+      <ul>
+        <li><b>A liquid-to-air cabinet.</b> All of its IT heat leaves into the room air, so the room cooling is sized on the full load (with the <a href="/room-ac-load/">1.1× rule</a>) and then converted to tons for the AC contractor.</li>
+        <li><b>A liquid-to-liquid CDU.</b> Facility water carries the captured share (<a href="/heat-capture-split/">heat capture split</a>); only the remainder heats the room. On the facility side the chiller or dry cooler is sized on the heat it must reject, not on the CDU’s pump input.</li>
+        <li><b>A datasheet.</b> Precision-cooling and building-HVAC vendors quote in tons in some markets and in kW in others. Convert before comparing, and note the conditions each rating assumes (entering air or water temperature).</li>
+      </ul>
+
       <h2>Try it</h2>
       <div className="fcalc">
         <div className="frow">

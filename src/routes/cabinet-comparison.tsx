@@ -3,6 +3,26 @@ import { pageRoute } from '~/lib/page'
 import data from '~/data/products.json'
 import { PageToc } from '~/components/PageToc'
 
+// Questions for structured data. The gap answer is the data layer's own statement, not a copy.
+const faqs = [
+  {
+    q: 'What does the cabinet comparison list?',
+    a: 'Every rack-level cooling product we could verify for micro data center use (about 120 kW and below), plus the closest liquid-to-air product above that class. Each row gives the form, the cooling type, the power class, whether the product gets by without facility water, and a note; the vendor name links to the manufacturer page.',
+  },
+  {
+    q: 'Does the comparison include prices?',
+    a: 'No. No vendor in this segment publishes prices, so treat any number a vendor gives you as an opening position and budget through an RFQ. The guide\u2019s page on what drives the cost explains the cost stack and how to make two quotes comparable.',
+  },
+  {
+    q: 'Is there a 20-50 kW cabinet that plugs in?',
+    a: data.gap_statement.replace(/Around it:$/, '') + 'The comparison page lists what does exist around the band.',
+  },
+  {
+    q: 'How are products chosen for the table?',
+    a: 'From manufacturer pages, datasheets and trade press only. Rows were first compiled in September 2026; power classes and the gap statement were re-checked against the linked manufacturer pages in December 2026. Certification status has to be confirmed per market with each vendor.',
+  },
+]
+
 export const Route = createFileRoute('/cabinet-comparison')({
   ...pageRoute({
     path: '/cabinet-comparison',
@@ -10,6 +30,7 @@ export const Route = createFileRoute('/cabinet-comparison')({
     description: 'Verified comparison of rack-level cooling products for micro data centers — Schneider, Vertiv, STULZ×CoolIT, Rittal, Asetek, nVent: power class, cooling type, facility requirements, per-row sources.',
     seo: { title: 'Small-scale cooling cabinets compared', description: 'Verified comparison of rack-level cooling products for micro data centers — power class, cooling type, facility requirements, with a source on every row.' },
     article: { title: 'Small-scale cooling cabinet comparison', description: 'Every verifiable rack-level cooling product for micro data centers, with sources.' },
+    faq: faqs,
     component: CabinetComparisonPage,
   }),
 })

@@ -32,7 +32,29 @@
       "search": "Search",
       "footer": "Published by Friovia, a liquid-cooling cabinet maker. Editorial policy: every claim sourced; vendors listed whether we compete or not; no paid placements.",
       "radarLabel": "Industry radar — latest",
-      "radarMore": "All news"
+      "radarMore": "All news",
+      "faq": [
+        {
+          "q": "What is the Liquid Cooling Guide?",
+          "a": "An independent technical reference on liquid cooling for micro data centers. One concept per page: worked examples with real numbers, live calculators, a supply chain map of {companies} companies, and standards explained from their sources. Every claim links to a source, and data that cannot be verified is marked rather than invented."
+        },
+        {
+          "q": "Who publishes the Liquid Cooling Guide?",
+          "a": "{footer}"
+        },
+        {
+          "q": "Is the Liquid Cooling Guide free to use?",
+          "a": "Yes. The articles, calculators and playground tools are free and run in the browser. Company listings in the supply chain map are free too, editorially reviewed, and never paid."
+        },
+        {
+          "q": "How can a company get listed?",
+          "a": "Email vendors@liquidcoolingguide.com with the company name, headquarters country, segment, a one-line role description, the official site address and a source that verifies the claim. Listings are free and editorially reviewed under the site’s facts policy: no paid placement, no guaranteed inclusion, and a listing is not an endorsement."
+        },
+        {
+          "q": "Where should a beginner start?",
+          "a": "With What is liquid cooling, then What is a CDU. Every formula that has a live calculator is indexed on the engineering hub, and the playground lets you move the numbers instead of reading about them."
+        }
+      ]
     },
     "es": {
       "nav": {
@@ -78,7 +100,29 @@
       "seoTitle": "Enfriamiento líquido en data centers",
       "seoDesc": "Guía independiente con fuentes sobre refrigeración líquida para micro centros de datos: fórmulas con calculadoras en vivo y mapa de la cadena de suministro.",
       "radarLabel": "Radar del sector — lo último",
-      "radarMore": "Todas las noticias"
+      "radarMore": "Todas las noticias",
+      "faq": [
+        {
+          "q": "¿Qué es Liquid Cooling Guide?",
+          "a": "Una referencia técnica independiente sobre refrigeración líquida para micro centros de datos. Un concepto por página: ejemplos numéricos, calculadoras en vivo, un mapa de la cadena de suministro con {companies} empresas y las normas explicadas a partir de sus fuentes. Cada afirmación enlaza a una fuente; lo que no se puede verificar se marca, nunca se inventa."
+        },
+        {
+          "q": "¿Quién publica Liquid Cooling Guide?",
+          "a": "{footer}"
+        },
+        {
+          "q": "¿Es gratis usar la guía?",
+          "a": "Sí. Los artículos, las calculadoras y las herramientas del playground son gratuitos y funcionan en el navegador. Las fichas de empresa del mapa de la cadena de suministro también son gratuitas, se revisan editorialmente y nunca son de pago."
+        },
+        {
+          "q": "¿Cómo puede aparecer una empresa en el mapa?",
+          "a": "Escribe a vendors@liquidcoolingguide.com con el nombre de la empresa, el país de la sede, el segmento, una línea que describa su papel, la dirección del sitio oficial y una fuente que lo verifique. Las fichas son gratuitas y se revisan bajo la política de datos del sitio: sin pagos, sin inclusión garantizada, y una ficha no es un respaldo."
+        },
+        {
+          "q": "¿Por dónde empiezo?",
+          "a": "Por «¿Qué es la refrigeración líquida?» y luego por «¿Qué es una CDU?». Todas las fórmulas con calculadora están indexadas en la sección de ingeniería, y el playground permite mover los números en lugar de solo leerlos."
+        }
+      ]
     },
     "ar": {
       "nav": {
@@ -124,7 +168,29 @@
       "seoTitle": "التبريد السائل لمراكز البيانات",
       "seoDesc": "ما هو التبريد السائل، السائل مقابل الهواء، الصيغ مع آلات حاسبة مباشرة، ومقارنة موثقة للخزائن صغيرة الحجم.",
       "radarLabel": "رادار الصناعة — الأحدث",
-      "radarMore": "كل الأخبار"
+      "radarMore": "كل الأخبار",
+      "faq": [
+        {
+          "q": "ما هو Liquid Cooling Guide؟",
+          "a": "مرجع تقني مستقل عن التبريد السائل لمراكز البيانات الصغيرة. مفهوم واحد لكل صفحة: أمثلة رقمية، وآلات حاسبة مباشرة، وخريطة لسلسلة التوريد تضم {companies} شركة، والمعايير مشروحة من مصادرها. كل ادعاء مرتبط بمصدر، وما لا يمكن التحقق منه يُعلَّم ولا يُختلَق."
+        },
+        {
+          "q": "من ينشر Liquid Cooling Guide؟",
+          "a": "{footer}"
+        },
+        {
+          "q": "هل استخدام الدليل مجاني؟",
+          "a": "نعم. المقالات والآلات الحاسبة وأدوات ساحة التجربة مجانية وتعمل في المتصفح. وإدراج الشركات في خريطة سلسلة التوريد مجاني أيضًا، ويخضع لمراجعة تحريرية، ولا يكون مدفوعًا أبدًا."
+        },
+        {
+          "q": "كيف تُدرج شركة في الخريطة؟",
+          "a": "راسل vendors@liquidcoolingguide.com باسم الشركة، وبلد المقر، والقطاع، وسطر يصف دورها، وعنوان الموقع الرسمي، ومصدر يثبت الادعاء. الإدراج مجاني ويخضع لمراجعة تحريرية وفق سياسة البيانات في الموقع: لا إدراج مدفوع، ولا ضمان للإدراج، والإدراج ليس توصية."
+        },
+        {
+          "q": "من أين أبدأ؟",
+          "a": "ابدأ بصفحة «ما هو التبريد السائل» ثم «ما هو CDU». كل صيغة مع آلة حاسبة مفهرسة في قسم الهندسة، وتتيح لك ساحة التجربة تحريك الأرقام بدل الاكتفاء بقراءتها."
+        }
+      ]
     }
   }
 }

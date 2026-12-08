@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-08",
   "pages": {
     "/": {
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/approach-temperature": {
       "published": "2026-10-08",
@@ -11,14 +11,14 @@
     },
     "/ar": {
       "published": "2026-11-09",
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/ashrae-w-classes": {
       "published": "2026-10-08",
       "modified": "2026-11-17"
     },
     "/cabinet-comparison": {
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/changelog": {
       "modified": "2026-12-08"
@@ -36,18 +36,18 @@
     },
     "/engineering": {
       "published": "2026-11-13",
-      "modified": "2026-11-17"
+      "modified": "2026-12-08"
     },
     "/es": {
       "published": "2026-11-09",
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/floor-loading": {
       "published": "2026-10-08",
-      "modified": "2026-11-17"
+      "modified": "2026-12-08"
     },
     "/glossary": {
-      "modified": "2026-10-08"
+      "modified": "2026-12-08"
     },
     "/heat-capture-split": {
       "published": "2026-10-08",
@@ -55,7 +55,7 @@
     },
     "/kw-to-tons": {
       "published": "2026-10-08",
-      "modified": "2026-11-17"
+      "modified": "2026-12-08"
     },
     "/liquid-cooling-cost": {
       "modified": "2026-11-17"
@@ -95,20 +95,20 @@
       "modified": "2026-11-17"
     },
     "/playground": {
-      "modified": "2026-11-23"
+      "modified": "2026-12-08"
     },
     "/playground/configurator": {
-      "modified": "2026-11-23"
+      "modified": "2026-12-08"
     },
     "/playground/derating": {
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/playground/rack-builder": {
-      "modified": "2026-11-23"
+      "modified": "2026-12-08"
     },
     "/playground/room-load": {
       "published": "2026-10-08",
-      "modified": "2026-10-08"
+      "modified": "2026-12-08"
     },
     "/pressure-drop": {
       "published": "2026-10-08",
@@ -116,7 +116,7 @@
     },
     "/pue-math": {
       "published": "2026-10-08",
-      "modified": "2026-11-17"
+      "modified": "2026-12-08"
     },
     "/rfq-scope-checklist": {
       "published": "2026-10-08",

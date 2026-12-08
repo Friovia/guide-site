@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
-import { seoHead } from '~/lib/seo'
+import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { PumpChart } from '~/components/PumpChart'
 import hw from '~/data/hardware.json'
@@ -8,6 +8,26 @@ import {
   runChain, buildReport, speedForFlow, gateShortName, SCENARIOS, DEFAULT_INPUT, CDUS, PUMP_CURVES, PLATFORMS, SPEED_RANGE,
   type ConfigInput, type ScenarioId, type PlatformId,
 } from '~/lib/configurator'
+
+// Questions for structured data; each answer restates what the sections on this page show.
+const faqs = [
+  {
+    q: 'What does the rack configurator compute?',
+    a: 'One chain, in four steps: scenario and load, CDU and pump operating point, thermal chain, calculation note. A hydraulic solver finds where the pump curve meets the loop\u2019s resistance; a thermal solver then carries the heat from cold plate to coolant, CDU heat exchanger and facility water, checking the dew-point red line, the ASHRAE W32 facility-water class and cold-plate case temperature against the load.',
+  },
+  {
+    q: 'Which servers and CDUs can the configurator model?',
+    a: 'Two node platforms, the OAI 8-OAM accelerator tray and an HGX H100/H200-class 8-GPU node. Any CDU in the library that has a published pump curve; a CDU without one cannot be computed and stays a red light rather than a guess.',
+  },
+  {
+    q: 'What does outside the kernel\u2019s evidenced domain mean?',
+    a: 'The run left the flow range a curve was sourced for. The kernel still solves, but reports the temperatures as extrapolation, not as a verdict: feasibility is judged only inside the range the data covers, and the kernel message names the range that was left.',
+  },
+  {
+    q: 'What is the calculation note?',
+    a: 'The same run written up for a reviewer: inputs, results, verdicts, the versions of the kernel and its curve library, and the boundary statement. It is a feasibility judgment up to the UQD plane, not a performance guarantee.',
+  },
+]
 
 export const Route = createFileRoute('/playground/configurator')({
   head: () => ({
@@ -17,6 +37,7 @@ export const Route = createFileRoute('/playground/configurator')({
         path: '/playground/configurator',
         type: 'website',
       }),
+      ...jsonLdHead(faqJsonLd(faqs)),
   }),
   component: ConfiguratorPage,
 })

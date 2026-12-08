@@ -1,6 +1,26 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { seoHead } from '~/lib/seo'
+import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+
+// Questions for structured data; each answer follows the four lines of math shown under the bar.
+const faqs = [
+  {
+    q: 'How much room cooling does a liquid-to-air cabinet need?',
+    a: 'About 1.1 times its IT load: the cabinet\u2019s whole heat output goes into the room air, and the extra covers pumps and fans. A 30 kW cabinet therefore needs roughly 33 kW, or 9.4 tons, of room cooling.',
+  },
+  {
+    q: 'What margin counts as sufficient?',
+    a: 'Margin is spare AC capacity divided by the heat the room must remove. At 1.15 or above the room can host the cabinet; between 1.0 and 1.15 it is conditional, so derate the cabinet or verify the AC\u2019s condition; below 1.0 the AC must be upgraded or the load reduced.',
+  },
+  {
+    q: 'What goes into existing heat in the same zone?',
+    a: 'Everything else that warms the air the cabinet\u2019s AC also has to handle: other racks, UPS losses, lighting, people. Equipment cooled by a different AC unit does not count.',
+  },
+  {
+    q: 'Does a liquid-to-liquid cabinet need the same room cooling?',
+    a: 'No. An L2L CDU sends the captured heat to facility water; only the uncaptured share and the pumps reach the room air. This calculator is for liquid-to-air cabinets, whose full load stays in the room.',
+  },
+]
 
 export const Route = createFileRoute('/playground/room-load')({
   head: () => ({
@@ -10,6 +30,7 @@ export const Route = createFileRoute('/playground/room-load')({
         path: '/playground/room-load',
         type: 'website',
       }),
+      ...jsonLdHead(faqJsonLd(faqs)),
   }),
   component: RoomLoadTool,
 })
@@ -72,6 +93,21 @@ function RoomLoadTool() {
           </tbody>
         </table>
       </div>
+
+      <h2>How the verdict is built</h2>
+      <ul>
+        <li><b>Heat to reject = 1.1 × cabinet load.</b> A liquid-to-air cabinet puts its whole IT load into the room air; the extra covers pumps and fans.</li>
+        <li><b>Spare capacity = installed AC − existing heat.</b> Only equipment cooled by the same AC counts as existing.</li>
+        <li><b>Margin = spare ÷ heat to reject.</b> 1.15 or more is sufficient; from 1.0 to 1.15 it is conditional; below 1.0 it is insufficient.</li>
+      </ul>
+
+      <h2>What it assumes</h2>
+      <ul>
+        <li><b>Nameplate AC capacity.</b> An AC unit delivers less than its rating on a hot day (<a href="/approach-temperature/">approach temperature</a>) and less again if it is poorly maintained; the conditional band exists for that.</li>
+        <li><b>One zone.</b> If the cabinet and the existing equipment sit on different AC units, count only the units that share its air.</li>
+        <li><b>No redundancy.</b> For N+1, run the numbers again with one AC unit switched off.</li>
+        <li><b>It is for liquid-to-air.</b> A liquid-to-liquid CDU sends the captured heat to facility water, so the room only has to absorb the rest.</li>
+      </ul>
 
       <h2>Try this</h2>
       <ul className="src">

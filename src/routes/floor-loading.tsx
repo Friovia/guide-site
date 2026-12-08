@@ -63,6 +63,23 @@ function FloorPage() {
         light industrial ≈ 10+. A fully-loaded liquid cabinet is industrial-grade concentrated load.
       </p>
 
+      <h2>The load under one foot</h2>
+      <p style={{ maxWidth:"680px" }}>
+        Floor load spreads the weight over the footprint. The slab or the raised-floor panel under it also
+        sees it concentrated where the frame stands: a 1,200 kg rack on four feet puts about <b>2.9 kN on each</b>
+        (1,200 × 9.81 ÷ 4), if the frame shares the weight evenly. Real frames do not, which is why rack
+        vendors publish point-load figures and structural engineers ask for them. A raised floor is checked
+        panel by panel; a slab by the concentrated load as well as by the average.
+      </p>
+
+      <h2>What to have ready</h2>
+      <ul>
+        <li><b>Filled mass</b>, not shipping mass: servers, CDU, coolant, and batteries if fitted.</li>
+        <li><b>Footprint and foot positions</b>, from the vendor’s drawing.</li>
+        <li><b>What is under it</b>: slab on grade, an upper-storey slab, or a raised floor and its panel type.</li>
+        <li><b>The delivery route</b>: lift load limit, ramps, thresholds, and the corridor the crate will roll across.</li>
+      </ul>
+
       <h2>Try it</h2>
       <div className="fcalc">
         <div className="frow">

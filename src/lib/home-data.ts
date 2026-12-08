@@ -30,3 +30,10 @@ export const homeCounts = {
   // Tool pages under /playground, plus the coolant-loop simulator that is not a page of its own.
   tools: playgroundItems.filter(i => i.path !== '/playground').length + 1,
 }
+
+/** Fill `{companies}`-style placeholders in a dictionary string from the counts, plus anything
+ *  the caller supplies (`{footer}` takes the locale's own disclosure line). */
+export function fillCounts(tpl: string, extra: Record<string, string | number> = {}): string {
+  const values: Record<string, string | number> = { ...homeCounts, ...extra }
+  return tpl.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? `{${key}}`))
+}

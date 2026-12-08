@@ -59,6 +59,26 @@ const terms = [
   { t: 'Wet-bulb, design', d: 'The wet-bulb exceeded only ~1% of hours at a site — the value free-cooling designs must survive. Tropical coastal sites design at 27-30 °C, Central Europe at 20-22 °C.' },
 ]
 
+// Questions for structured data; the definitions themselves are the table on this page.
+const faqs = [
+  {
+    q: 'What does the liquid cooling glossary cover?',
+    a: 'Fifty-plus self-contained definitions, from architecture (DLC, CDU, TCS and FWS, L2A and L2L, capture ratio) through components (cold plate, manifold, UQD, blind-mate) to the numbers a site is judged by (floor loading, PUE, wet-bulb temperature, ASHRAE W-classes).',
+  },
+  {
+    q: 'What is a CDU in liquid cooling?',
+    a: 'The coolant distribution unit: it pumps the server coolant loop and transfers the heat to a final sink, either facility water or room air. It contains pumps, a heat exchanger, a filter and controls, and comes in in-rack, in-row and facility sizes.',
+  },
+  {
+    q: 'What is the difference between L2A and L2L?',
+    a: 'They are the two ways a CDU rejects heat. An L2A (liquid-to-air) unit blows it into the room: self-contained, but its capacity falls as room temperature rises. An L2L (liquid-to-liquid) unit exchanges heat with facility water: higher capacity, but it needs building plumbing.',
+  },
+  {
+    q: 'Can I link to a single definition?',
+    a: 'Yes. Every term has an anchor made from its name, for example /glossary/#cdu for CDU and /glossary/#ashrae-w-classes for the ASHRAE W-classes, and the definitions are written to be quotable on their own.',
+  },
+]
+
 export const Route = createFileRoute('/glossary')({
   ...pageRoute({
     path: '/glossary',
@@ -66,6 +86,7 @@ export const Route = createFileRoute('/glossary')({
     description: 'Fifty-plus self-contained liquid cooling definitions: direct-to-chip, CDU, TCS/FWS, UQD sizes, blind-mate, manifold, cold plate, L2A/L2L, ASHRAE W-classes, approach temperature, capture ratio, PUE, PG25, ORv3, derating, wet-bulb, TDP, N+1, floor loading.',
     seo: { title: 'Liquid cooling glossary: 50+ terms', description: 'Fifty-plus self-contained liquid cooling definitions: DLC, CDU, TCS/FWS, UQD, blind-mate, cold plate, L2A/L2L, W-class, approach temperature, PUE, PG25, ORv3.' },
     article: { title: 'Glossary of liquid cooling terms', description: 'Self-contained definitions for every term on this site.', dateModified: '2026-10-08' },
+    faq: faqs,
     component: GlossaryPage,
   }),
 })
@@ -75,7 +96,7 @@ function GlossaryPage() {
     <main className="container" style={{ padding:"40px 20px" }}>
       <p className="updated">Updated 2026-10-08</p>
       <h1>Glossary of liquid cooling terms</h1>
-      <p>Definitions are self-contained — written to be quotable. Terms alphabetized; each term is anchorable (<span className="src">/glossary#term-slug</span>).</p>
+      <p>Definitions are self-contained — written to be quotable. Terms alphabetized; each term is anchorable (<span className="src">/glossary/#term-slug</span>).</p>
 
       <table>
         <tbody>

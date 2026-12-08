@@ -1,10 +1,30 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { seoHead } from '~/lib/seo'
+import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import hw from '~/data/hardware.json'
 
 const COLORS = ['#2e7fc2', '#3d7fb2', '#275d84', '#43566a', '#5b6b7f', '#8fa5b5']
 const vStyle = (c: string) => ({ border: `1px solid ${c}`, padding: '12px 16px', borderRadius: 8, color: c })
+
+// Questions for structured data; each answer restates what this page and its pickers show.
+const faqs = [
+  {
+    q: 'What is the rack builder?',
+    a: 'A product picker. Select a real cooling product and real server platforms, set the room temperature, and watch derated capacity, coolant flow and the room AC requirement update. Every selection links its source.',
+  },
+  {
+    q: 'Where do the server power figures come from?',
+    a: 'From public specs: a vendor-stated figure where the vendor publishes system power, otherwise a TDP budget, (ΣGPU + ΣCPU) × 1.2. They are never measured draw, so treat them as a budget rather than a measurement.',
+  },
+  {
+    q: 'Why does a product show rating not published?',
+    a: 'Because the manufacturer does not publish a capacity this guide can cite. The facts policy marks unpublished figures instead of estimating them, so that product cannot be sized here.',
+  },
+  {
+    q: 'Why does capacity stop derating with a liquid-to-liquid CDU?',
+    a: 'An L2A CDU rejects heat into room air, so its capacity falls as the room warms. An L2L CDU hands heat to facility water, so its capacity is set by that loop and the room-temperature slider is switched off; the facility-water requirement takes over instead.',
+  },
+]
 
 export const Route = createFileRoute('/playground/rack-builder')({
   head: () => ({
@@ -14,6 +34,7 @@ export const Route = createFileRoute('/playground/rack-builder')({
         path: '/playground/rack-builder',
         type: 'website',
       }),
+      ...jsonLdHead(faqJsonLd(faqs)),
   }),
   component: RackBuilderTool,
 })

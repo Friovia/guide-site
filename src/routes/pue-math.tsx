@@ -73,6 +73,16 @@ function PuePage() {
         <div className="fverdict" style={verdict.style}>{verdict.text}</div>
       </div>
 
+      <h2>From ratio to energy</h2>
+      <div className="formula">overhead = (PUE − 1) × P<sub>IT</sub>&nbsp;&nbsp;·&nbsp;&nbsp;(1.50 − 1.15) × 100 kW = 35 kW&nbsp;&nbsp;·&nbsp;&nbsp;35 kW × 8,760 h ≈ 306,600 kWh per year</div>
+      <p style={{ maxWidth:"680px" }}>
+        A ratio hides size. Converting it back shows what a point of PUE is worth: at 100 kW of IT, moving
+        from 1.50 to 1.15 removes 35 kW of overhead, about 306,600 kWh a year if the load runs continuously.
+        Overhead does not shrink with the IT load either: conversion losses, pumps on minimum speed, controls
+        and lighting keep drawing while servers idle, so a site measured at low utilisation scores worse than
+        the same site at full load. Compare readings taken at similar IT loads, over the same period.
+      </p>
+
       <h2>What it hides</h2>
       <ul>
         <li><b>Climate is invisible.</b> The same hardware scores differently in Munich and Singapore — free cooling hours depend on wet-bulb (<a href="/wet-bulb-free-cooling/">wet-bulb physics</a>). Cross-climate PUE comparisons are marketing, not engineering.</li>

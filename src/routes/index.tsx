@@ -1,9 +1,14 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { canonicalPath, seoHead } from '~/lib/seo'
+import { canonicalPath, faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
 import meta from '~/data/meta.json'
-import { FORMULAS, homeCounts } from '~/lib/home-data'
+import locales from '~/data/locales.json'
+import { fillCounts, FORMULAS, homeCounts } from '~/lib/home-data'
+
+// Questions and answers for structured data (src/data/locales.json). `{companies}` and
+// `{footer}` are filled at render, so the count and the publisher's line have one source.
+const faqs = locales.ui.en.faq.map(f => ({ q: f.q, a: fillCounts(f.a, { footer: locales.ui.en.footer }) }))
 
 export const Route = createFileRoute('/')({
   head: () => ({
@@ -13,6 +18,7 @@ export const Route = createFileRoute('/')({
       path: '/',
       type: 'website',
     }),
+    ...jsonLdHead(faqJsonLd(faqs)),
   }),
   component: HomePage,
 })

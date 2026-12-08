@@ -1,9 +1,29 @@
 import { useRef, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { seoHead } from '~/lib/seo'
+import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import hw from '~/data/hardware.json'
 
 const l2aProducts = hw.cooling.filter(c => c.type === 'L2A')
+
+// Questions for structured data; each answer follows the model printed under the chart.
+const faqs = [
+  {
+    q: 'Why does a liquid-to-air CDU lose capacity in a hot room?',
+    a: 'Its heat exchanger can only move heat downhill, from coolant to air, and the capacity scales with the temperature difference between them, the approach. The unit that rejects 86.5 kW into 25 °C air with 45 °C coolant rejects about half of that into 35 °C air.',
+  },
+  {
+    q: 'Does warmer coolant help?',
+    a: 'Yes. Every degree added to the coolant supply widens the approach and raises capacity at the same room temperature, which is why warmer ASHRAE W-classes matter in hot climates. The ceiling is what the servers and the CDU are rated for.',
+  },
+  {
+    q: 'What does approach collapsed mean?',
+    a: 'The room came within 5 °C of the coolant supply. Below that minimum approach the model returns zero capacity: too little heat moves downhill to be of use.',
+  },
+  {
+    q: 'Is the curve a vendor curve?',
+    a: 'No. It is a first-order model, linear in approach temperature and anchored to one published rating point. Real units have fan-speed compensation, so ask the vendor for the measured derating curve before sizing.',
+  },
+]
 
 export const Route = createFileRoute('/playground/derating')({
   head: () => ({
@@ -13,6 +33,7 @@ export const Route = createFileRoute('/playground/derating')({
         path: '/playground/derating',
         type: 'website',
       }),
+      ...jsonLdHead(faqJsonLd(faqs)),
   }),
   component: DeratingTool,
 })
@@ -158,6 +179,32 @@ function DeratingTool() {
         floored below a 5 °C minimum approach and capped at rating. Default anchors to the published Vertiv XDU070
         point (86.5 kW @ 45 °C coolant, 25 °C air). First-order illustration — real units have fan-speed
         compensation; demand the vendor's measured curve (<a href="/rfq-scope-checklist/">RFQ item 12</a>).
+      </p>
+
+      <h2>How the curve is built</h2>
+      <p style={{ maxWidth:"680px" }}>
+        One published rating point fixes the line: a capacity at a known room temperature with a known
+        coolant supply. From there capacity is proportional to the approach, coolant minus room, up to the
+        rating and down to a 5 °C minimum approach, where it reaches zero. A product with no published
+        rating gives a flat line at zero rather than an assumed one.
+      </p>
+      <table style={{ maxWidth:"520px" }}>
+        <tbody>
+          <tr><th>Room air</th><th>Approach</th><th>Capacity</th></tr>
+          {[25, 30, 35, 40].map(t => {
+            const qAt = capacity(t)
+            return <tr key={t}><td>{t} °C</td><td>{tc - t} K</td><td>{qAt.toFixed(1)} kW ({qref > 0 ? Math.round(100 * qAt / qref) : 0}%)</td></tr>
+          })}
+        </tbody>
+      </table>
+      <p className="src">At the settings above; the table follows the product and the sliders.</p>
+
+      <h2>What it leaves out</h2>
+      <p style={{ maxWidth:"680px" }}>
+        Real units compensate: fans speed up as the room warms, so a manufacturer’s derating curve will not
+        be a straight line. The model also holds the coolant supply fixed; a facility loop that warms up on a
+        hot day erodes capacity further. Use it to see the size of the effect and to frame the question, and
+        size on the vendor’s measured curve.
       </p>
 
       <h2>Try this</h2>

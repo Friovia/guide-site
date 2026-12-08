@@ -1,7 +1,23 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { canonicalPath, seoHead, articleJsonLd, jsonLdHead } from '~/lib/seo'
+import { canonicalPath, seoHead, articleJsonLd, faqJsonLd, jsonLdHead } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
 import { PageToc } from '~/components/PageToc'
+
+// Questions for structured data; each answer summarises what the lists on this page link to.
+const faqs = [
+  {
+    q: 'What calculators does the Liquid Cooling Guide offer?',
+    a: 'Fourteen pages, one concept each: load and flow (TDP to rack kW, coolant flow rate, heat capture split), capacity and climate (approach temperature, ASHRAE W-classes, wet-bulb and free cooling, PUE math), the room (room AC load, room load calculation, floor loading), and interfaces and fluids (UQD quick disconnects, coolant fluids, pressure drop, kW to refrigeration tons).',
+  },
+  {
+    q: 'In what order should I run the calculators?',
+    a: 'Start with the load: TDP to rack kW turns public server specs into a rack power budget. Split it with heat capture split, then size the liquid side with coolant flow rate and pressure drop. The air share goes to room AC load and room load calculation. Close with the site: floor loading, approach temperature and wet-bulb free cooling decide whether the room and the climate allow it. PUE math turns the result into a number to report.',
+  },
+  {
+    q: 'Are the calculators a substitute for vendor engineering?',
+    a: 'No. They are first-order models with the numbers shown, meant to frame a question and check a quote. Where a figure depends on a product the page says so and links the vendor data; a vendor\u2019s measured curve and, for floor and power, an engineer\u2019s sign-off still decide.',
+  },
+]
 
 export const Route = createFileRoute('/engineering')({
   head: () => ({
@@ -17,7 +33,7 @@ export const Route = createFileRoute('/engineering')({
       description: 'Channel hub: every formula with a live tool.',
       datePublished: '2026-11-13',
       dateModified: latest('2026-11-13', pageDate('/engineering').modified),
-    })),
+    }), faqJsonLd(faqs)),
   }),
   component: EngineeringPage,
 })
@@ -75,6 +91,24 @@ function EngineeringPage() {
         ['/pressure-drop', 'Pressure drop', 'hose/fitting loss calculator for loop sizing'],
         ['/kw-to-tons', 'kW to refrigeration tons', 'unit conversion for AC conversations'],
       ]} />
+
+      <h2>The order to run them in</h2>
+      <ol>
+        <li><b>Load.</b> <a href="/tdp-to-rack-kw/">TDP to rack kW</a> turns public server specs into a rack power budget.</li>
+        <li><b>Split.</b> <a href="/heat-capture-split/">Heat capture split</a> says how much of that leaves through coolant and how much through air.</li>
+        <li><b>Liquid side.</b> <a href="/coolant-flow-rate/">Coolant flow rate</a> sets the flow; <a href="/pressure-drop/">pressure drop</a> checks that the CDU’s pump can deliver it.</li>
+        <li><b>Air side.</b> <a href="/room-ac-load/">Room AC load</a> sizes what the building must extract; <a href="/room-load-calculation/">room load calculation</a> works it through for a real site.</li>
+        <li><b>Site.</b> <a href="/floor-loading/">Floor loading</a>, <a href="/approach-temperature/">approach temperature</a> and <a href="/wet-bulb-free-cooling/">wet-bulb</a> decide whether the room and the climate allow it.</li>
+        <li><b>Report.</b> <a href="/pue-math/">PUE math</a> turns the result into an efficiency number, honestly.</li>
+      </ol>
+
+      <h2>What the tools will not tell you</h2>
+      <p style={{ maxWidth:"680px" }}>
+        They are first-order models with the numbers shown, built to frame a question and check a quote.
+        Where a figure depends on a product, the page says so and links the vendor data; where a figure is
+        not published, the guide marks it rather than estimating it. A vendor’s measured curve and, for
+        floor and power, an engineer’s sign-off still decide. Every page ends with its sources.
+      </p>
 
       <h2>Hands-on</h2>
       <p style={{ maxWidth:"680px" }}>
