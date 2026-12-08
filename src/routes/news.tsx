@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { pageRoute } from '~/lib/page'
+import { canonicalPath } from '~/lib/seo'
 import news from '~/data/news.json'
 import { PageToc } from '~/components/PageToc'
 
@@ -64,7 +65,8 @@ function NewsPage() {
                 <td style={{ whiteSpace:"nowrap" }}><b>{m.date}</b></td>
                 <td>
                   {m.title} ·
-                  <a href={m.source}>{m.source.startsWith('http') ? 'source ↗' : 'on this site'}</a>
+                  {/* Milestone sources on this site are route paths as in nav.json (no slash); name the address that serves the page. */}
+                  <a href={m.source.startsWith('/') ? canonicalPath(m.source) : m.source}>{m.source.startsWith('http') ? 'source ↗' : 'on this site'}</a>
                 </td>
               </tr>
             ))}
