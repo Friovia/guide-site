@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import { LoopSim } from '~/components/LoopSim'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data; each answer summarises what this page and the tools show.
 const faqs = [
@@ -37,6 +38,8 @@ export const Route = createFileRoute('/playground/')({
 
 function PlaygroundPage() {
   return (
+  <>
+
     <main className="container" style={{ padding:"40px 20px" }}>
       <p className="updated">Interactive tools · everything runs in your browser</p>
       <h1>Playground</h1>
@@ -87,5 +90,9 @@ function PlaygroundPage() {
         open-source 1D hydraulic &amp; thermal solvers (Apache-2.0), maintained by Friovia, the publisher of this guide.
       </p>
     </main>
+    <FaqSection faqs={faqs} pad={20} />
+
+  </>
+
   )
 }

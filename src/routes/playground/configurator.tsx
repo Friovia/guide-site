@@ -8,6 +8,7 @@ import {
   runChain, buildReport, speedForFlow, gateShortName, SCENARIOS, DEFAULT_INPUT, CDUS, PUMP_CURVES, PLATFORMS, SPEED_RANGE,
   type ConfigInput, type ScenarioId, type PlatformId,
 } from '~/lib/configurator'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data; each answer restates what the sections on this page show.
 const faqs = [
@@ -99,6 +100,8 @@ function ConfiguratorPage() {
   const tcaseGate = result.gates.find(g => g.id === 'tcase')
 
   return (
+  <>
+
     <main className="container" style={{ padding: '40px 20px' }}>
       <p className="updated">Playground · one chain, kernel-driven · live on arrival</p>
       <h1>Rack configurator</h1>
@@ -441,6 +444,10 @@ function ConfiguratorPage() {
         golden-vector verified; curve library {p0?.versions.dataVersion ?? '—'}. This page contains no hand-written physics.
       </p>
     </main>
+    <FaqSection faqs={faqs} pad={20} />
+
+  </>
+
   )
 }
 

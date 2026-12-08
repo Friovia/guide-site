@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { canonicalPath, seoHead, articleJsonLd, faqJsonLd, jsonLdHead } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
 import { PageToc } from '~/components/PageToc'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data; each answer summarises what the lists on this page link to.
 const faqs = [
@@ -48,6 +49,7 @@ const ChanList = ({ items }: { items: [string, string, React.ReactNode][] }) => 
 
 function EngineeringPage() {
   return (
+    <>
     <main className="container" style={{ padding:"40px 20px" }}>
       <p className="updated">Channel · engineering tools</p>
       <h1>Engineering &amp; calculators</h1>
@@ -125,5 +127,7 @@ function EngineeringPage() {
         <a href="/supply-chain/">Supply chain</a>
       </p>
     </main>
+    <FaqSection faqs={faqs} />
+    </>
   )
 }

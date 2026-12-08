@@ -130,12 +130,24 @@ a.navitem.active { color: var(--cool); background: rgba(46, 127, 194, 0.1); font
   .scrim { display: block; position: fixed; inset: 0; background: rgba(36, 52, 74, 0.3); z-index: 55; }
 }
 
-/* --- Headings: vue-docs rhythm (h2 with hairline underline) --- */
-main { counter-reset: note; }
+/* --- Headings: vue-docs rhythm (h2 with hairline underline) ---
+   The counter resets on .content rather than on main, so a section that follows a page's
+   main (the questions at the end) continues the page's numbering. */
+.content { counter-reset: note; }
 h1 { font-family: var(--sans); font-size: 30px; line-height: 1.25; letter-spacing: -0.02em; margin: 6px 0 14px; font-weight: 700; color: var(--text); }
 h2 { font-family: var(--sans); font-size: 20px; margin-top: 2.4em; letter-spacing: -0.01em; font-weight: 600; padding-bottom: 0.3em; border-bottom: 1px solid var(--line); }
 h2::before { counter-increment: note; content: counter(note) "."; font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--cool); letter-spacing: 0.06em; margin-right: 9px; vertical-align: 2px; }
 h3 { font-family: var(--sans); font-weight: 600; }
+
+/* --- Questions and answers: the last section of a page, collapsed to one line per question --- */
+.faq h2 { margin-top: 0.6em; }
+.faq details { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 16px; }
+.faq details + details { margin-top: 8px; }
+.faq summary { cursor: pointer; font-family: var(--sans); font-size: 15px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; color: var(--text); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--cool); font-weight: 400; font-size: 18px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 8px 0 2px; font-size: 15px; line-height: 1.7; color: var(--text); max-width: 68ch; }
 
 /* --- Title strip (per-page meta) --- */
 .updated { display: flex; flex-wrap: wrap; gap: 3px 14px; align-items: baseline; background: var(--bg2); border: 1px solid var(--line); border-left: 3px solid var(--cool); padding: 7px 12px; font-family: var(--mono); font-size: 11px; color: var(--text2); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 22px; width: 100%; border-radius: 0 var(--r) var(--r) 0; }

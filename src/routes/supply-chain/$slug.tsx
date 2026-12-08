@@ -2,6 +2,7 @@ import { createFileRoute, notFound, Link } from '@tanstack/react-router'
 import { pageRoute } from '~/lib/page'
 import { SITE, canonicalPath } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
+import { FaqSection } from '~/components/FaqSection'
 import { getProfile, profilesUpdated, segmentContext, factValue, type VendorProfile } from '~/lib/vendor-profiles'
 
 // Search listing for a profile: at most 60 characters including the site name, and a
@@ -84,6 +85,7 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
   ]
 
   return (
+    <>
     <main className="container" style={{ padding: '40px 20px' }}>
       <p className="updated">
         <Link to="/supply-chain/">Supply chain</Link> · vendor profile · data layer v{profilesUpdated}
@@ -189,5 +191,7 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
         Corrections via the <a href="/changelog/">changelog</a>.
       </p>
     </main>
+    <FaqSection faqs={p.faq} />
+    </>
   )
 }

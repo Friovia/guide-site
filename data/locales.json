@@ -54,7 +54,8 @@
           "q": "Where should a beginner start?",
           "a": "With What is liquid cooling, then What is a CDU. Every formula that has a live calculator is indexed on the engineering hub, and the playground lets you move the numbers instead of reading about them."
         }
-      ]
+      ],
+      "faqTitle": "Questions and answers"
     },
     "es": {
       "nav": {
@@ -122,7 +123,8 @@
           "q": "¿Por dónde empiezo?",
           "a": "Por «¿Qué es la refrigeración líquida?» y luego por «¿Qué es una CDU?». Todas las fórmulas con calculadora están indexadas en la sección de ingeniería, y el playground permite mover los números en lugar de solo leerlos."
         }
-      ]
+      ],
+      "faqTitle": "Preguntas y respuestas"
     },
     "ar": {
       "nav": {
@@ -190,7 +192,8 @@
           "q": "من أين أبدأ؟",
           "a": "ابدأ بصفحة «ما هو التبريد السائل» ثم «ما هو CDU». كل صيغة مع آلة حاسبة مفهرسة في قسم الهندسة، وتتيح لك ساحة التجربة تحريك الأرقام بدل الاكتفاء بقراءتها."
         }
-      ]
+      ],
+      "faqTitle": "أسئلة وأجوبة"
     }
   }
 }

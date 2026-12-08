@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data.
 const faqs = [
@@ -32,6 +33,8 @@ export const Route = createFileRoute('/changelog')({
 
 function ChangelogPage() {
   return (
+  <>
+
     <main className="container" style={{ padding: '40px 20px' }}>
       <h1>Changelog</h1>
       <p className="updated">Freshness log — data and articles are revised as products and standards change.</p>
@@ -42,10 +45,11 @@ function ChangelogPage() {
       <ul>
         <li><b>Sidebar on inner pages</b>: arriving on an inner page from a search engine or a shared link left the sidebar with every channel collapsed. The address that serves a page ends with a slash and the sidebar compared it with the navigation list without one, so once the page became interactive nothing counted as the current page and the channel that stood open in the static HTML closed. Vendor profiles (under /supply-chain/), which sit beneath the map rather than beside it, never opened a channel at all. The comparison ignores the slash now.</li>
         <li><b>Internal links</b>: links inside the site now name the address that serves the page (ending with a slash) instead of a spelling the host answers with a redirect. A click on a link in an article, on the home index or in the vendor directory skips one round trip, and a crawler fetches each linked page with one request instead of two.</li>
-        <li><b>Questions and answers for search engines and AI assistants</b>: the twelve pages that had none now carry FAQ structured data — the home page (in English, Spanish and Arabic), the engineering hub, the glossary, the cabinet comparison, the changelog and the five playground pages. Each answer is drawn from what its page already says: who publishes the guide and how listings work, the order to run the calculators in, what "outside the kernel's evidenced domain" means, how much room cooling a liquid-to-air cabinet needs. As on the rest of the site, the questions are offered as structured data and not printed on the page.</li>
+        <li><b>Questions and answers for search engines and AI assistants</b>: the twelve pages that had none now carry FAQ structured data — the home page (in English, Spanish and Arabic), the engineering hub, the glossary, the cabinet comparison, the changelog and the five playground pages. Each answer is drawn from what its page already says: who publishes the guide and how listings work, the order to run the calculators in, what "outside the kernel's evidenced domain" means, how much room cooling a liquid-to-air cabinet needs.</li>
         <li><b>Seven short pages say more</b>: the kW-to-tons page gained a quick table and a note on which kilowatts to convert; floor loading, the load under a single foot and what to have ready for the structural engineer; PUE math, the conversion from ratio to energy; the engineering hub, the order to run the calculators in and what they will not tell you; the playground, a table matching questions to tools and how to read the configurator's verdict; the derating simulator, how its curve is built, with a live table; the room load calculator, how its verdict is built and what it assumes.</li>
         <li><b>Listing address readable to machines</b>: the email protection on the site rewrites the listing address in the page HTML for anything that does not run scripts, so crawlers and AI assistants saw "[email protected]" where the address should be. The address now sits in every page's structured data and in llms.txt. The protection itself stays on.</li>
         <li><b>Language pages linked</b>: the Spanish and Arabic landing pages are now linked from every page's HTML. The language menu used to be built only when opened, so they were reachable from the sitemap alone.</li>
+        <li><b>Questions and answers are now on the page</b>: the site's 1,250 questions and answers — on every formula page, tool page and vendor profile — existed only as structured data, and 1,144 of them were not printed anywhere a reader could see. Search engines' rules cover only markup whose content the reader can see. They are now the last section of each page, one line per question, opened on click, in the page's own language.</li>
       </ul>
 
       <h2 style={{ marginTop: 24 }}>2026-12-07</h2>
@@ -168,5 +172,9 @@ function ChangelogPage() {
         <li>Standards snapshot: OCP ORv3 manifold Rev 1.0 (2024-04), IEC 62368-1 Ed.4, SS 726:2026 (2026-08).</li>
       </ul>
     </main>
+    <FaqSection faqs={faqs} pad={20} />
+
+  </>
+
   )
 }

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import hw from '~/data/hardware.json'
+import { FaqSection } from '~/components/FaqSection'
 
 const l2aProducts = hw.cooling.filter(c => c.type === 'L2A')
 
@@ -94,6 +95,8 @@ function DeratingTool() {
   }
 
   return (
+  <>
+
     <main className="container" style={{ padding:"40px 24px 60px" }}>
       <p className="updated">Interactive · approach-temperature model, anchored to published data</p>
       <h1>Derating simulator — capacity vs room temperature</h1>
@@ -214,5 +217,9 @@ function DeratingTool() {
         <li>Drag past coolant − 5 °C — the curve hits zero: physics, not a product flaw.</li>
       </ul>
     </main>
+    <FaqSection faqs={faqs} pad={24} />
+
+  </>
+
   )
 }

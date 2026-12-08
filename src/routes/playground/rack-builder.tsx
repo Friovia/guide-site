@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import hw from '~/data/hardware.json'
+import { FaqSection } from '~/components/FaqSection'
 
 const COLORS = ['#2e7fc2', '#3d7fb2', '#275d84', '#43566a', '#5b6b7f', '#8fa5b5']
 const vStyle = (c: string) => ({ border: `1px solid ${c}`, padding: '12px 16px', borderRadius: 8, color: c })
@@ -91,6 +92,8 @@ function RackBuilderTool() {
     : { text: `✅ Fits — ${100 - utilPct}% thermal headroom, ${42 - uUsed}U free, at ${roomT} °C`, style: vStyle('var(--ok)') }
 
   return (
+  <>
+
     <main className="container" style={{ padding:"40px 24px 60px" }}>
       <p className="updated">Interactive · pick real products, watch the physics settle</p>
       <h1>Rack builder — the product picker</h1>
@@ -198,5 +201,9 @@ function RackBuilderTool() {
         <li>Switch to Asetek L2L → capacity stops derating, but the facility-water requirement takes over the room-AC line.</li>
       </ul>
     </main>
+    <FaqSection faqs={faqs} pad={24} />
+
+  </>
+
   )
 }

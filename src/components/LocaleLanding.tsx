@@ -5,6 +5,7 @@ import type { ReactNode } from 'react'
 import { canonicalPath, faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
+import { FaqSection } from '~/components/FaqSection'
 import { locales } from '~/lib/i18n'
 import { fillCounts } from '~/lib/home-data'
 import metaNow from '~/data/meta.json'
@@ -21,13 +22,15 @@ function ui(locale: string): { meta: typeof locales.list[number], s: UiStrings }
 // Feature captions carry placeholders ("{companies} empresas · {segments} segmentos") so the
 // numbers come from the data layer (src/lib/home-data.ts) instead of a typed-in count.
 const fill = fillCounts
+// The landing's questions: numbers and the disclosure line are filled at render.
+const faqsFor = (s: UiStrings) => (s.faq as { q: string, a: string }[]).map(f => ({ q: f.q, a: fillCounts(f.a, { footer: s.footer }) }))
 
 export function localeHead(locale: string) {
   const { s } = ui(locale)
   return {
     ...seoHead({ title: s.seoTitle, description: s.seoDesc, path: `/${locale}`, type: 'website' }),
     // Questions in the locale's own words; `{footer}` resolves to its disclosure line.
-    ...jsonLdHead(faqJsonLd(s.faq.map((f: { q: string, a: string }) => ({ q: f.q, a: fillCounts(f.a, { footer: s.footer }) })))),
+    ...jsonLdHead(faqJsonLd(faqsFor(s))),
   }
 }
 
@@ -95,6 +98,7 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
           </section>
         ))}
       </main>
+      <FaqSection faqs={faqsFor(s)} title={s.faqTitle} pad={24} />
     </div>
   )
 }

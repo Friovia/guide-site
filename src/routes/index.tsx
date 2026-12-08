@@ -5,6 +5,7 @@ import { LatestRadar } from '~/components/LatestRadar'
 import meta from '~/data/meta.json'
 import locales from '~/data/locales.json'
 import { fillCounts, FORMULAS, homeCounts } from '~/lib/home-data'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions and answers for structured data (src/data/locales.json). `{companies}` and
 // `{footer}` are filled at render, so the count and the publisher's line have one source.
@@ -137,6 +138,8 @@ function HomePage() {
           <Row href="/changelog/" title="Changelog" desc="Data-layer versions and article updates" />
         </div>
       </main>
+      <FaqSection faqs={faqs} pad={24} />
+
     </div>
   )
 }

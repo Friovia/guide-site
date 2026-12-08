@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data; each answer follows the four lines of math shown under the bar.
 const faqs = [
@@ -55,6 +56,8 @@ function RoomLoadTool() {
   const sparePct = (Math.max(spare, 0) / scaleMax) * 100
 
   return (
+  <>
+
     <main className="container" style={{ padding:"40px 24px 60px" }}>
       <p className="updated">Interactive · three inputs, live math, honest verdict</p>
       <h1>Room load calculator</h1>
@@ -122,5 +125,9 @@ function RoomLoadTool() {
         <a href="/room-load-calculation/">room load calculation</a>.
       </p>
     </main>
+    <FaqSection faqs={faqs} pad={24} />
+
+  </>
+
   )
 }

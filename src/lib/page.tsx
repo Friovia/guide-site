@@ -4,6 +4,7 @@
 import type { FC } from 'react'
 import { seoHead, articleJsonLd, faqJsonLd, jsonLdHead, type SeoOptions } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
+import { FaqSection } from '~/components/FaqSection'
 
 export function pageRoute(o: {
   path: string
@@ -38,6 +39,9 @@ export function pageRoute(o: {
       }),
       ...jsonLdHead(...nodes),
     }),
-    component: o.component,
+    // A page with questions prints them below its own content, from the same array.
+    component: o.faq?.length
+      ? () => <><o.component /><FaqSection faqs={o.faq} /></>
+      : o.component,
   }
 }
