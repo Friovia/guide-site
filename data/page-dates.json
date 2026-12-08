@@ -1,6 +1,6 @@
 {
   "_note": "Per-route content dates, generated from git history by scripts/page-dates.mjs — do not edit by hand; re-run the script. Read by src/lib/page-dates.ts and scripts/gen-sitemap.mjs.",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "pages": {
     "/": {
       "modified": "2026-12-07"
@@ -21,7 +21,7 @@
       "modified": "2026-12-07"
     },
     "/changelog": {
-      "modified": "2026-12-07"
+      "modified": "2026-12-08"
     },
     "/cold-plate-vs-immersion": {
       "modified": "2026-11-17"
@@ -88,7 +88,7 @@
     },
     "/news": {
       "published": "2026-10-08",
-      "modified": "2026-11-23"
+      "modified": "2026-12-08"
     },
     "/orv3-manifold": {
       "published": "2026-11-17",

@@ -21,6 +21,12 @@ function ChangelogPage() {
 
       <PageToc />
 
+      <h2 style={{ marginTop: 24 }}>2026-12-08</h2>
+      <ul>
+        <li><b>Sidebar on inner pages</b>: arriving on an inner page from a search engine or a shared link left the sidebar with every channel collapsed. The address that serves a page ends with a slash and the sidebar compared it with the navigation list without one, so once the page became interactive nothing counted as the current page and the channel that stood open in the static HTML closed. Vendor profiles (under /supply-chain/), which sit beneath the map rather than beside it, never opened a channel at all. The comparison ignores the slash now.</li>
+        <li><b>Internal links</b>: links inside the site now name the address that serves the page (ending with a slash) instead of a spelling the host answers with a redirect. A click on a link in an article, on the home index or in the vendor directory skips one round trip, and a crawler fetches each linked page with one request instead of two.</li>
+      </ul>
+
       <h2 style={{ marginTop: 24 }}>2026-12-07</h2>
       <ul>
         <li><b>Correction: the 20–50 kW gap</b>: the site said major-vendor micro data centers stop at about 10 kW on air and that turnkey liquid cabinets for 20–50 kW barely exist. Checked against manufacturer pages, neither holds. Air-cooled micro data centers reach about 20 kW (STULZ Micro DC C-series 4–20 kW; Rittal RiMatrix &lt;1–20 kW); rack-level liquid-to-air CDUs exist at 22 and 32 kW (Boyd RAA22/RAA32); a 13 kW immersion cabinet (GRC ICEraQ Nano) and a 20-foot liquid-to-air container rated to 60 kW per rack (Delta) are on sale; Envicool and STULZ list single-cabinet liquid products whose heat-rejection hookup is not published. The comparison table gains Rittal RiMatrix, Boyd, CoolIT AHx180, GRC, Delta and Envicool rows; the STULZ row now follows the current product page (the 2017 liquid-cooled Micro DC with CoolIT keeps its place in the radar timeline); the nVent row is corrected — the RackChiller CDU40 is a 40 kW+ liquid-to-liquid unit on facility water, not a 10–40 kW liquid-to-air portfolio. The site now states what could not be found: a single 20–50 kW cabinet that connects to power and network and rejects its heat into room air. Updated on the home page, the 2026 digest, the micro data center and L2A vs L2L pages, the supply chain map and the rack kW calculator.</li>
