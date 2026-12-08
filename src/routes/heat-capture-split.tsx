@@ -59,14 +59,14 @@ function CapturePage() {
         Cold plates sit only on the big chips (CPUs, GPUs, accelerators). Memory, drives, VRMs and
         power supplies keep air-cooling themselves. Full immersion is the architecture that captures
         ~100% — at the cost of different hardware, fluids and service model
-        (<a href="/cold-plate-vs-immersion">comparison</a>).
+        (<a href="/cold-plate-vs-immersion/">comparison</a>).
       </p>
 
       <h2>Worked example</h2>
       <div className="formula">40 kW × 0.75 = <b>30 kW to liquid</b> · 40 × 0.25 = <b>10 kW to air</b></div>
       <p style={{ maxWidth:"680px" }}>
         The 10 kW air share is why an L2A cabinet still moves substantial air, and why
-        <a href="/room-ac-load">room AC sizing uses the full IT load</a>, not just the liquid part.
+        <a href="/room-ac-load/">room AC sizing uses the full IT load</a>, not just the liquid part.
       </p>
 
       <h2>Try it</h2>
@@ -85,15 +85,15 @@ function CapturePage() {
       <h2>Common mistakes</h2>
       <ul>
         <li><b>Assuming 100% capture.</b> Only immersion gets close. Sizing flow, CDU capacity and room AC on 100% overstates the liquid side and — worse — hides the air share that still heats the room.</li>
-        <li><b>Using TDP sums as measured load.</b> Thermal design power is a worst-case rating; typical draw is lower and varies with workload (<a href="/tdp-to-rack-kw">TDP → rack kW</a>).</li>
+        <li><b>Using TDP sums as measured load.</b> Thermal design power is a worst-case rating; typical draw is lower and varies with workload (<a href="/tdp-to-rack-kw/">TDP → rack kW</a>).</li>
         <li><b>Forgetting the air share entirely.</b> The 20-40% that stays on air still needs cabinet airflow, room AC capacity and an air path out of the room.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/coolant-flow-rate">Coolant flow rate</a> (uses the liquid share) ·
-        <a href="/room-ac-load">Room AC load</a> (uses the total) ·
-        <a href="/playground/rack-builder">Rack builder</a> applies per-server capture
+        <a href="/coolant-flow-rate/">Coolant flow rate</a> (uses the liquid share) ·
+        <a href="/room-ac-load/">Room AC load</a> (uses the total) ·
+        <a href="/playground/rack-builder/">Rack builder</a> applies per-server capture
       </p>
 
       <h2>Sources</h2>

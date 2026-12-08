@@ -298,7 +298,7 @@ function ConfiguratorPage() {
       <h3 style={{ marginTop: '28px' }}>Catalog screen — {result.catalog.length} products, nameplate only</h3>
       <p style={{ maxWidth: '680px' }}>
         A first filter over the rack builder’s catalog: does the published rating cover this load? No derating, no hydraulics —
-        those live in the <a href="/playground/derating">derating simulator</a> and in the kernel-driven chain above.
+        those live in the <a href="/playground/derating/">derating simulator</a> and in the kernel-driven chain above.
         An unpublished rating stays a red light.
       </p>
       <figure className="fig" style={{ marginInline: '0', maxWidth: '860px' }}>
@@ -408,11 +408,11 @@ function ConfiguratorPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/playground/rack-builder">Rack builder (product picker)</a> ·
-        <a href="/playground/derating">Derating simulator</a> ·
-        <a href="/coolant-flow-rate">Coolant flow rate</a> ·
-        <a href="/approach-temperature">Approach temperature</a> ·
-        <a href="/uqd-quick-disconnects">UQD reference</a>
+        <a href="/playground/rack-builder/">Rack builder (product picker)</a> ·
+        <a href="/playground/derating/">Derating simulator</a> ·
+        <a href="/coolant-flow-rate/">Coolant flow rate</a> ·
+        <a href="/approach-temperature/">Approach temperature</a> ·
+        <a href="/uqd-quick-disconnects/">UQD reference</a>
       </p>
 
       <p className="src">

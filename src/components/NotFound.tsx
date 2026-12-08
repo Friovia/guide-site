@@ -25,8 +25,8 @@ export function NotFoundPage() {
       <h1>404</h1>
       <p>This page does not exist — the sidebar map lists every page on the site.</p>
       <p>
-        Start from the <Link to="/">home page</Link>, the <Link to="/what-is-liquid-cooling">guide</Link> or the{' '}
-        <Link to="/supply-chain">supply chain map</Link>.
+        Start from the <Link to="/">home page</Link>, the <Link to="/what-is-liquid-cooling/">guide</Link> or the{' '}
+        <Link to="/supply-chain/">supply chain map</Link>.
       </p>
     </main>
   )

@@ -157,13 +157,13 @@ function DeratingTool() {
         Model: Q = Q<sub>rated</sub> × (T<sub>coolant</sub> − T<sub>room</sub>) / (T<sub>coolant</sub> − T<sub>rated room</sub>),
         floored below a 5 °C minimum approach and capped at rating. Default anchors to the published Vertiv XDU070
         point (86.5 kW @ 45 °C coolant, 25 °C air). First-order illustration — real units have fan-speed
-        compensation; demand the vendor's measured curve (<a href="/rfq-scope-checklist">RFQ item 12</a>).
+        compensation; demand the vendor's measured curve (<a href="/rfq-scope-checklist/">RFQ item 12</a>).
       </p>
 
       <h2>Try this</h2>
       <ul className="src">
         <li>Keep the XDU070 defaults, drag 25 °C → 35 °C — capacity roughly halves. That's the tropics.</li>
-        <li>Custom mode, coolant 45 → 50 °C — capacity recovers. This is why warmer <a href="/ashrae-w-classes">W-classes</a> matter.</li>
+        <li>Custom mode, coolant 45 → 50 °C — capacity recovers. This is why warmer <a href="/ashrae-w-classes/">W-classes</a> matter.</li>
         <li>Drag past coolant − 5 °C — the curve hits zero: physics, not a product flaw.</li>
       </ul>
     </main>

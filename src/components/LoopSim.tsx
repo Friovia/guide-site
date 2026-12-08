@@ -86,7 +86,7 @@ export function LoopSim() {
         <label>Room {roomT} °C<input type="range" value={roomT} min={18} max={42} step={1} onChange={e => setRoomT(+e.target.value)} /></label>
         <label>Coolant {coolT} °C<input type="range" value={coolT} min={40} max={50} step={1} onChange={e => setCoolT(+e.target.value)} /></label>
       </div>
-      <p className="ls-read mono">flow {flow.toFixed(0)} L/min (ΔT 8 °C) · liquid {liqKw.toFixed(1)} kW · air {airKw.toFixed(1)} kW — same models as the <a href="/coolant-flow-rate">flow</a>, <a href="/heat-capture-split">capture</a> and <a href="/approach-temperature">derating</a> pages</p>
+      <p className="ls-read mono">flow {flow.toFixed(0)} L/min (ΔT 8 °C) · liquid {liqKw.toFixed(1)} kW · air {airKw.toFixed(1)} kW — same models as the <a href="/coolant-flow-rate/">flow</a>, <a href="/heat-capture-split/">capture</a> and <a href="/approach-temperature/">derating</a> pages</p>
     </div>
   )
 }

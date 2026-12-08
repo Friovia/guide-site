@@ -97,9 +97,9 @@ function PressurePage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/coolant-flow-rate">Coolant flow rate</a> (what Q should be) ·
-        <a href="/what-is-a-cdu">What is a CDU?</a> ·
-        <a href="/commissioning">Commissioning</a> (verifying real ΔP and flow)
+        <a href="/coolant-flow-rate/">Coolant flow rate</a> (what Q should be) ·
+        <a href="/what-is-a-cdu/">What is a CDU?</a> ·
+        <a href="/commissioning/">Commissioning</a> (verifying real ΔP and flow)
       </p>
 
       <h2>Sources</h2>

@@ -30,7 +30,7 @@ export function LatestRadar({ label, more, limit = 6 }: { label: string; more: s
       <div className="rb-head">
         <h2 className="rb-label">{label}</h2>
         <span className="rb-fresh">AUTO · {news.last_fetched}</span>
-        <a href="/news" className="rb-more">{more} →</a>
+        <a href="/news/" className="rb-more">{more} →</a>
       </div>
       <div className="rb-grid">
         {items.map(it => (

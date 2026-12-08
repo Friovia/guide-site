@@ -149,7 +149,7 @@ function WhatIsPage() {
       <p style={{ maxWidth:"680px" }}>
         Everything above, live: drag the load, the capture ratio, the room and the coolant — watch the flow
         speed, the heat out and the capacity verdict react. Same physics as the
-        <a href="/playground">playground tools</a>, embedded right where you are reading.
+        <a href="/playground/">playground tools</a>, embedded right where you are reading.
       </p>
       <LoopSim />
 

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { seoHead, articleJsonLd, jsonLdHead } from '~/lib/seo'
+import { canonicalPath, seoHead, articleJsonLd, jsonLdHead } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
 import { PageToc } from '~/components/PageToc'
 
@@ -25,7 +25,7 @@ export const Route = createFileRoute('/engineering')({
 const ChanList = ({ items }: { items: [string, string, React.ReactNode][] }) => (
   <ul className="chan">
     {items.map(([href, title, desc]) => (
-      <li key={href}><a href={href}><b>{title}</b></a> — {desc}</li>
+      <li key={href}><a href={canonicalPath(href)}><b>{title}</b></a> — {desc}</li>
     ))}
   </ul>
 )
@@ -78,17 +78,17 @@ function EngineeringPage() {
 
       <h2>Hands-on</h2>
       <p style={{ maxWidth:"680px" }}>
-        Want to drag sliders instead of reading? The <a href="/playground">playground</a> turns
+        Want to drag sliders instead of reading? The <a href="/playground/">playground</a> turns
         the same physics interactive — rack builder, derating explorer, room-load sandbox.
       </p>
 
       <h2>Related channels</h2>
       <p>
-        <a href="/what-is-liquid-cooling">Learn</a> ·
-        <a href="/cabinet-comparison">Select &amp; buy</a> ·
-        <a href="/site-survey">Deploy &amp; operate</a> ·
-        <a href="/liquid-cooling-standards">Standards</a> ·
-        <a href="/supply-chain">Supply chain</a>
+        <a href="/what-is-liquid-cooling/">Learn</a> ·
+        <a href="/cabinet-comparison/">Select &amp; buy</a> ·
+        <a href="/site-survey/">Deploy &amp; operate</a> ·
+        <a href="/liquid-cooling-standards/">Standards</a> ·
+        <a href="/supply-chain/">Supply chain</a>
       </p>
     </main>
   )

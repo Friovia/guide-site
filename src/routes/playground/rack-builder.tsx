@@ -76,7 +76,7 @@ function RackBuilderTool() {
       <p style={{ maxWidth:"680px" }}>
         Select a real cooling product and real server platforms, set the room, and watch capacity derate
         against it. Server watts are vendor-stated figures or TDP budgets (ΣGPU + ΣCPU) × 1.2 from
-        public specs — never measured draw; every selection links its source. Same physics as the <a href="/coolant-flow-rate">formulas section</a>.
+        public specs — never measured draw; every selection links its source. Same physics as the <a href="/coolant-flow-rate/">formulas section</a>.
       </p>
 
       {/* Cooling product picker */}
@@ -140,7 +140,7 @@ function RackBuilderTool() {
           <div className="glabel mono" style={{ marginTop:"14px" }}>ROOM</div>
           <label>Room temp <b>{roomT} °C</b><input type="range" value={roomT} min={18} max={42} disabled={cool.type !== 'L2A'} onChange={e => setRoomT(+e.target.value)} /></label>
           {cool.type === 'L2A'
-            ? <p className="src" style={{ margin:"4px 0 0" }}>Capacity derates with room air (<a href="/approach-temperature">why</a>)</p>
+            ? <p className="src" style={{ margin:"4px 0 0" }}>Capacity derates with room air (<a href="/approach-temperature/">why</a>)</p>
             : <p className="src" style={{ margin:"4px 0 0" }}>L2L: capacity set by facility water, not room air — slider disabled</p>}
         </div>
       </div>

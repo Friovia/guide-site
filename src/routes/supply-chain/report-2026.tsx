@@ -139,7 +139,7 @@ function ReportPage() {
       <h1>State of the liquid cooling supply chain, 2026</h1>
       <p>
         A dated count of the companies that build data center liquid cooling, drawn from this site&apos;s{' '}
-        <a href="/supply-chain">supply chain map</a>. Every figure is computed from the public directory and profile
+        <a href="/supply-chain/">supply chain map</a>. Every figure is computed from the public directory and profile
         data, so any number here can be traced back to a listed company. It is a census of one curated directory,
         not a market-sizing study: there are no revenue, market-share or growth estimates on this page.
       </p>
@@ -299,7 +299,7 @@ function ReportPage() {
                 <tbody>
                   {o.rows.filter(r => r.bucket === 'listed').sort((x, y) => x.name.localeCompare(y.name)).map(r => (
                     <tr key={r.slug}>
-                      <td><a href={`/supply-chain/${r.slug}`}>{r.name}</a></td>
+                      <td><a href={`/supply-chain/${r.slug}/`}>{r.name}</a></td>
                       <td>{r.ownership}</td>
                     </tr>
                   ))}
@@ -345,7 +345,7 @@ function ReportPage() {
                 <tbody>
                   {d.events.map(e => (
                     <tr key={e.id}>
-                      <td><a href={`/supply-chain/${e.slug}`}>{e.target}</a></td>
+                      <td><a href={`/supply-chain/${e.slug}/`}>{e.target}</a></td>
                       <td>{e.acquirer ?? '—'}</td>
                       <td style={{ whiteSpace: 'nowrap' }}>{DEAL_TYPE_LABEL[e.type]}</td>
                       <td style={{ whiteSpace: 'nowrap' }}>{e.announced}</td>
@@ -369,7 +369,7 @@ function ReportPage() {
         companies), against {segmentCount('cdus')} in CDUs and {segmentCount('cold-plates')} in cold plates. They are{' '}
         {(micro?.companies ?? []).map((c, i, arr) => {
           const slug = profileSlugFor(c.name)
-          const name = slug ? <a key={c.name} href={`/supply-chain/${slug}`}>{c.name}</a> : <span key={c.name}>{c.name}</span>
+          const name = slug ? <a key={c.name} href={`/supply-chain/${slug}/`}>{c.name}</a> : <span key={c.name}>{c.name}</span>
           return i === arr.length - 1 && arr.length > 1 ? <Fragment key={`${c.name}-and`}> and {name}</Fragment> : <Fragment key={`${c.name}-sep`}>{i > 0 ? ', ' : ''}{name}</Fragment>
         })}.
       </p>
@@ -383,7 +383,7 @@ function ReportPage() {
       <p>
         A small supplier base is not the same thing as a product gap, and this report measures neither. What the
         directory does show is where the suppliers are. For what the smallest systems offer in cooling capacity, see
-        the <a href="/cabinet-comparison">cabinet comparison</a>.
+        the <a href="/cabinet-comparison/">cabinet comparison</a>.
       </p>
 
       <h2>Download, citation and corrections</h2>
@@ -398,14 +398,14 @@ function ReportPage() {
       </div>
       <p>
         Wrong or missing? Email <a href="mailto:vendors@liquidcoolingguide.com">vendors@liquidcoolingguide.com</a> with a
-        source; every data-layer change is recorded in the <a href="/changelog">changelog</a>. The guide is published by
+        source; every data-layer change is recorded in the <a href="/changelog/">changelog</a>. The guide is published by
         Friovia, a liquid-cooling cabinet maker that is itself one of the {fmt(s.companies)} listed companies. Listing is
         free and there is no paid placement.
       </p>
 
       <h2>Related</h2>
       <p>
-        <a href="/supply-chain">Supply chain map</a>{' · '}<a href="/cabinet-comparison">Cabinet comparison</a>{' · '}<a href="/state-of-liquid-cooling-2026">State of liquid cooling 2026</a>{' · '}<a href="/changelog">Changelog</a>
+        <a href="/supply-chain/">Supply chain map</a>{' · '}<a href="/cabinet-comparison/">Cabinet comparison</a>{' · '}<a href="/state-of-liquid-cooling-2026/">State of liquid cooling 2026</a>{' · '}<a href="/changelog/">Changelog</a>
       </p>
 
       <h2>Sources &amp; policy</h2>
@@ -413,7 +413,7 @@ function ReportPage() {
         Counts computed {report.generatedAt} from directory layer v{report.sources.vendorsUpdated} and profile layer v{report.sources.profilesUpdated}
         {o ? `; ownership groups reviewed ${o.reviewedOn}` : ''}{d ? `; deals reviewed ${d.reviewedOn}` : ''}.
         No revenue, market-size or share claims — out of this site&apos;s facts-policy scope. Corrections via the{' '}
-        <a href="/changelog">changelog</a>.
+        <a href="/changelog/">changelog</a>.
       </p>
     </main>
   )

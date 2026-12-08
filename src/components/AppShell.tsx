@@ -57,14 +57,14 @@ export function AppShell({ children }: { children: ReactNode }) {
 function ChannelTabs() {
   const ui = useUi().nav as Record<string, string>
   const tabs: [string, string][] = [
-    ['/what-is-liquid-cooling', ui.learn],
-    ['/engineering', ui.engineering],
-    ['/cabinet-comparison', ui.select],
-    ['/site-survey', ui.operate],
-    ['/supply-chain', ui.supply],
-    ['/liquid-cooling-standards', ui.standards],
-    ['/playground', ui.playground],
-    ['/news', ui.radar],
+    ['/what-is-liquid-cooling/', ui.learn],
+    ['/engineering/', ui.engineering],
+    ['/cabinet-comparison/', ui.select],
+    ['/site-survey/', ui.operate],
+    ['/supply-chain/', ui.supply],
+    ['/liquid-cooling-standards/', ui.standards],
+    ['/playground/', ui.playground],
+    ['/news/', ui.radar],
   ]
   return <>{tabs.map(([to, label]) => <Link key={to} to={to} activeOptions={{ exact: false }}>{label}</Link>)}</>
 }
@@ -191,7 +191,7 @@ function LangMenu() {
             // onMouseDown preventDefault keeps focus on the button so the wrap's
             // blur-timer can't unmount the menu mid-click (same pattern as pop-item);
             // without it any click slower than the 150ms blur delay lands on removed DOM.
-            <a key={l.code} href={l.code === 'en' ? '/' : `/${l.code}`} onMouseDown={e => e.preventDefault()} className={`langopt${l.code === code ? ' cur' : ''}`}>
+            <a key={l.code} href={l.code === 'en' ? '/' : `/${l.code}/`} onMouseDown={e => e.preventDefault()} className={`langopt${l.code === code ? ' cur' : ''}`}>
               {l.native}
             </a>
           ))}
@@ -214,11 +214,11 @@ function Footer() {
         Liquid Cooling Guide · {ui.footer}
         {code === 'en' ? (
           <span>
-            {' '}Data updated as products change — see the <Link to="/changelog">changelog</Link>.
+            {' '}Data updated as products change — see the <Link to="/changelog/">changelog</Link>.
             <br />Cite this site: <i>Liquid Cooling Guide</i> — liquidcoolingguide.com, data v{meta.version}.
           </span>
         ) : (
-          <span><br /><Link to="/changelog">Changelog</Link> · data v{meta.version}.</span>
+          <span><br /><Link to="/changelog/">Changelog</Link> · data v{meta.version}.</span>
         )}
       </div>
     </footer>

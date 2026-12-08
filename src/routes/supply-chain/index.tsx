@@ -125,7 +125,7 @@ function SupplyChainPage() {
                   return (
                     <tr key={c.name}>
                       <td>{slug
-                        ? <a href={`/supply-chain/${slug}`}><strong>{c.name}</strong></a>
+                        ? <a href={`/supply-chain/${slug}/`}><strong>{c.name}</strong></a>
                         : <strong>{c.name}</strong>}</td>
                       <td style={{ whiteSpace:"nowrap" }}>{c.hq}</td>
                       <td>{c.note}</td>
@@ -147,8 +147,8 @@ function SupplyChainPage() {
       <h2>Reading the map</h2>
       <ul>
         <li><b>Consolidation is real:</b> Schneider took control of Motivair (2025), Eaton bought Boyd Thermal and Ecolab bought CoolIT (2026). Ownership shifts faster than this page — verify before contracting.</li>
-        <li><b>Interop lives in the middle boxes.</b> If your cold plates, CDU and couplings all speak OCP (UQD, ORv3), you can mix rows across vendors — that is the whole lock-in defense (<a href="/uqd-quick-disconnects">UQD table</a>).</li>
-          <li><b>The 20–50 kW band is thinly served.</b> The micro-DC segment shows the same pattern as our <a href="/cabinet-comparison">comparison data</a>: air-cooled cabinets reach about 20 kW, and the liquid products inside the band are mostly components.</li>
+        <li><b>Interop lives in the middle boxes.</b> If your cold plates, CDU and couplings all speak OCP (UQD, ORv3), you can mix rows across vendors — that is the whole lock-in defense (<a href="/uqd-quick-disconnects/">UQD table</a>).</li>
+          <li><b>The 20–50 kW band is thinly served.</b> The micro-DC segment shows the same pattern as our <a href="/cabinet-comparison/">comparison data</a>: air-cooled cabinets reach about 20 kW, and the liquid products inside the band are mostly components.</li>
       </ul>
 
       <h2>List your company</h2>
@@ -169,23 +169,23 @@ function SupplyChainPage() {
       </div>
       <p className="src" style={{ marginTop:"10px" }}>
         Corrections to existing rows go to the same address. Listing is not an endorsement;
-        the <a href="/changelog">changelog</a> records every data-layer change. A link from a
+        the <a href="/changelog/">changelog</a> records every data-layer change. A link from a
         listed company's own site to its entry here is welcome, and never a condition of listing.
       </p>
 
       <h2>Related</h2>
       <p>
-        <a href="/cabinet-comparison">Cabinet comparison</a> ·
-        <a href="/rfq-scope-checklist">RFQ scope checklist</a> ·
-        <a href="/uqd-quick-disconnects">UQD quick disconnects</a> ·
-        <a href="/liquid-cooling-standards">Standards</a>
+        <a href="/cabinet-comparison/">Cabinet comparison</a> ·
+        <a href="/rfq-scope-checklist/">RFQ scope checklist</a> ·
+        <a href="/uqd-quick-disconnects/">UQD quick disconnects</a> ·
+        <a href="/liquid-cooling-standards/">Standards</a>
       </p>
 
       <h2>Sources &amp; policy</h2>
       <p className="src">
         Company roles per their official sites (linked per row) or the linked proof page; segment placement reflects each company's
         liquid-cooling-relevant business as of {data.updated}. No funding, revenue or market-size claims —
-        out of facts-policy scope. Corrections via the <a href="/changelog">changelog</a>.
+        out of facts-policy scope. Corrections via the <a href="/changelog/">changelog</a>.
       </p>
     </main>
   )

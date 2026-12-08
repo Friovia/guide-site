@@ -55,11 +55,11 @@ function State2026Page() {
       <h2>The power cliff became a plateau</h2>
       <p style={{ maxWidth:"680px" }}>
         When accelerators crossed 700 W and rack-scale systems crossed 100 kW
-        (<a href="/news">GB200-class racks</a>), direct-to-chip moved from exotic to
+        (<a href="/news/">GB200-class racks</a>), direct-to-chip moved from exotic to
         default in two years. The budgeting math is now routine:
-        <a href="/tdp-to-rack-kw">TDP sums × 1.2</a> for power,
-        <a href="/heat-capture-split">60-80% capture</a> for the liquid share,
-        <a href="/room-ac-load">1.1×</a> for the room. What used to be a research topic
+        <a href="/tdp-to-rack-kw/">TDP sums × 1.2</a> for power,
+        <a href="/heat-capture-split/">60-80% capture</a> for the liquid share,
+        <a href="/room-ac-load/">1.1×</a> for the room. What used to be a research topic
         is a checklist — this site's Formulas section is that checklist.
       </p>
 
@@ -76,7 +76,7 @@ function State2026Page() {
         45 °C warm-water cooling made official, and 100% liquid coverage with zero fans — the first
         platform generation with no air-cooled SKU at all. AMD's Helios racks (MI455X) entered full
         production the same quarter, so the physics now applies across both ecosystems. The
-        <a href="/playground/rack-builder">rack builder</a> carries GB300 and Rubin rows
+        <a href="/playground/rack-builder/">rack builder</a> carries GB300 and Rubin rows
         with per-selection sources.
       </p>
 
@@ -84,36 +84,36 @@ function State2026Page() {
       <p style={{ maxWidth:"680px" }}>
         3M's exit from PFAS manufacturing (announced 2022, completed end-2025) removed the dominant
         fluorinated fluid supplier from the market. For direct-to-chip the answer was already sitting
-        there: <a href="/liquid-cooling-fluids">PG25</a> — cheap, non-flammable,
+        there: <a href="/liquid-cooling-fluids/">PG25</a> — cheap, non-flammable,
         unregulated as a chemical class. Immersion's fluid story got harder, which is one reason
         direct-to-chip consolidated its lead
-        (<a href="/cold-plate-vs-immersion">architecture comparison</a>).
+        (<a href="/cold-plate-vs-immersion/">architecture comparison</a>).
       </p>
 
       <h2>Standards consolidated</h2>
       <p style={{ maxWidth:"680px" }}>
-        The interoperability layer is essentially settled: OCP's <a href="/uqd-quick-disconnects">UQD</a>
+        The interoperability layer is essentially settled: OCP's <a href="/uqd-quick-disconnects/">UQD</a>
         couplings and ORv3 blind-mate manifolds define how parts fit; ASHRAE's
-        <a href="/ashrae-w-classes">W-classes</a> define how warm facility water may be;
+        <a href="/ashrae-w-classes/">W-classes</a> define how warm facility water may be;
         IEC 62368-1 Ed.4 carries the electrical-safety clauses. The 2026 addition is Singapore's
         SS 726 — the first national standard to take
-        <a href="/liquid-cooling-hot-climates">tropical operation</a> seriously.
-        Practical effect: the <a href="/rfq-scope-checklist">RFQ checklist</a> now has
+        <a href="/liquid-cooling-hot-climates/">tropical operation</a> seriously.
+        Practical effect: the <a href="/rfq-scope-checklist/">RFQ checklist</a> now has
         named standards to demand on every line.
       </p>
 
       <h2>The tropics stopped being an edge case</h2>
       <p style={{ maxWidth:"680px" }}>
         Most of the world's next data center capacity is being built in warm climates, where the
-        physics is least forgiving: <a href="/approach-temperature">capacity halves at 35 °C ambient</a>,
-        and <a href="/wet-bulb-free-cooling">wet-bulbs near 30 °C</a> kill free cooling
+        physics is least forgiving: <a href="/approach-temperature/">capacity halves at 35 °C ambient</a>,
+        and <a href="/wet-bulb-free-cooling/">wet-bulbs near 30 °C</a> kill free cooling
         outright. Buyers in these markets should size against derated capacity, never nameplate —
         the single most common procurement mistake this site exists to prevent.
       </p>
 
       <h2>What we still could not find</h2>
       <p style={{ maxWidth:"680px" }}>
-        Checked against manufacturer pages in December 2026 (the <a href="/cabinet-comparison">comparison
+        Checked against manufacturer pages in December 2026 (the <a href="/cabinet-comparison/">comparison
         data</a> has a source on every row): air-cooled micro data centers from major vendors reach about
         20 kW; facility-water CDUs start at about 40 kW; liquid-to-air CDUs exist as components, down to
         22 kW from Boyd; a 13 kW immersion cabinet and a 20-foot liquid-to-air container rated to 60 kW
@@ -124,9 +124,9 @@ function State2026Page() {
 
       <h2>Related</h2>
       <p>
-        <a href="/news">Industry radar &amp; milestones</a> ·
-        <a href="/changelog">Changelog</a> ·
-        <a href="/cabinet-comparison">Cabinet comparison</a>
+        <a href="/news/">Industry radar &amp; milestones</a> ·
+        <a href="/changelog/">Changelog</a> ·
+        <a href="/cabinet-comparison/">Cabinet comparison</a>
       </p>
     </main>
   )

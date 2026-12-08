@@ -1,6 +1,6 @@
 import { createFileRoute, notFound, Link } from '@tanstack/react-router'
 import { pageRoute } from '~/lib/page'
-import { SITE } from '~/lib/seo'
+import { SITE, canonicalPath } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { getProfile, profilesUpdated, segmentContext, factValue, type VendorProfile } from '~/lib/vendor-profiles'
 
@@ -86,7 +86,7 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
   return (
     <main className="container" style={{ padding: '40px 20px' }}>
       <p className="updated">
-        <Link to="/supply-chain">Supply chain</Link> · vendor profile · data layer v{profilesUpdated}
+        <Link to="/supply-chain/">Supply chain</Link> · vendor profile · data layer v{profilesUpdated}
       </p>
       <h1>{p.name}</h1>
       <p style={{ maxWidth: '680px' }}>{p.tagline}</p>
@@ -96,7 +96,7 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
       {p.placeholder && (
         <p className="src" style={{ maxWidth: '680px' }}>
           Profile in preparation — sourced product lines and company facts land in the next data-layer update.
-          The row in the <a href="/supply-chain">supply chain map</a> is already verified.
+          The row in the <a href="/supply-chain/">supply chain map</a> is already verified.
         </p>
       )}
 
@@ -166,7 +166,7 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
         const others = seg!.companies.filter(c => c.name !== p.name).map(c => c.name)
         return (
           <div key={id} style={{ maxWidth: '680px', marginBottom: '12px' }}>
-            <b><a href={`/supply-chain#${id}`}>{seg!.label}</a></b>{' '}
+            <b><a href={`/supply-chain/#${id}`}>{seg!.label}</a></b>{' '}
             <span className="src">— alongside {others.slice(0, ALONGSIDE_MAX).join(', ')}
               {others.length > ALONGSIDE_MAX && <> and {others.length - ALONGSIDE_MAX} more (full list in the segment table)</>}</span>
           </div>
@@ -175,9 +175,9 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
 
       <h2>Related</h2>
       <p>
-        <a href="/supply-chain">Supply chain map</a>
+        <a href="/supply-chain/">Supply chain map</a>
         {segmentBlocks.flatMap(({ id }) => SEGMENT_RELATED[id] ?? []).map(r => (
-          <> · <a key={r.path} href={r.path}>{r.label}</a></>
+          <> · <a key={r.path} href={canonicalPath(r.path)}>{r.label}</a></>
         ))}
       </p>
 
@@ -185,8 +185,8 @@ function VendorProfilePage({ profile: p }: { profile: VendorProfile }) {
       <p className="src">
         All facts on this page link their source (official sites, press releases, OCP) or are marked
         not-published. Profiles deepen — but never override — the{' '}
-        <a href="/supply-chain">supply chain map</a> row for {p.name}; a profile is not an endorsement.
-        Corrections via the <a href="/changelog">changelog</a>.
+        <a href="/supply-chain/">supply chain map</a> row for {p.name}; a profile is not an endorsement.
+        Corrections via the <a href="/changelog/">changelog</a>.
       </p>
     </main>
   )

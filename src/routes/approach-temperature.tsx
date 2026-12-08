@@ -66,7 +66,7 @@ function ApproachPage() {
         When room air warms from 25 °C to 35 °C, the approach on a 45 °C coolant loop falls from
         20 °C to 10 °C and capacity halves. Below roughly 5 °C of approach, the exchanger can no
         longer move meaningful heat — capacity collapses. This is the first-principles reason
-        <a href="/liquid-cooling-hot-climates">hot climates derate everything</a>.
+        <a href="/liquid-cooling-hot-climates/">hot climates derate everything</a>.
       </p>
 
       <h2>Worked example</h2>
@@ -96,10 +96,10 @@ function ApproachPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/playground/derating">Derating simulator</a> (full curve) ·
-        <a href="/playground/rack-builder">Rack builder</a> applies this model live ·
-        <a href="/liquid-cooling-hot-climates">Hot &amp; tropical climates</a> ·
-        <a href="/coolant-flow-rate">Coolant flow rate</a>
+        <a href="/playground/derating/">Derating simulator</a> (full curve) ·
+        <a href="/playground/rack-builder/">Rack builder</a> applies this model live ·
+        <a href="/liquid-cooling-hot-climates/">Hot &amp; tropical climates</a> ·
+        <a href="/coolant-flow-rate/">Coolant flow rate</a>
       </p>
 
       <h2>Sources</h2>

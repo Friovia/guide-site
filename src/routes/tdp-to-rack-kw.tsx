@@ -70,7 +70,7 @@ function TdpPage() {
       <div className="formula">(8 × 1.0 kW + 2 × 0.36 kW) × 1.2 = <b>10.5 kW/node</b> × 4 nodes = <b>42 kW/rack</b></div>
       <p style={{ maxWidth:"680px" }}>
         42 kW fits a 50 kW-class liquid cabinet at 25 °C air — but at 35 °C the same cabinet only
-        rejects ≈ 25 kW (<a href="/approach-temperature">derating</a>). The budget and the
+        rejects ≈ 25 kW (<a href="/approach-temperature/">derating</a>). The budget and the
         climate have to be checked together.
       </p>
 
@@ -98,9 +98,9 @@ function TdpPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/approach-temperature">Approach temperature</a> (does the climate still fit the budget) ·
-        <a href="/heat-capture-split">Heat capture split</a> ·
-        <a href="/playground/rack-builder">Rack builder</a>
+        <a href="/approach-temperature/">Approach temperature</a> (does the climate still fit the budget) ·
+        <a href="/heat-capture-split/">Heat capture split</a> ·
+        <a href="/playground/rack-builder/">Rack builder</a>
       </p>
 
       <h2>Sources</h2>

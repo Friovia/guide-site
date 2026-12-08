@@ -76,9 +76,9 @@ const PROFILE_FILES = ['data/vendor-profiles.json', 'src/routes/supply-chain/$sl
 // content; those commits are skipped, except the de-CJK pass, which did edit page text.
 const PORT_WINDOW = ['2026-11-13T17:00', '2026-11-13T23:59']
 const inPortWindow = (when, subject) => when >= PORT_WINDOW[0] && when <= PORT_WINDOW[1] && !/^de-CJK/.test(subject)
-// Commits that changed only head metadata or JSON-LD wording, not what a reader sees on the
-// page. They must not make every page look freshly rewritten.
-const METADATA_ONLY = [/^Search titles and descriptions within 60/, /^Vendor profiles: take the research process/]
+// Commits that changed only head metadata, JSON-LD wording or the spelling of link addresses,
+// not what a reader sees on the page. They must not make every page look freshly rewritten.
+const METADATA_ONLY = [/^Search titles and descriptions within 60/, /^Vendor profiles: take the research process/, /^Internal links name the address that serves the page/]
 const isMetadataOnly = (subject) => METADATA_ONLY.some(re => re.test(subject ?? ''))
 const log = execFileSync('git', ['log', '--no-merges', '--format=%x01%aI%x02%s', '--name-only'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 })
 const lastCommit = new Map()

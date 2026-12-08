@@ -41,10 +41,10 @@ function SiteSurveyPage() {
         <table style={{ maxWidth:"760px" }}>
           <tbody>
             <tr><th>#</th><th>Check</th><th>Pass condition</th><th>Tool / formula</th></tr>
-            <tr><td>1</td><td><b>Floor loading</b></td><td>As-built slab rating ≥ filled rack print (often 7+ kN/m²)</td><td><a href="/floor-loading">Floor loading calc</a> + structural sign-off</td></tr>
-            <tr><td>2</td><td><b>Electrical</b></td><td>Feed capacity ≥ IT × 1.2 + AC; redundant path or UPS as required</td><td><a href="/tdp-to-rack-kw">TDP → rack kW</a></td></tr>
-            <tr><td>3</td><td><b>Heat egress (L2A)</b></td><td>Room AC ≥ 1.1 × IT with margin, air path in/out of the cabinet row</td><td><a href="/room-ac-load">1.1× rule</a> + <a href="/room-load-calculation">worked guide</a></td></tr>
-            <tr><td>4</td><td><b>Water (L2L only)</b></td><td>Facility loop capacity, temperature class and quality documented</td><td><a href="/ashrae-w-classes">W-class lookup</a></td></tr>
+            <tr><td>1</td><td><b>Floor loading</b></td><td>As-built slab rating ≥ filled rack print (often 7+ kN/m²)</td><td><a href="/floor-loading/">Floor loading calc</a> + structural sign-off</td></tr>
+            <tr><td>2</td><td><b>Electrical</b></td><td>Feed capacity ≥ IT × 1.2 + AC; redundant path or UPS as required</td><td><a href="/tdp-to-rack-kw/">TDP → rack kW</a></td></tr>
+            <tr><td>3</td><td><b>Heat egress (L2A)</b></td><td>Room AC ≥ 1.1 × IT with margin, air path in/out of the cabinet row</td><td><a href="/room-ac-load/">1.1× rule</a> + <a href="/room-load-calculation/">worked guide</a></td></tr>
+            <tr><td>4</td><td><b>Water (L2L only)</b></td><td>Facility loop capacity, temperature class and quality documented</td><td><a href="/ashrae-w-classes/">W-class lookup</a></td></tr>
             <tr><td>5</td><td><b>Access &amp; delivery</b></td><td>Door widths, lift capacity, corridor turns for a ~1 t crate on a pallet</td><td>Measure on site; photograph the worst turn</td></tr>
             <tr><td>6</td><td><b>Noise</b></td><td>Room/adjacent use compatible with fan and pump noise at full load</td><td>Ask vendor for full-load dBA at 1 m; check room use</td></tr>
           </tbody>
@@ -57,23 +57,23 @@ function SiteSurveyPage() {
       <h2>Climate check</h2>
       <p style={{ maxWidth:"680px" }}>
         Room design temperature drives capacity: an L2A cabinet rated at 25 °C air delivers roughly
-        half at 35 °C (<a href="/approach-temperature">approach temperature</a>). In the
+        half at 35 °C (<a href="/approach-temperature/">approach temperature</a>). In the
         tropics the survey includes the room's worst-case temperature with AC failure margins —
-        see <a href="/liquid-cooling-hot-climates">hot &amp; tropical climates</a>.
+        see <a href="/liquid-cooling-hot-climates/">hot &amp; tropical climates</a>.
       </p>
 
       <h2>Red flags</h2>
       <ul>
         <li>"The floor is raised, so it's data-center grade" — raised ≠ reinforced. Get the as-built rating.</li>
-        <li>"We'll add AC later" — the day-one AC is what the cabinet derates against. Size now (<a href="/room-ac-load">calculator</a>).</li>
+        <li>"We'll add AC later" — the day-one AC is what the cabinet derates against. Size now (<a href="/room-ac-load/">calculator</a>).</li>
         <li>Untested condensation margin — cold coolant below room dew point sweats onto live hardware; verify supply temperature vs worst-case dew point.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/room-load-calculation">Room load calculation</a> ·
-        <a href="/rfq-scope-checklist">RFQ scope checklist</a> ·
-        <a href="/commissioning">Commissioning</a>
+        <a href="/room-load-calculation/">Room load calculation</a> ·
+        <a href="/rfq-scope-checklist/">RFQ scope checklist</a> ·
+        <a href="/commissioning/">Commissioning</a>
       </p>
 
       <h2>Sources</h2>

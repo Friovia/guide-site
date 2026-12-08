@@ -63,7 +63,7 @@ function WetBulbPage() {
         The 6 K is a typical cooling-tower approach; dry coolers run against dry-bulb with ~10 K
         approach. Whichever sink you use, if its achievable temperature sits above the coolant your
         equipment needs, mechanical refrigeration enters the chain — with its capital, energy and
-        PUE cost. Higher <a href="/ashrae-w-classes">W-classes</a> raise T<sub>coolant</sub>
+        PUE cost. Higher <a href="/ashrae-w-classes/">W-classes</a> raise T<sub>coolant</sub>
         and buy back free-cooling hours.
       </p>
 
@@ -90,16 +90,16 @@ function WetBulbPage() {
       <h2>Common mistakes</h2>
       <ul>
         <li><b>Averaging annual temperature.</b> Free cooling fails on design days, not average days. Size against the 1% design wet-bulb, or accept mechanical backup.</li>
-        <li><b>Believing "chiller-free in any climate".</b> At wet-bulbs near 30 °C even W45 loops have thin margin — and L2A cabinets derate on <em>room</em> air independently (<a href="/approach-temperature">approach temperature</a>).</li>
+        <li><b>Believing "chiller-free in any climate".</b> At wet-bulbs near 30 °C even W45 loops have thin margin — and L2A cabinets derate on <em>room</em> air independently (<a href="/approach-temperature/">approach temperature</a>).</li>
         <li><b>Forgetting water.</b> Towers and adiabatic assists consume water and need treatment; in water-stressed regions dry coolers plus higher W-classes may beat evaporative despite fewer free hours.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/ashrae-w-classes">ASHRAE W-classes</a> ·
-        <a href="/pue-math">PUE math</a> ·
-        <a href="/liquid-cooling-hot-climates">Hot &amp; tropical climates</a> ·
-        <a href="/liquid-cooling-vs-air">Liquid vs air</a>
+        <a href="/ashrae-w-classes/">ASHRAE W-classes</a> ·
+        <a href="/pue-math/">PUE math</a> ·
+        <a href="/liquid-cooling-hot-climates/">Hot &amp; tropical climates</a> ·
+        <a href="/liquid-cooling-vs-air/">Liquid vs air</a>
       </p>
 
       <h2>Sources</h2>

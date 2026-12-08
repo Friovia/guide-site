@@ -85,9 +85,9 @@ function FloorPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/site-survey">Site survey</a> (where this check lives in practice) ·
-        <a href="/room-load-calculation">Room load calculation</a> ·
-        <a href="/cold-plate-vs-immersion">Cold plate vs immersion</a> (immersion tanks are heavier still)
+        <a href="/site-survey/">Site survey</a> (where this check lives in practice) ·
+        <a href="/room-load-calculation/">Room load calculation</a> ·
+        <a href="/cold-plate-vs-immersion/">Cold plate vs immersion</a> (immersion tanks are heavier still)
       </p>
 
       <h2>Sources</h2>

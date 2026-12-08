@@ -104,7 +104,7 @@ export function HeroChart({ label, caption, sub, ratedKw = 50, coolantC = 45 }: 
         <div className="hp-num" style={{ color }}>{cap.toFixed(1)} <small>kW</small></div>
         <p className="hp-cap">{caption.replace('{t}', String(temp))}</p>
         <span className="hp-read">ROOM {temp} °C</span>
-        <p className="hp-sub">{sub} <a href="/approach-temperature">→</a></p>
+        <p className="hp-sub">{sub} <a href="/approach-temperature/">→</a></p>
       </div>
     </div>
   )

@@ -76,10 +76,10 @@ function MicroDcPage() {
         Air-cooled micro data centers reach about <b>20 kW per rack</b> (STULZ Micro DC C-series
         4–20 kW, Rittal &lt;1–20 kW). Facility-water liquid cooling starts with rack-level CDUs at
         about 40 kW and scales up from there. Between them sits the <b>20–50 kW band</b> — exactly
-        what a GPU inference cluster occupies. <a href="/liquid-to-air-vs-liquid-to-liquid">Liquid-to-air</a> is
+        what a GPU inference cluster occupies. <a href="/liquid-to-air-vs-liquid-to-liquid/">Liquid-to-air</a> is
         the architecture that fits it, and it exists as a component (rack-level CDUs from 22 kW); a
         single turnkey cabinet built on it we could not find — the{' '}
-        <a href="/cabinet-comparison">cabinet comparison</a> lists what does exist, with sources.
+        <a href="/cabinet-comparison/">cabinet comparison</a> lists what does exist, with sources.
       </p>
 
       <h2>What "unattended" actually requires</h2>
@@ -92,10 +92,10 @@ function MicroDcPage() {
 
       <h2>Related pages</h2>
       <ul style={{ maxWidth: '680px' }}>
-        <li><a href="/liquid-to-air-vs-liquid-to-liquid">L2A vs L2L</a> — the architecture decision inside a micro DC</li>
-        <li><a href="/room-load-calculation">Room load calculation</a> — sizing the room side</li>
-        <li><a href="/liquid-cooling-leaks">Leak management</a> — what unattended liquid loops need</li>
-        <li><a href="/cabinet-comparison">Small-scale cabinet comparison</a> — the sourced product landscape</li>
+        <li><a href="/liquid-to-air-vs-liquid-to-liquid/">L2A vs L2L</a> — the architecture decision inside a micro DC</li>
+        <li><a href="/room-load-calculation/">Room load calculation</a> — sizing the room side</li>
+        <li><a href="/liquid-cooling-leaks/">Leak management</a> — what unattended liquid loops need</li>
+        <li><a href="/cabinet-comparison/">Small-scale cabinet comparison</a> — the sourced product landscape</li>
       </ul>
 
       <h2>Sources</h2>

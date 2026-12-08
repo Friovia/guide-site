@@ -41,7 +41,7 @@ function Orv3ManifoldPage() {
 
       <p style={{ maxWidth: '680px' }}>
         The <b>Open Rack V3 blind-mate liquid manifold</b> is the rack-side half of OCP direct-to-chip
-        cooling: servers slide in and their <a href="/uqd-quick-disconnects">UQD couplings</a> mate
+        cooling: servers slide in and their <a href="/uqd-quick-disconnects/">UQD couplings</a> mate
         to manifold valves without tools. The spec — "Open Rack V3 Blind Mate Manifold
         Specification, Rev 1.0" (Meta / nVent / Parker, April 2024) — is public. This page quotes it.
       </p>
@@ -86,7 +86,7 @@ function Orv3ManifoldPage() {
         typical design target at 10 °C liquid rise. Device level: OAM-class cold plates run
         1–2 L/min each, chassis loops 4–16 L/min. The GB200 NVL72&apos;s rack numbers
         (120 kW, up to 130 L/min, 85% liquid capture) sit right on this curve — see
-        the <a href="/what-is-liquid-cooling">architecture overview</a>.
+        the <a href="/what-is-liquid-cooling/">architecture overview</a>.
       </p>
 
       <h2>What the spec deliberately does not publish</h2>
@@ -98,10 +98,10 @@ function Orv3ManifoldPage() {
 
       <h2>Related pages</h2>
       <ul style={{ maxWidth: '680px' }}>
-        <li><a href="/uqd-quick-disconnects">UQD quick disconnects</a> — the coupling family that mates to these valves</li>
-        <li><a href="/liquid-cooling-fluids">Cooling fluids</a> — PG25 chemistry and care</li>
-        <li><a href="/what-is-a-cdu">What is a CDU?</a> — what feeds the manifold</li>
-        <li><a href="/ashrae-w-classes">ASHRAE W-classes</a> — the facility-water ladder behind W45</li>
+        <li><a href="/uqd-quick-disconnects/">UQD quick disconnects</a> — the coupling family that mates to these valves</li>
+        <li><a href="/liquid-cooling-fluids/">Cooling fluids</a> — PG25 chemistry and care</li>
+        <li><a href="/what-is-a-cdu/">What is a CDU?</a> — what feeds the manifold</li>
+        <li><a href="/ashrae-w-classes/">ASHRAE W-classes</a> — the facility-water ladder behind W45</li>
       </ul>
 
       <h2>Sources</h2>

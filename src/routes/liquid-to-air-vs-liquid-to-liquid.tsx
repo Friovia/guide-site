@@ -80,7 +80,7 @@ function L2aVsL2lPage() {
         <li><b>L2L obeys the water rule:</b> capacity depends on facility water temperature and
         flow. ASHRAE W-classes (W17 → W45) classify supply temperature; warmer water buys
         chiller-less operation at the price of approach margin. Every °C of supply temperature
-        comes back through <a href="/approach-temperature">approach temperature</a> as capacity.</li>
+        comes back through <a href="/approach-temperature/">approach temperature</a> as capacity.</li>
       </ul>
 
       <h2>Which one does a micro data center need?</h2>
@@ -92,16 +92,16 @@ function L2aVsL2lPage() {
         facility-water liquid starts with rack-level CDUs at about 40 kW. The 20–50 kW band is where
         L2A fits. As a component it is there — <a href="https://info.boydcorp.com/hubfs/Thermal/Liquid-Cooling/CDU-Comparison.pdf" rel="noopener">Boyd&rsquo;s
         RAA22 and RAA32</a> are in-rack liquid-to-air CDUs rated 22 and 32 kW. As a single turnkey
-        cabinet we could not find one; the <a href="/cabinet-comparison">cabinet comparison</a> shows
+        cabinet we could not find one; the <a href="/cabinet-comparison/">cabinet comparison</a> shows
         what does exist.
       </p>
 
       <h2>Related pages</h2>
       <ul style={{ maxWidth: '680px' }}>
-        <li><a href="/what-is-a-cdu">What is a CDU?</a> — the device where this choice physically lives</li>
-        <li><a href="/room-ac-load">Room AC load — the 1.1× rule</a> — sizing the L2A room side</li>
-        <li><a href="/ashrae-w-classes">ASHRAE W-classes</a> — the L2L facility-water ladder</li>
-        <li><a href="/approach-temperature">Approach temperature</a> — the capacity physics both obey</li>
+        <li><a href="/what-is-a-cdu/">What is a CDU?</a> — the device where this choice physically lives</li>
+        <li><a href="/room-ac-load/">Room AC load — the 1.1× rule</a> — sizing the L2A room side</li>
+        <li><a href="/ashrae-w-classes/">ASHRAE W-classes</a> — the L2L facility-water ladder</li>
+        <li><a href="/approach-temperature/">Approach temperature</a> — the capacity physics both obey</li>
       </ul>
 
       <h2>Sources</h2>

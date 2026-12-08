@@ -70,14 +70,14 @@ function KwToTonsPage() {
       <h2>Common mistakes</h2>
       <ul>
         <li><b>Tons of cooling ≠ tons of electricity.</b> A 20-ton unit removes 70 kW of heat but draws only ~23 kW from the grid at a typical COP of 3. Sizing rooms with electrical numbers understates cooling by two-thirds.</li>
-        <li><b>Nominal vs actual capacity.</b> Nameplate tons are rated at standard conditions; at 35 °C ambient an AC delivers less. Derate or check the capacity table, same as liquid cabinets (<a href="/approach-temperature">approach temperature</a>).</li>
+        <li><b>Nominal vs actual capacity.</b> Nameplate tons are rated at standard conditions; at 35 °C ambient an AC delivers less. Derate or check the capacity table, same as liquid cabinets (<a href="/approach-temperature/">approach temperature</a>).</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/room-ac-load">Room AC load (1.1× rule)</a> ·
-        <a href="/room-load-calculation">Room load calculation</a> ·
-        <a href="/glossary">Glossary</a>
+        <a href="/room-ac-load/">Room AC load (1.1× rule)</a> ·
+        <a href="/room-load-calculation/">Room load calculation</a> ·
+        <a href="/glossary/">Glossary</a>
       </p>
 
       <h2>Sources</h2>

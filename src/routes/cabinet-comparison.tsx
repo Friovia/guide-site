@@ -71,7 +71,7 @@ function CabinetComparisonPage() {
       <h2>Looking for a 20-50 kW cabinet that plugs in?</h2>
       <p style={{ maxWidth:"700px" }}>
         The question to put to any vendor is where the heat goes and what has to be built for it —
-        the <a href="/rfq-scope-checklist">RFQ checklist</a> turns that into line items. This guide stays
+        the <a href="/rfq-scope-checklist/">RFQ checklist</a> turns that into line items. This guide stays
         vendor-neutral and does not endorse listings. Methodology: manufacturer pages, datasheets and
         trade press only.
       </p>

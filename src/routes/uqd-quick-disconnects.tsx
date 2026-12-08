@@ -62,27 +62,27 @@ function UqdPage() {
             <tr><td><b>UQD32 / UQD40</b></td><td>≈ 32 / 40 L/min</td><td>Rack-level manifold feeds, CDU headers</td></tr>
           </tbody>
         </table>
-        <figcaption><b>FIG. 1</b> — The OCP UQD family. Nominal flow ≈ the size number in L/min; check each vendor's pressure-drop curve at your flow before committing (<a href="/pressure-drop">pressure drop</a>).</figcaption>
+        <figcaption><b>FIG. 1</b> — The OCP UQD family. Nominal flow ≈ the size number in L/min; check each vendor's pressure-drop curve at your flow before committing (<a href="/pressure-drop/">pressure drop</a>).</figcaption>
       </figure>
 
       <h2>Why it matters</h2>
       <ul>
-        <li><b>Interoperability.</b> Standardized bodies and seals mean cold plates, manifolds and CDUs from different vendors mate — the open-ecosystem defense against lock-in (<a href="/liquid-ready-servers">liquid-ready servers</a>).</li>
-        <li><b>Dripless disconnects.</b> Valves close on separation, spilling at most a film of residue — the difference between a serviceable rack and a hazmat event (<a href="/liquid-cooling-leaks">leak design</a>).</li>
-        <li><b>Blind-mate option.</b> Combined with ORv3 manifolds, servers connect by sliding in — no hand-plumbing per node (<a href="/what-is-liquid-cooling">how the loop fits together</a>).</li>
+        <li><b>Interoperability.</b> Standardized bodies and seals mean cold plates, manifolds and CDUs from different vendors mate — the open-ecosystem defense against lock-in (<a href="/liquid-ready-servers/">liquid-ready servers</a>).</li>
+        <li><b>Dripless disconnects.</b> Valves close on separation, spilling at most a film of residue — the difference between a serviceable rack and a hazmat event (<a href="/liquid-cooling-leaks/">leak design</a>).</li>
+        <li><b>Blind-mate option.</b> Combined with ORv3 manifolds, servers connect by sliding in — no hand-plumbing per node (<a href="/what-is-liquid-cooling/">how the loop fits together</a>).</li>
         <li><b>Size honestly.</b> An undersized UQD is the highest-pressure-drop element in a sub-loop; check the curve, not just the mating chart.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/liquid-cooling-standards">Standards overview</a> ·
-        <a href="/pressure-drop">Pressure drop</a> ·
-        <a href="/coolant-flow-rate">Coolant flow rate</a> ·
-        <a href="/glossary">Glossary</a>
+        <a href="/liquid-cooling-standards/">Standards overview</a> ·
+        <a href="/pressure-drop/">Pressure drop</a> ·
+        <a href="/coolant-flow-rate/">Coolant flow rate</a> ·
+        <a href="/glossary/">Glossary</a>
       </p>
 
       <h2>Sources</h2>
-      <p className="src">OCP Cooling Environments / UQD specification family (opencompute.org). Nominal flows are the size-class ratings; exact curves are per vendor and per fluid temperature — request them in the RFQ (<a href="/rfq-scope-checklist">RFQ checklist</a>).</p>
+      <p className="src">OCP Cooling Environments / UQD specification family (opencompute.org). Nominal flows are the size-class ratings; exact curves are per vendor and per fluid temperature — request them in the RFQ (<a href="/rfq-scope-checklist/">RFQ checklist</a>).</p>
     </main>
   )
 }

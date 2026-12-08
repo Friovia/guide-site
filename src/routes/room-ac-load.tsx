@@ -90,15 +90,15 @@ function RoomAcPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/room-load-calculation">Room load calculation</a> (full worked guide + site survey) ·
-        <a href="/kw-to-tons">kW ↔ tons</a> ·
-        <a href="/liquid-cooling-hot-climates">Hot &amp; tropical climates</a>
+        <a href="/room-load-calculation/">Room load calculation</a> (full worked guide + site survey) ·
+        <a href="/kw-to-tons/">kW ↔ tons</a> ·
+        <a href="/liquid-cooling-hot-climates/">Hot &amp; tropical climates</a>
       </p>
 
       <h2>Sources</h2>
       <p className="src">
-        1.1× convention used across this site's tools (<a href="/playground/room-load">room-load calculator</a>,
-        <a href="/playground/rack-builder">rack builder</a>); 1 refrigeration ton = 3.517 kW (12,000 BTU/h).
+        1.1× convention used across this site's tools (<a href="/playground/room-load/">room-load calculator</a>,
+        <a href="/playground/rack-builder/">rack builder</a>); 1 refrigeration ton = 3.517 kW (12,000 BTU/h).
       </p>
     </main>
   )

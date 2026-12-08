@@ -75,9 +75,9 @@ function Ss726Page() {
       <h2>Why the tropics need their own standard</h2>
       <ul>
         <li><b>The physics is least forgiving exactly where AI demand is growing.</b> Liquid cooling can cut data-centre-level energy consumption by <b>more than 30%</b> versus traditional air cooling (IMDA's framing) — but tropical temperatures and humidity add challenges air-cooled temperate designs never face.</li>
-        <li><b>The standard's own framing: warm is an advantage if the fluid runs hot.</b> Its Introduction notes that tropical ambient temperatures "often exceed 30 °C", and that liquid cooling systems designed for <b>higher fluid temperatures (above 40 °C) are well-suited to such climates</b> — high-grade heat rejection with less chiller. That is the same physics behind our <a href="/ashrae-w-classes">ASHRAE W-class</a> ladder: W40/W45 loops trade chip margin for chiller-free operation.</li>
-        <li><b>Corrosion is a first-class concern.</b> The launch release explicitly names equipment corrosion under heat and humidity as a threat to cooling efficiency <i>and</i> reliability — not a footnote. See our <a href="/liquid-cooling-fluids">coolant chemistry and water-quality</a> treatment of the same problem.</li>
-        <li><b>Free cooling collapses at tropical wet-bulbs.</b> The efficiency case for liquid cooling in the tropics rests on mechanical refrigeration or high-temperature loops carrying the load — the physics behind <a href="/wet-bulb-free-cooling">wet-bulb limits</a> and <a href="/liquid-cooling-hot-climates">hot-climate derating</a>.</li>
+        <li><b>The standard's own framing: warm is an advantage if the fluid runs hot.</b> Its Introduction notes that tropical ambient temperatures "often exceed 30 °C", and that liquid cooling systems designed for <b>higher fluid temperatures (above 40 °C) are well-suited to such climates</b> — high-grade heat rejection with less chiller. That is the same physics behind our <a href="/ashrae-w-classes/">ASHRAE W-class</a> ladder: W40/W45 loops trade chip margin for chiller-free operation.</li>
+        <li><b>Corrosion is a first-class concern.</b> The launch release explicitly names equipment corrosion under heat and humidity as a threat to cooling efficiency <i>and</i> reliability — not a footnote. See our <a href="/liquid-cooling-fluids/">coolant chemistry and water-quality</a> treatment of the same problem.</li>
+        <li><b>Free cooling collapses at tropical wet-bulbs.</b> The efficiency case for liquid cooling in the tropics rests on mechanical refrigeration or high-temperature loops carrying the load — the physics behind <a href="/wet-bulb-free-cooling/">wet-bulb limits</a> and <a href="/liquid-cooling-hot-climates/">hot-climate derating</a>.</li>
         <li><b>Water efficiency is addressed, not assumed.</b> The standard recommends best practices for measuring and optimising water use — relevant where water is scarce and evaporation is high.</li>
       </ul>
 
@@ -107,9 +107,9 @@ function Ss726Page() {
         Steve Helvie of the OCP Foundation, a working-group member, likewise noted that
         <i>"elements of the OCP's liquid cooling specifications and guidelines [are] reflected in the standard"</i>.
         This ties SS 726 to the same open-interface stack this site documents —
-        <a href="/uqd-quick-disconnects">UQD quick disconnects</a>,
-        <a href="/liquid-cooling-standards">ORv3 blind-mate manifolds and W-class envelopes</a>,
-        <a href="/liquid-cooling-fluids">PG25 fluids</a> —
+        <a href="/uqd-quick-disconnects/">UQD quick disconnects</a>,
+        <a href="/liquid-cooling-standards/">ORv3 blind-mate manifolds and W-class envelopes</a>,
+        <a href="/liquid-cooling-fluids/">PG25 fluids</a> —
         which is why a tropical standard matters even to buyers outside Singapore: the interfaces it
         standardises are the ones global AI racks already speak.
       </p>
@@ -144,16 +144,16 @@ function Ss726Page() {
       <ul>
         <li><b>It is not a certification you can claim by association.</b> Compliance is tested against the standard's own methods, not asserted from its existence.</li>
         <li><b>Its scope is data-centre liquid cooling.</b> Smaller standalone deployments — edge cabinets, single-rack rooms — sit outside it. If a vendor of such equipment references SS 726, the honest phrasing is "designed with the standard's discipline in mind", not "SS 726 compliant".</li>
-        <li><b>It does not repeal tropical physics.</b> Whatever the standard recommends, capacity still derates with room temperature and rooms still must extract the heat — run the <a href="/room-ac-load">1.1× room-load check</a> regardless.</li>
+        <li><b>It does not repeal tropical physics.</b> Whatever the standard recommends, capacity still derates with room temperature and rooms still must extract the heat — run the <a href="/room-ac-load/">1.1× room-load check</a> regardless.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/liquid-cooling-standards">Standards overview (OCP, ASHRAE, IEC, SS 726)</a> ·
-        <a href="/liquid-cooling-hot-climates">Liquid cooling in hot &amp; tropical climates</a> ·
-        <a href="/wet-bulb-free-cooling">Wet-bulb &amp; free cooling</a> ·
-        <a href="/ashrae-w-classes">ASHRAE W-classes</a> ·
-        <a href="/uqd-quick-disconnects">UQD quick disconnects</a>
+        <a href="/liquid-cooling-standards/">Standards overview (OCP, ASHRAE, IEC, SS 726)</a> ·
+        <a href="/liquid-cooling-hot-climates/">Liquid cooling in hot &amp; tropical climates</a> ·
+        <a href="/wet-bulb-free-cooling/">Wet-bulb &amp; free cooling</a> ·
+        <a href="/ashrae-w-classes/">ASHRAE W-classes</a> ·
+        <a href="/uqd-quick-disconnects/">UQD quick disconnects</a>
       </p>
 
       <h2>Sources</h2>

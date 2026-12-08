@@ -82,8 +82,8 @@ function RoomLoadTool() {
 
       <p className="src">
         Rule: margin ≥ 1.15 green · 1.0–1.15 conditional · &lt; 1.0 insufficient. The 1.1 factor covers pumps and
-        fans — the <a href="/room-ac-load">1.1× rule explained</a> · full worked guide in
-        <a href="/room-load-calculation">room load calculation</a>.
+        fans — the <a href="/room-ac-load/">1.1× rule explained</a> · full worked guide in
+        <a href="/room-load-calculation/">room load calculation</a>.
       </p>
     </main>
   )

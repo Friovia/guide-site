@@ -85,16 +85,16 @@ function WClassesPage() {
       <ul>
         <li><b>W-class is about the facility loop, not the room.</b> Room air classes (A1-A4) are a separate ladder for air-cooled IT; do not mix them in a quote.</li>
         <li><b>Warmer water trades chiller hours for chip margin.</b> A W45 loop lets the site skip refrigeration, but every degree of warmer coolant raises cold-plate approach and chip temperatures — capacity and silicon limits pay for the efficiency.</li>
-        <li><b>Temperature is only half the spec.</b> Classes assume water quality targets (corrosion, biology, particulates); PG25 with inhibitors is the usual answer on the technology loop (<a href="/liquid-cooling-fluids">fluids</a>).</li>
-        <li><b>Tropics cap the ladder.</b> With design wet-bulbs near 28-30 °C, even W45 loops lose dry-cooler margin — the physics behind <a href="/wet-bulb-free-cooling">wet-bulb limits</a> and <a href="/ss726-liquid-cooling-standard">SS 726</a>.</li>
+        <li><b>Temperature is only half the spec.</b> Classes assume water quality targets (corrosion, biology, particulates); PG25 with inhibitors is the usual answer on the technology loop (<a href="/liquid-cooling-fluids/">fluids</a>).</li>
+        <li><b>Tropics cap the ladder.</b> With design wet-bulbs near 28-30 °C, even W45 loops lose dry-cooler margin — the physics behind <a href="/wet-bulb-free-cooling/">wet-bulb limits</a> and <a href="/ss726-liquid-cooling-standard/">SS 726</a>.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/wet-bulb-free-cooling">Wet-bulb &amp; free cooling</a> ·
-        <a href="/liquid-cooling-standards">Standards overview</a> ·
-        <a href="/approach-temperature">Approach temperature</a> ·
-        <a href="/glossary">Glossary</a>
+        <a href="/wet-bulb-free-cooling/">Wet-bulb &amp; free cooling</a> ·
+        <a href="/liquid-cooling-standards/">Standards overview</a> ·
+        <a href="/approach-temperature/">Approach temperature</a> ·
+        <a href="/glossary/">Glossary</a>
       </p>
 
       <h2>Sources</h2>

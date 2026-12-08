@@ -75,16 +75,16 @@ function PuePage() {
 
       <h2>What it hides</h2>
       <ul>
-        <li><b>Climate is invisible.</b> The same hardware scores differently in Munich and Singapore — free cooling hours depend on wet-bulb (<a href="/wet-bulb-free-cooling">wet-bulb physics</a>). Cross-climate PUE comparisons are marketing, not engineering.</li>
+        <li><b>Climate is invisible.</b> The same hardware scores differently in Munich and Singapore — free cooling hours depend on wet-bulb (<a href="/wet-bulb-free-cooling/">wet-bulb physics</a>). Cross-climate PUE comparisons are marketing, not engineering.</li>
         <li><b>Liquid cooling doesn't shrink IT power.</b> It shrinks the cooling term. A rack's IT draw is the same; what changes is how cheaply the heat leaves the building.</li>
-        <li><b>A cabinet in a room has no honest PUE.</b> If the "facility" is office AC shared with humans, the boundary is undefined. Use the <a href="/room-ac-load">1.1× room load rule</a> instead for micro deployments.</li>
+        <li><b>A cabinet in a room has no honest PUE.</b> If the "facility" is office AC shared with humans, the boundary is undefined. Use the <a href="/room-ac-load/">1.1× room load rule</a> instead for micro deployments.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/room-ac-load">Room AC load</a> ·
-        <a href="/wet-bulb-free-cooling">Wet-bulb &amp; free cooling</a> ·
-        <a href="/liquid-cooling-vs-air">Liquid vs air</a>
+        <a href="/room-ac-load/">Room AC load</a> ·
+        <a href="/wet-bulb-free-cooling/">Wet-bulb &amp; free cooling</a> ·
+        <a href="/liquid-cooling-vs-air/">Liquid vs air</a>
       </p>
 
       <h2>Sources</h2>

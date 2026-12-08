@@ -91,15 +91,15 @@ function FlowPage() {
 
       <h2>Related</h2>
       <p>
-        <a href="/playground/rack-builder">Rack builder</a> computes flow for a whole assembly ·
-        <a href="/approach-temperature">Approach temperature</a> ·
-        <a href="/room-ac-load">Room AC load</a>
+        <a href="/playground/rack-builder/">Rack builder</a> computes flow for a whole assembly ·
+        <a href="/approach-temperature/">Approach temperature</a> ·
+        <a href="/room-ac-load/">Room AC load</a>
       </p>
 
       <h2>Sources</h2>
       <p className="src">
         First principles: q = ṁ × c × ΔT with c(water) = 4.186 kJ/(kg·K), ρ ≈ 1 kg/L.
-        Same model as this site's <a href="/playground/rack-builder">rack builder</a>.
+        Same model as this site's <a href="/playground/rack-builder/">rack builder</a>.
       </p>
     </main>
   )

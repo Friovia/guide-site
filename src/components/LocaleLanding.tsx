@@ -2,7 +2,7 @@
 // panel, radar band, feature band, then the FULL English nav index (real content
 // stays English; this page localizes the chrome). Ported from LocaleLanding.vue.
 import type { ReactNode } from 'react'
-import { seoHead } from '~/lib/seo'
+import { canonicalPath, seoHead } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
 import { locales } from '~/lib/i18n'
@@ -37,8 +37,8 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
         <h1><span className="grad">{s.heroK}</span>{s.heroRest}</h1>
         <p className="sub">{s.sub}</p>
         <div className="cta-row">
-          <a href="/playground" className="btn btn-fill">{s.ctaA}</a>
-          <a href="/what-is-liquid-cooling" className="btn btn-ghost">{s.ctaB}</a>
+          <a href="/playground/" className="btn btn-fill">{s.ctaA}</a>
+          <a href="/what-is-liquid-cooling/" className="btn btn-ghost">{s.ctaB}</a>
         </div>
       </section>
 
@@ -50,7 +50,7 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
             <span>{s.foot[1]} {metaNow.datasets.products.slice(5)}</span>
             <span>{s.foot[2]} {metaNow.datasets.vendors.slice(5)}</span>
             <span>{s.foot[3]} {metaNow.datasets.formulas.slice(5)}</span>
-            <span><a href="/changelog">{s.foot[4]} →</a></span>
+            <span><a href="/changelog/">{s.foot[4]} →</a></span>
           </div>
         </div>
 
@@ -81,7 +81,7 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
             <h2 className="idx-sec" style={{ marginTop:"56px" }}>{sec.label}</h2>
             <div className="idx">
               {sec.items.map(it => (
-                <a key={it.path} href={it.path} className="idx-row">
+                <a key={it.path} href={canonicalPath(it.path)} className="idx-row">
                   <span className="idx-title">{it.title}</span>
                   <span className="idx-desc">{it.desc}</span>
                   <span className="idx-arrow">→</span>

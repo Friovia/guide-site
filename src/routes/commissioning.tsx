@@ -46,12 +46,12 @@ function CommissioningPage() {
             <tr><th>Step</th><th>What happens</th><th>Pass criterion</th></tr>
             <tr><td><b>1 · Dry pressure test</b></td><td>Loop pressurized with air/nitrogen before fluid</td><td>Hold specified pressure, zero decay over the stated interval</td></tr>
             <tr><td><b>2 · Fill &amp; purge</b></td><td>PG25 (or specified fluid) filled; air bled at high points</td><td>No visible air in sight glass / flow stabilizes; fluid specs documented</td></tr>
-            <tr><td><b>3 · Flow verification</b></td><td>Pump at design speed, measure loop flow and supply/return ΔT</td><td>Flow ≥ design (<a href="/coolant-flow-rate">flow formula</a>); ΔT within design band</td></tr>
-            <tr><td><b>4 · Pressure survey</b></td><td>Record loop ΔP across filter, manifold, UQDs</td><td>Within vendor envelope (<a href="/pressure-drop">pressure drop</a>); clean-filter baseline logged</td></tr>
+            <tr><td><b>3 · Flow verification</b></td><td>Pump at design speed, measure loop flow and supply/return ΔT</td><td>Flow ≥ design (<a href="/coolant-flow-rate/">flow formula</a>); ΔT within design band</td></tr>
+            <tr><td><b>4 · Pressure survey</b></td><td>Record loop ΔP across filter, manifold, UQDs</td><td>Within vendor envelope (<a href="/pressure-drop/">pressure drop</a>); clean-filter baseline logged</td></tr>
             <tr><td><b>5 · Dew point check</b></td><td>Confirm minimum coolant supply vs room dew point at commissioning and worst-case humidity</td><td>Supply temperature safely above dew point margin per vendor</td></tr>
             <tr><td><b>6 · Leak system test</b></td><td>Sensor alarm on simulated leak; interlocks (pump stop, valve, alert) fire</td><td>Detection announced, response executed, logs captured</td></tr>
             <tr><td><b>7 · Load ramp</b></td><td>IT load stepped up (e.g., 25/50/75/100%) holding each step</td><td>Chip and supply temperatures stable at each step; no new ΔP growth</td></tr>
-            <tr><td><b>8 · Baseline snapshot</b></td><td>Record all measured values as the reference for <a href="/maintenance-schedule">maintenance</a></td><td>Signed acceptance against RFQ scope</td></tr>
+            <tr><td><b>8 · Baseline snapshot</b></td><td>Record all measured values as the reference for <a href="/maintenance-schedule/">maintenance</a></td><td>Signed acceptance against RFQ scope</td></tr>
           </tbody>
         </table>
         <figcaption><b>FIG. 1</b> — Eight steps from empty pipes to signed acceptance. Steps 3, 5 and 6 are the ones skipped under schedule pressure — and the ones that surface later as incidents.</figcaption>
@@ -59,16 +59,16 @@ function CommissioningPage() {
 
       <h2>What "good" looks like in numbers</h2>
       <ul>
-        <li>Measured flow within ~5-10% of the <a href="/coolant-flow-rate">calculated</a> value for the actual load and ΔT.</li>
-        <li>Capacity verified at <em>your</em> room temperature, not the 25 °C nameplate point (<a href="/approach-temperature">derating</a>).</li>
+        <li>Measured flow within ~5-10% of the <a href="/coolant-flow-rate/">calculated</a> value for the actual load and ΔT.</li>
+        <li>Capacity verified at <em>your</em> room temperature, not the 25 °C nameplate point (<a href="/approach-temperature/">derating</a>).</li>
         <li>Every alarm path exercised end-to-end — sensors, pump interlock, remote alert — before the first GPU trains anything.</li>
       </ul>
 
       <h2>Related</h2>
       <p>
-        <a href="/rfq-scope-checklist">RFQ scope checklist</a> (write acceptance criteria before buying) ·
-        <a href="/liquid-cooling-leaks">Leaks: risk &amp; response</a> ·
-        <a href="/maintenance-schedule">Maintenance schedule</a>
+        <a href="/rfq-scope-checklist/">RFQ scope checklist</a> (write acceptance criteria before buying) ·
+        <a href="/liquid-cooling-leaks/">Leaks: risk &amp; response</a> ·
+        <a href="/maintenance-schedule/">Maintenance schedule</a>
       </p>
 
       <h2>Sources</h2>
