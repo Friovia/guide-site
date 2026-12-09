@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { pageRoute, withFaq } from '~/lib/page'
-import { SITE } from '~/lib/seo'
+import { SITE, ORGANIZATION_ID } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { AboutIndex } from '~/components/AboutIndex'
 
@@ -30,13 +30,8 @@ export const Route = createFileRoute('/contact')({
     webPage: {
       type: 'ContactPage',
       datePublished: '2026-12-09',
-      // Machine-readable copy of what the page shows, for readers that cannot decode the link.
-      mainEntity: {
-        '@type': 'Organization',
-        name: SITE.publisher,
-        url: SITE.publisherUrl,
-        contactPoint: { '@type': 'ContactPoint', email: SITE.contact, contactType: 'customer support', availableLanguage: 'English' },
-      },
+      // The page is about reaching the publisher; the address itself sits in the publisher's node.
+      mainEntity: { '@id': ORGANIZATION_ID },
     },
     faq: faqs,
   }),

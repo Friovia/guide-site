@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { pageHead, faqJsonLd } from '~/lib/seo'
 import { FaqSection } from '~/components/FaqSection'
 
 // Questions for structured data; each answer follows the four lines of math shown under the bar.
@@ -25,13 +25,13 @@ const faqs = [
 
 export const Route = createFileRoute('/playground/room-load')({
   head: () => ({
-      ...seoHead({
+      ...pageHead({
         title: 'Room load calculator (interactive)',
         description: 'Can your room host a liquid cooling cabinet? Live heat-to-reject, refrigeration tons, AC spare-capacity bar and margin verdict — with the math shown.',
         path: '/playground/room-load',
         type: 'website',
-      }),
-      ...jsonLdHead(faqJsonLd(faqs)),
+      },
+      faqJsonLd(faqs)),
   }),
   component: RoomLoadTool,
 })

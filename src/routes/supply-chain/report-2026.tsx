@@ -1,6 +1,7 @@
 import { Fragment, type ReactNode } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { pageRoute, withFaq } from '~/lib/page'
+import { SITE, datasetJsonLd } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { report, fmt, DEAL_TYPE_LABEL } from '~/lib/report-2026'
 import { profileSlugFor } from '~/lib/vendor-profiles'
@@ -108,6 +109,17 @@ export const Route = createFileRoute('/supply-chain/report-2026')({
     },
     article: { title: 'State of the liquid cooling supply chain, 2026', description: 'A dated count of who makes data center liquid cooling.', datePublished: '2026-12-02', dateModified: summary.generatedAt },
     faq: faqs,
+    // The company list the page offers for download, described as a dataset.
+    jsonLd: [datasetJsonLd({
+      name: 'Liquid cooling supply chain: companies, 2026',
+      description: `The company list behind this report: ${fmt(summary.companies)} companies across ${summary.segments} segments of the data center liquid cooling supply chain, each with its headquarters, segments, profile page and official site. A dated, reproducible count from the site's directory, a snapshot of ${summary.sources.vendorsUpdated}.`,
+      datePublished: '2026-12-02',
+      dateModified: summary.generatedAt,
+      temporalCoverage: `${summary.sources.vendorsUpdated}/${summary.sources.vendorsUpdated}`,
+      csvUrl: `${SITE.url}/report-2026-companies.csv`,
+      csvName: 'Companies of the liquid cooling supply chain, 2026 (CSV)',
+      columns: ['Company', 'HQ (ISO 3166-1 alpha-2)', 'HQ (country)', 'Segment IDs', 'Segments', 'Profile URL', 'Official site', 'Data snapshot'],
+    })],
   }),
   component: withFaq(faqs, ReportPage),
 })

@@ -2,7 +2,7 @@
 // panel, radar band, feature band, then the FULL English nav index (real content
 // stays English; this page localizes the chrome). Ported from LocaleLanding.vue.
 import type { ReactNode } from 'react'
-import { canonicalPath, faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { canonicalPath, faqJsonLd, pageHead, webPageJsonLd } from '~/lib/seo'
 import { HeroChart } from '~/components/HeroChart'
 import { LatestRadar } from '~/components/LatestRadar'
 import { FaqSection } from '~/components/FaqSection'
@@ -26,12 +26,14 @@ const fill = fillCounts
 const faqsFor = (s: UiStrings) => (s.faq as { q: string, a: string }[]).map(f => ({ q: f.q, a: fillCounts(f.a, { footer: s.footer }) }))
 
 export function localeHead(locale: string) {
-  const { s } = ui(locale)
-  return {
-    ...seoHead({ title: s.seoTitle, description: s.seoDesc, path: `/${locale}`, type: 'website' }),
+  const { meta, s } = ui(locale)
+  return pageHead(
+    { title: s.seoTitle, description: s.seoDesc, path: `/${locale}`, type: 'website' },
+    // A translated page of its own, in its own language.
+    webPageJsonLd({ path: `/${locale}`, title: s.seoTitle, description: s.seoDesc, inLanguage: meta.code ?? locale }),
     // Questions in the locale's own words; `{footer}` resolves to its disclosure line.
-    ...jsonLdHead(faqJsonLd(faqsFor(s))),
-  }
+    faqJsonLd(faqsFor(s)),
+  )
 }
 
 export function LocaleLanding({ locale }: { locale: string }): ReactNode {

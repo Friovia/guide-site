@@ -2,7 +2,7 @@
 // into one spread. Every content route uses the same shape as its Nuxt original:
 // useSeo → seoHead, useArticle → articleJsonLd, useFaq → faqJsonLd.
 import type { FC } from 'react'
-import { seoHead, articleJsonLd, webPageJsonLd, faqJsonLd, jsonLdHead, type SeoOptions, type WebPageType } from '~/lib/seo'
+import { articleJsonLd, webPageJsonLd, faqJsonLd, pageHead, type SeoOptions, type WebPageType } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
 import { FaqSection } from '~/components/FaqSection'
 
@@ -19,6 +19,10 @@ export function pageRoute(o: {
    *  instead of a TechArticle, named and described like the page itself. */
   webPage?: { type?: WebPageType; datePublished?: string; dateModified?: string; mainEntity?: Record<string, unknown> }
   faq?: { q: string, a: string }[]
+  /** Further structured data for this page alone — the glossary's terms, the report's dataset. */
+  jsonLd?: Record<string, unknown>[]
+  /** The page's name in its breadcrumb trail when its heading differs from its search title. */
+  trailName?: string
 }) {
   const dates = pageDate(o.path)
   const nodes = [
@@ -39,17 +43,16 @@ export function pageRoute(o: {
       mainEntity: o.webPage.mainEntity,
     })] : []),
     ...(o.faq ? [faqJsonLd(o.faq)] : []),
+    ...(o.jsonLd ?? []),
   ]
   return {
-    head: () => ({
-      ...seoHead({
-        title: o.seo?.title ?? o.title,
-        description: o.seo?.description ?? o.description,
-        path: o.path,
-        type: o.seo?.type,
-      }),
-      ...jsonLdHead(...nodes),
-    }),
+    head: () => pageHead({
+      title: o.seo?.title ?? o.title,
+      description: o.seo?.description ?? o.description,
+      path: o.path,
+      type: o.seo?.type,
+      trailName: o.trailName,
+    }, ...nodes),
   }
 }
 

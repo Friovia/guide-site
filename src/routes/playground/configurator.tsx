@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
-import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { pageHead, faqJsonLd } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { PumpChart } from '~/components/PumpChart'
 import hw from '~/data/hardware.json'
@@ -32,13 +32,13 @@ const faqs = [
 
 export const Route = createFileRoute('/playground/configurator')({
   head: () => ({
-      ...seoHead({
+      ...pageHead({
         title: 'Liquid cooling rack configurator',
         description: 'Pick a scenario, node platform, rack load and CDU; an open-source simulation kernel solves the hydraulics and thermal chain live and writes a calculation note.',
         path: '/playground/configurator',
         type: 'website',
-      }),
-      ...jsonLdHead(faqJsonLd(faqs)),
+      },
+      faqJsonLd(faqs)),
   }),
   component: ConfiguratorPage,
 })

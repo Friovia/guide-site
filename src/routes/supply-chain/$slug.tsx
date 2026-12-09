@@ -61,6 +61,8 @@ export const Route = createFileRoute('/supply-chain/$slug')({
     return pageRoute({
       path: `/supply-chain/${p.slug}`,
       title: profileTitle(p.name),
+      // The trail names the company, as the page's heading does, not its search listing.
+      trailName: p.name,
       description: profileDescription(p.name, p.tagline),
       article: { title: `${p.name} vendor profile`, description: p.tagline, datePublished: profilesUpdated, dateModified: profilesUpdated },
       faq: p.faq,

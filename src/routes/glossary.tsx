@@ -1,5 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { pageRoute, withFaq } from '~/lib/page'
+import { glossaryJsonLd } from '~/lib/seo'
 
 function slug(t: string) {
   return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -87,6 +88,8 @@ export const Route = createFileRoute('/glossary')({
     seo: { title: 'Liquid cooling glossary: 50+ terms', description: 'Fifty-plus self-contained liquid cooling definitions: DLC, CDU, TCS/FWS, UQD, blind-mate, cold plate, L2A/L2L, W-class, approach temperature, PUE, PG25, ORv3.' },
     article: { title: 'Glossary of liquid cooling terms', description: 'Self-contained definitions for every term on this site.', dateModified: '2026-10-08' },
     faq: faqs,
+    // The same table the page prints: each term points at its own row.
+    jsonLd: [glossaryJsonLd(terms.map(t => ({ term: t.t, definition: t.d, anchor: slug(t.t) })))],
   }),
   component: withFaq(faqs, GlossaryPage),
 })

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { pageHead, faqJsonLd } from '~/lib/seo'
 import { LoopSim } from '~/components/LoopSim'
 import { FaqSection } from '~/components/FaqSection'
 
@@ -25,13 +25,13 @@ const faqs = [
 
 export const Route = createFileRoute('/playground/')({
   head: () => ({
-      ...seoHead({
+      ...pageHead({
         title: 'Interactive liquid cooling tools',
         description: 'Interactive liquid cooling tools: a kernel-driven rack configurator, a live coolant-loop simulator, rack builder, derating simulator and room load calculator.',
         path: '/playground',
         type: 'website',
-      }),
-      ...jsonLdHead(faqJsonLd(faqs)),
+      },
+      faqJsonLd(faqs)),
   }),
   component: PlaygroundPage,
 })

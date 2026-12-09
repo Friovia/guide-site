@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { canonicalPath, seoHead, articleJsonLd, faqJsonLd, jsonLdHead } from '~/lib/seo'
+import { pageHead, canonicalPath, articleJsonLd, faqJsonLd } from '~/lib/seo'
 import { latest, pageDate } from '~/lib/page-dates'
 import { PageToc } from '~/components/PageToc'
 import { FaqSection } from '~/components/FaqSection'
@@ -22,13 +22,13 @@ const faqs = [
 
 export const Route = createFileRoute('/engineering')({
   head: () => ({
-    ...seoHead({
+    ...pageHead({
       title: 'Liquid cooling calculators & formulas',
       description: 'Every liquid cooling formula with a live tool: rack kW budgets, coolant flow, heat capture split, derating, W-classes, wet-bulb free cooling and room AC load.',
       path: '/engineering',
       type: 'website',
-    }),
-    ...jsonLdHead(articleJsonLd({
+    },
+    articleJsonLd({
       path: '/engineering',
       title: 'Engineering & calculators',
       description: 'Channel hub: every formula with a live tool.',

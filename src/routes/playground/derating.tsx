@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { pageHead, faqJsonLd } from '~/lib/seo'
 import hw from '~/data/hardware.json'
 import { FaqSection } from '~/components/FaqSection'
 
@@ -28,13 +28,13 @@ const faqs = [
 
 export const Route = createFileRoute('/playground/derating')({
   head: () => ({
-      ...seoHead({
+      ...pageHead({
         title: 'Liquid cooling derating simulator',
         description: 'Pick a real product or a custom rating point, then drag the operating point along the capacity-vs-room-temperature curve — derating on published vendor data.',
         path: '/playground/derating',
         type: 'website',
-      }),
-      ...jsonLdHead(faqJsonLd(faqs)),
+      },
+      faqJsonLd(faqs)),
   }),
   component: DeratingTool,
 })

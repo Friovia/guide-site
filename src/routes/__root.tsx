@@ -1,6 +1,6 @@
 import { createRootRoute, HeadContent, Scripts } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
-import { jsonLdHead, webSiteJsonLd } from '~/lib/seo'
+import { jsonLdHead, organizationJsonLd, webSiteJsonLd } from '~/lib/seo'
 import { AppShell } from '~/components/AppShell'
 import { UiProvider, useLocaleCode } from '~/lib/i18n'
 import { NotFoundPage } from '~/components/NotFound'
@@ -27,7 +27,9 @@ export const Route = createRootRoute({
       { rel: 'stylesheet', href: appCss },
       { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
     ],
-    ...jsonLdHead(webSiteJsonLd()),
+    // The site and its publisher, described once for every page; the pages' own nodes refer to
+    // them by @id.
+    ...jsonLdHead(webSiteJsonLd(), organizationJsonLd()),
   }),
   shellComponent: RootDocument,
   notFoundComponent: NotFoundPage,
