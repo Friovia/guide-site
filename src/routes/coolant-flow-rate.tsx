@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/coolant-flow-rate')({
     seo: { title: 'Coolant flow rate calculator (L/min)', description: 'Flow [L/min] = P [kW] × 60 / (4.186 × ΔT [°C]). Worked example — 50 kW at ΔT 8 °C needs 89.6 L/min — plus a live calculator and three common mistakes.' },
     article: { title: 'Coolant flow rate', description: 'L/min from kW and ΔT, with a live calculator.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: FlowPage,
   }),
+  component: withFaq(faqs, FlowPage),
 })
 
 function FlowPage() {

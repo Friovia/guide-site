@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import data from '~/data/products.json'
 import { PageToc } from '~/components/PageToc'
 
@@ -31,8 +31,8 @@ export const Route = createFileRoute('/cabinet-comparison')({
     seo: { title: 'Small-scale cooling cabinets compared', description: 'Verified comparison of rack-level cooling products for micro data centers — power class, cooling type, facility requirements, with a source on every row.' },
     article: { title: 'Small-scale cooling cabinet comparison', description: 'Every verifiable rack-level cooling product for micro data centers, with sources.' },
     faq: faqs,
-    component: CabinetComparisonPage,
   }),
+  component: withFaq(faqs, CabinetComparisonPage),
 })
 
 function CabinetComparisonPage() {

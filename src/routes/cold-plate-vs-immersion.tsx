@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/cold-plate-vs-immersion')({
     seo: { title: 'Cold plate vs immersion cooling', description: 'Direct-to-chip cold plates vs immersion: heat capture, fluids and PFAS regulation, serviceability, standards, and which one small deployments should choose.' },
     article: { title: 'Cold plate vs immersion cooling', description: 'The two liquid cooling architectures compared honestly.' },
     faq: faqs,
-    component: ColdPlateVsImmersionPage,
   }),
+  component: withFaq(faqs, ColdPlateVsImmersionPage),
 })
 
 function ColdPlateVsImmersionPage() {
@@ -52,7 +52,7 @@ function ColdPlateVsImmersionPage() {
       </div>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/immersion-tank.webp" alt="Immersion cooling tank with server blades submerged in clear dielectric fluid" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/immersion-tank.webp" width="1152" height="768" alt="Immersion cooling tank with server blades submerged in clear dielectric fluid" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — Single-phase immersion: blades bathed in dielectric fluid. AI-generated illustration (Z-Image Turbo) — representative, not a specific product; real systems photographed below.</figcaption>
       </figure>
 

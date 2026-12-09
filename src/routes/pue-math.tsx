@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/pue-math')({
     seo: { title: 'PUE: power usage effectiveness', description: 'PUE = total facility energy ÷ IT energy: 100 kW IT with 15 kW overhead = 1.15. Live calculator, the 1.05–1.2 liquid vs 1.4–1.6 air bands, and what PUE hides.' },
     article: { title: 'PUE math — and what it hides', description: 'Power usage effectiveness computed honestly.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: PuePage,
   }),
+  component: withFaq(faqs, PuePage),
 })
 
 function PuePage() {

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -28,8 +28,8 @@ export const Route = createFileRoute('/ashrae-w-classes')({
     seo: { title: 'ASHRAE W-classes (W17, W27, W32…)', description: 'ASHRAE W-class table: W17, W27, W32, W40 and W45 — the number is the maximum facility water supply temperature in °C. Lookup tool and what each class implies.' },
     article: { title: 'ASHRAE W-classes (W17–W45)', description: 'Coolant supply temperature classes, tabulated.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: WClassesPage,
   }),
+  component: withFaq(faqs, WClassesPage),
 })
 
 function WClassesPage() {

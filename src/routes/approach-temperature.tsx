@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -28,8 +28,8 @@ export const Route = createFileRoute('/approach-temperature')({
     seo: { title: 'Approach temperature and derating', description: 'Approach temperature = coolant supply minus room air temperature; liquid-to-air capacity scales roughly with it. Why an 86.5 kW cabinet halves at 35 °C air.' },
     article: { title: 'Approach temperature & derating', description: 'Why liquid cooling capacity halves at 35 °C ambient.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: ApproachPage,
   }),
+  component: withFaq(faqs, ApproachPage),
 })
 
 function ApproachPage() {

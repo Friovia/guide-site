@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -29,8 +29,8 @@ export const Route = createFileRoute('/liquid-ready-servers')({
     seo: { title: 'Liquid-ready server compatibility', description: 'What "DLC-ready" means and the five compatibility checks: cold plate coverage, UQD couplings, W-class, flow and pressure, and serviceability.' },
     article: { title: 'Liquid-ready servers: what to check before you buy', description: 'The five checks that make a server compatible with a liquid cooling rack.' },
     faq: faqs,
-    component: LiquidReadyServersPage,
   }),
+  component: withFaq(faqs, LiquidReadyServersPage),
 })
 
 function LiquidReadyServersPage() {
@@ -55,7 +55,7 @@ function LiquidReadyServersPage() {
       </div>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/coldplate-macro.png" alt="Macro photograph of a copper cold plate with microchannel fins" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/coldplate-macro.webp" width="1152" height="768" alt="Macro photograph of a copper cold plate with microchannel fins" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — What "cold plate coverage" means up close: microchannels and coolant ports. AI-generated illustration (Z-Image Turbo) — representative, not a specific product.</figcaption>
       </figure>
 

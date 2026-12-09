@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -29,8 +29,8 @@ export const Route = createFileRoute('/orv3-manifold')({
     seo: { title: 'ORv3 blind-mate manifold spec', description: 'The OCP Open Rack V3 liquid manifold spec: 50 psig working pressure, 60 °C max fluid, PG25 coolant, 24-valve reference design, ≤5% flow distribution.' },
     article: { title: 'ORv3 blind-mate manifold spec', description: 'The OCP ORv3 liquid manifold, quoted with sources.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
-    component: Orv3ManifoldPage,
   }),
+  component: withFaq(faqs, Orv3ManifoldPage),
 })
 
 function Orv3ManifoldPage() {

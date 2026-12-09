@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { canonicalPath } from '~/lib/seo'
 import news from '~/data/news.json'
 import { PageToc } from '~/components/PageToc'
@@ -32,8 +32,8 @@ export const Route = createFileRoute('/news')({
     seo: { title: 'Liquid cooling news & industry radar', description: 'What is moving in liquid cooling: dated news across technology, products, investment and standards, plus a curated milestone timeline — every entry sourced.' },
     article: { title: 'Industry radar', description: 'Liquid cooling news and the curated milestone timeline.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: NewsPage,
   }),
+  component: withFaq(faqs, NewsPage),
 })
 
 function NewsPage() {

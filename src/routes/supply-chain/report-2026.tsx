@@ -1,10 +1,12 @@
 import { Fragment, type ReactNode } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 import { report, fmt, DEAL_TYPE_LABEL } from '~/lib/report-2026'
 import { profileSlugFor } from '~/lib/vendor-profiles'
 import data from '~/data/vendors.json'
+import summaryJson from '~/data/report-2026-summary.json'
+import type { ReportSummary } from '~/lib/report-summary'
 
 type DirectorySegment = { id: string; label: string; note: string; companies: { name: string; hq?: string | null; note: string; source: string }[] }
 const segments = data.segments as DirectorySegment[]
@@ -70,42 +72,44 @@ const repeatBuyers = d ? d.acquirers.filter(x => x.events > 1) : []
 const closedText = (e: { status: 'completed' | 'pending' | 'unknown'; closed: string | null }) =>
   e.status === 'pending' ? 'pending' : e.status === 'unknown' ? 'not stated' : (e.closed ?? 'not dated')
 
+// The search listing and the questions are built when this module loads — with every page —
+// so they read the build-time summary of the report, not the report and the directory.
+const summary = summaryJson as unknown as ReportSummary
 const faqs = [
   {
     q: 'How many companies are in the data center liquid cooling supply chain?',
-    a: `The Liquid Cooling Guide supply chain map lists ${fmt(s.companies)} distinct companies across ${s.segments} segments as of its ${report.sources.vendorsUpdated} snapshot, from chip and cold-plate makers to CDU vendors, integrators and the operators that buy from them. ${fmt(s.rows)} segment memberships cover those companies because ${fmt(s.multiSegment)} of them work in more than one segment.`,
+    a: `The Liquid Cooling Guide supply chain map lists ${fmt(summary.companies)} distinct companies across ${summary.segments} segments as of its ${summary.sources.vendorsUpdated} snapshot, from chip and cold-plate makers to CDU vendors, integrators and the operators that buy from them. ${fmt(summary.rows)} segment memberships cover those companies because ${fmt(summary.multiSegment)} of them work in more than one segment.`,
   },
   {
     q: 'Which countries have the most liquid cooling companies?',
-    a: `Of the ${fmt(classified)} companies in the Liquid Cooling Guide supply chain map with a known headquarters (${report.sources.vendorsUpdated} snapshot), the United States hosts ${countryOf('US')}, mainland China ${countryOf('CN')} and Taiwan ${countryOf('TW')}. North America, Europe and Greater China together hold ${coreTotal} companies, ${pctText(coreShare)} of the total; ${g.countries} countries are represented.`,
+    a: `Of the ${fmt(summary.classified)} companies in the Liquid Cooling Guide supply chain map with a known headquarters (${summary.sources.vendorsUpdated} snapshot), the United States hosts ${summary.top.US}, mainland China ${summary.top.CN} and Taiwan ${summary.top.TW}. North America, Europe and Greater China together hold ${summary.coreTotal} companies, ${pctText(summary.coreShare)} of the total; ${summary.countries} countries are represented.`,
   },
   {
     q: 'Are liquid cooling companies young startups?',
-    a: `Mostly not. Of the ${fmt(a.withYear)} companies in the Liquid Cooling Guide supply chain map with a stated founding year (${report.sources.vendorsUpdated} snapshot), the median founding year is ${a.median}; ${pctText(a.before2000.share)} were founded before 2000 and only ${pctText(a.since2015.share)} in 2015 or later.`,
+    a: `Mostly not. Of the ${fmt(summary.withYear)} companies in the Liquid Cooling Guide supply chain map with a stated founding year (${summary.sources.vendorsUpdated} snapshot), the median founding year is ${summary.median}; ${pctText(summary.before2000)} were founded before 2000 and only ${pctText(summary.since2015)} in 2015 or later.`,
   },
-  ...(o ? [{
+  ...(summary.ownership ? [{
     q: 'How many liquid cooling companies are publicly listed?',
-    a: `Of the ${fmt(o.stated)} companies whose ownership the Liquid Cooling Guide records (${report.sources.profilesUpdated} snapshot), ${fmt(bucket('listed'))} are listed on an exchange and ${fmt(bucket('listed-subsidiary'))} are owned by a listed group, ${pctText(listedShare)} together. ${fmt(bucket('investor-backed'))} are controlled by investment funds and ${fmt(bucket('private'))} are private and independent.`,
+    a: `Of the ${fmt(summary.ownership.stated)} companies whose ownership the Liquid Cooling Guide records (${summary.sources.profilesUpdated} snapshot), ${fmt(summary.ownership.buckets.listed)} are listed on an exchange and ${fmt(summary.ownership.buckets['listed-subsidiary'])} are owned by a listed group, ${pctText(summary.ownership.listedShare)} together. ${fmt(summary.ownership.buckets['investor-backed'])} are controlled by investment funds and ${fmt(summary.ownership.buckets.private)} are private and independent.`,
   }] : []),
-  ...(d ? [{
+  ...(summary.deals ? [{
     q: 'Is the liquid cooling supply chain consolidating?',
-    a: `The Liquid Cooling Guide deals tracker records ${d.total} ownership changes involving supply chain companies since 2023, each checked against an official press release or filing. ${y2526} fall in 2025 or 2026 against ${y2324} in 2023 and 2024, and ${d.buyers.strategic} of the ${d.buyers.withBuyer} with a buyer were made by operating companies rather than investment funds.`,
-  }] : []),
-]
+    a: `The Liquid Cooling Guide deals tracker records ${summary.deals.total} ownership changes involving supply chain companies since 2023, each checked against an official press release or filing. ${summary.deals.y2025_26} fall in 2025 or 2026 against ${summary.deals.y2023_24} in 2023 and 2024, and ${summary.deals.strategic} of the ${summary.deals.withBuyer} with a buyer were made by operating companies rather than investment funds.`,
+  }] : []),]
 
 export const Route = createFileRoute('/supply-chain/report-2026')({
   ...pageRoute({
     path: '/supply-chain/report-2026',
-    title: `State of the liquid cooling supply chain 2026 — ${fmt(s.companies)} companies, ${s.segments} segments`,
-    description: `A dated, reproducible count of the data center liquid cooling supply chain: ${fmt(s.companies)} companies across ${s.segments} segments, where they are headquartered${o ? `, who owns them (${pctText(listedShare)} listed or owned by listed groups)` : ''} and the ownership changes of 2023-2026, each traced to an official source.`,
+    title: `State of the liquid cooling supply chain 2026 — ${fmt(summary.companies)} companies, ${summary.segments} segments`,
+    description: `A dated, reproducible count of the data center liquid cooling supply chain: ${fmt(summary.companies)} companies across ${summary.segments} segments, where they are headquartered${summary.ownership ? `, who owns them (${pctText(summary.ownership.listedShare)} listed or owned by listed groups)` : ''} and the ownership changes of 2023-2026, each traced to an official source.`,
     seo: {
       title: 'Liquid cooling supply chain report 2026',
-      description: `A dated, reproducible count of the liquid cooling supply chain: ${fmt(s.companies)} companies in ${s.segments} segments — where they are headquartered, who owns them and who bought whom.`,
+      description: `A dated, reproducible count of the liquid cooling supply chain: ${fmt(summary.companies)} companies in ${summary.segments} segments — where they are headquartered, who owns them and who bought whom.`,
     },
-    article: { title: 'State of the liquid cooling supply chain, 2026', description: 'A dated count of who makes data center liquid cooling.', datePublished: '2026-12-02', dateModified: report.generatedAt },
+    article: { title: 'State of the liquid cooling supply chain, 2026', description: 'A dated count of who makes data center liquid cooling.', datePublished: '2026-12-02', dateModified: summary.generatedAt },
     faq: faqs,
-    component: ReportPage,
   }),
+  component: withFaq(faqs, ReportPage),
 })
 
 function Bars({ rows, label, heat }: { rows: { label: string; value: number; text: string }[]; label: string; heat?: boolean }) {

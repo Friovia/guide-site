@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -21,8 +21,8 @@ export const Route = createFileRoute('/rfq-scope-checklist')({
     seo: { title: 'Liquid cooling RFQ scope checklist', description: 'Twelve line items that make liquid cooling quotes comparable: capacity at your ambient, heat capture, facility interfaces, redundancy, interconnects and SLAs.' },
     article: { title: 'RFQ scope checklist', description: 'Twelve line items that make quotes comparable.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: RfqPage,
   }),
+  component: withFaq(faqs, RfqPage),
 })
 
 function RfqPage() {

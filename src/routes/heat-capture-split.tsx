@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/heat-capture-split')({
     seo: { title: 'Heat capture split: liquid vs air', description: 'Direct-to-chip liquid cooling captures 60–80% of server heat: P_liquid = capture × P_IT. Worked example (40 kW at 75% → 30 kW liquid) and a live calculator.' },
     article: { title: 'Heat capture split (liquid vs air)', description: 'How much heat direct-to-chip actually captures.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: CapturePage,
   }),
+  component: withFaq(faqs, CapturePage),
 })
 
 function CapturePage() {

@@ -58,7 +58,7 @@ const EXTRA = {
   '/': ['src/components/HeroChart.tsx', 'src/components/LatestRadar.tsx', 'data/meta.json', 'data/vendors.json'],
   '/news': ['src/components/LatestRadar.tsx'],
   '/supply-chain': ['src/components/ChainCanvas.tsx', 'data/vendors.json', 'data/vendor-profiles.json', 'src/lib/vendor-profiles.ts'],
-  '/supply-chain/report-2026': ['src/lib/report-2026.ts', 'data/report-2026.json', 'data/report-2026-curation.json', 'scripts/report-2026.mjs'],
+  '/supply-chain/report-2026': ['src/lib/report-2026.ts', 'data/report-2026.json', 'data/report-2026-curation.json', 'scripts/report-2026.mjs', 'data/report-2026-summary.json', 'src/lib/report-summary.ts'],
   '/cabinet-comparison': ['data/products.json', 'data/hardware.json'],
   '/playground': ['src/components/LoopSim.tsx'],
   '/playground/configurator': ['src/lib/configurator.ts', 'data/hardware.json', 'src/components/PumpChart.tsx'],
@@ -78,7 +78,7 @@ const PORT_WINDOW = ['2026-11-13T17:00', '2026-11-13T23:59']
 const inPortWindow = (when, subject) => when >= PORT_WINDOW[0] && when <= PORT_WINDOW[1] && !/^de-CJK/.test(subject)
 // Commits that changed only head metadata, JSON-LD wording or the spelling of link addresses,
 // not what a reader sees on the page. They must not make every page look freshly rewritten.
-const METADATA_ONLY = [/^Search titles and descriptions within 60/, /^Vendor profiles: take the research process/, /^Internal links name the address that serves the page/]
+const METADATA_ONLY = [/^Search titles and descriptions within 60/, /^Vendor profiles: take the research process/, /^Internal links name the address that serves the page/, /^Pages download their own code/]
 const isMetadataOnly = (subject) => METADATA_ONLY.some(re => re.test(subject ?? ''))
 const log = execFileSync('git', ['log', '--no-merges', '--format=%x01%aI%x02%s', '--name-only'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 })
 const lastCommit = new Map()

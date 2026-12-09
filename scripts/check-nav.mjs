@@ -90,6 +90,24 @@ for (const p of vendorProfiles.profiles) {
   if (!listed) errors.push(`vendor profile has no row in vendors.json (directory is authoritative): ${p.slug}`)
 }
 
+// ---- derived data ----
+// data/vendor-profiles-index.json, data/counts.json and data/report-2026-summary.json are
+// committed but written by scripts/gen-derived-data.mjs; a build must not ship a copy that
+// lags the data layers.
+import { buildCounts, buildProfileIndex, buildReportSummaryFile } from './gen-derived-data.mjs'
+for (const [file, expected] of [
+  ['data/vendor-profiles-index.json', buildProfileIndex(vendorProfiles)],
+  ['data/counts.json', buildCounts(vendorsJson)],
+]) {
+  const actual = JSON.parse(readFileSync(join(ROOT, file), 'utf8'))
+  if (JSON.stringify(actual) !== JSON.stringify(expected)) errors.push(`${file} lags the data layer — run node scripts/gen-derived-data.mjs`)
+}
+{
+  const file = 'data/report-2026-summary.json'
+  const actual = JSON.parse(readFileSync(join(ROOT, file), 'utf8'))
+  if (JSON.stringify(actual) !== JSON.stringify(await buildReportSummaryFile())) errors.push(`${file} lags data/report-2026.json — run node scripts/gen-derived-data.mjs`)
+}
+
 // ---- llms.txt presence (warning-level) ----
 const llms = readFileSync(join(ROOT, 'public/llms.txt'), 'utf8')
 for (const p of navPaths) {

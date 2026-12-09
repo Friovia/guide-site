@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-02",
+  "sources": {
+    "vendorsUpdated": "2026-12-01",
+    "profilesUpdated": "2026-12-01"
+  },
+  "companies": 355,
+  "segments": 18,
+  "rows": 481,
+  "multiSegment": 99,
+  "classified": 354,
+  "countries": 29,
+  "top": {
+    "US": 130,
+    "CN": 42,
+    "TW": 32,
+    "DE": 23,
+    "GB": 18,
+    "JP": 16,
+    "FR": 12,
+    "KR": 10,
+    "CA": 9,
+    "IN": 9
+  },
+  "coreTotal": 300,
+  "coreShare": 84.7,
+  "withYear": 188,
+  "median": 1995,
+  "before2000": 59.6,
+  "since2015": 10.1,
+  "ownership": {
+    "stated": 247,
+    "listedShare": 67.6,
+    "buckets": {
+      "listed": 123,
+      "listed-subsidiary": 44,
+      "investor-backed": 21,
+      "private": 28,
+      "private-group": 11,
+      "venture-backed": 6,
+      "association": 7,
+      "other": 7,
+      "unknown": 48
+    }
+  },
+  "deals": {
+    "total": 29,
+    "strategic": 22,
+    "withBuyer": 27,
+    "y2023_24": 5,
+    "y2025_26": 24
+  }
+}

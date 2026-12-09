@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 
 function slug(t: string) {
   return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -87,8 +87,8 @@ export const Route = createFileRoute('/glossary')({
     seo: { title: 'Liquid cooling glossary: 50+ terms', description: 'Fifty-plus self-contained liquid cooling definitions: DLC, CDU, TCS/FWS, UQD, blind-mate, cold plate, L2A/L2L, W-class, approach temperature, PUE, PG25, ORv3.' },
     article: { title: 'Glossary of liquid cooling terms', description: 'Self-contained definitions for every term on this site.', dateModified: '2026-10-08' },
     faq: faqs,
-    component: GlossaryPage,
   }),
+  component: withFaq(faqs, GlossaryPage),
 })
 
 function GlossaryPage() {

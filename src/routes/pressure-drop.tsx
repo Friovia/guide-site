@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/pressure-drop')({
     seo: { title: 'Coolant pressure drop calculator', description: 'Pressure drop ΔP = f × (L/D) × ρv²/2: 90 L/min through 25 mm hose loses ≈20 kPa over 3 m. Live calculator with a velocity check against CDU available head.' },
     article: { title: 'Pressure drop (Darcy–Weisbach)', description: 'Why the loop eats pump head, quantified.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: PressurePage,
   }),
+  component: withFaq(faqs, PressurePage),
 })
 
 function PressurePage() {

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -27,8 +27,8 @@ export const Route = createFileRoute('/uqd-quick-disconnects')({
     seo: { title: 'UQD quick disconnects (UQD04–UQD40)', description: 'UQD is the OCP-standardized dripless coolant coupling family: sizes UQD04 to UQD40, where the number ≈ nominal flow in L/min. Size table and per-loop guidance.' },
     article: { title: 'UQD quick disconnects', description: 'OCP-standardized dripless couplings, by size.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: UqdPage,
   }),
+  component: withFaq(faqs, UqdPage),
 })
 
 function UqdPage() {
@@ -45,7 +45,7 @@ function UqdPage() {
       </p>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/uqd-coupling.png" alt="Macro photograph of dripless quick-disconnect coolant couplings" loading="lazy" style={{ width:"100%", maxWidth:"620px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/uqd-coupling.webp" width="1152" height="768" alt="Macro photograph of dripless quick-disconnect coolant couplings" loading="lazy" style={{ width:"100%", maxWidth:"620px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — Dripless quick disconnects up close: the valved halves that close on separation. AI-generated illustration (Z-Image Turbo) — representative, not a specific product.</figcaption>
       </figure>
 

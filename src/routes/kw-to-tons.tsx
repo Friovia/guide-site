@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/kw-to-tons')({
     seo: { title: 'kW to refrigeration tons (and back)', description: '1 refrigeration ton = 3.517 kW (12,000 BTU/h); tons = kW ÷ 3.517. Worked examples, a two-way live converter, and the tons-vs-electrical-draw mistake.' },
     article: { title: 'kW ↔ refrigeration tons', description: 'Cooling unit conversion with a live two-way converter.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: KwToTonsPage,
   }),
+  component: withFaq(faqs, KwToTonsPage),
 })
 
 function KwToTonsPage() {

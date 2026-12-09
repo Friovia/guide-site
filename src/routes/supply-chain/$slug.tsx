@@ -3,7 +3,8 @@ import { pageRoute } from '~/lib/page'
 import { SITE, canonicalPath } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { FaqSection } from '~/components/FaqSection'
-import { getProfile, profilesUpdated, segmentContext, factValue, type VendorProfile } from '~/lib/vendor-profiles'
+import { loadProfile, profilesUpdated, factValue, type VendorProfile } from '~/lib/vendor-profiles'
+import { segmentContext } from '~/lib/directory'
 
 // Search listing for a profile: at most 60 characters including the site name, and a
 // description of at most 160. A long company name drops the "vendor profile" qualifier
@@ -46,11 +47,16 @@ const SEGMENT_RELATED: Record<string, { path: string; label: string }[]> = {
 const ALONGSIDE_MAX = 12
 
 export const Route = createFileRoute('/supply-chain/$slug')({
-  loader: ({ params }) => {
-    if (!getProfile(params.slug)) throw notFound()
+  // The record is loaded here, not read from a bundled dataset: on the server this feeds the
+  // prerendered page; in the browser it fetches the one small file this page needs. Bundling
+  // the dataset for the loader put all 295 records (1.26 MB) into every page's script.
+  loader: async ({ params }) => {
+    const p = await loadProfile(params.slug)
+    if (!p) throw notFound()
+    return p
   },
-  head: ({ params }) => {
-    const p = getProfile(params.slug)
+  head: ({ loaderData }) => {
+    const p = loaderData
     if (!p) return {}
     return pageRoute({
       path: `/supply-chain/${p.slug}`,
@@ -58,15 +64,13 @@ export const Route = createFileRoute('/supply-chain/$slug')({
       description: profileDescription(p.name, p.tagline),
       article: { title: `${p.name} vendor profile`, description: p.tagline, datePublished: profilesUpdated, dateModified: profilesUpdated },
       faq: p.faq,
-      component: () => null, // head-only use; the real component is bound below
     }).head()
   },
   component: VendorProfileRoute,
 })
 
 function VendorProfileRoute() {
-  const { slug } = Route.useParams()
-  const p = getProfile(slug)
+  const p = Route.useLoaderData()
   if (!p) return null
   return <VendorProfilePage profile={p} />
 }

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/tdp-to-rack-kw')({
     seo: { title: 'TDP to rack kW: power budget formula', description: 'Rack power budget: P_node ≈ (Σ GPU + Σ CPU) × 1.2, P_rack = N × P_node. Worked example — 8×1 kW GPUs + 2×360 W CPUs = 10.5 kW/node — plus a live calculator.' },
     article: { title: 'TDP → rack kW budget', description: 'From chip power ratings to a rack-level cooling budget.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: TdpPage,
   }),
+  component: withFaq(faqs, TdpPage),
 })
 
 function TdpPage() {
@@ -52,7 +52,7 @@ function TdpPage() {
       </p>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/gpu-board.png" alt="GPU accelerator board with copper cold plates over the processors" loading="lazy" style={{ width:"100%", maxWidth:"620px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/gpu-board.webp" width="1152" height="768" alt="GPU accelerator board with copper cold plates over the processors" loading="lazy" style={{ width:"100%", maxWidth:"620px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — Where the watts live: a accelerator board with cold plates over the big chips. AI-generated illustration (Z-Image Turbo) — representative, not a specific product.</figcaption>
       </figure>
 

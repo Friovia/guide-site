@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/room-load-calculation')({
     seo: { title: 'Room load calculation worksheet', description: 'How to check if a room can host a liquid-to-air cooling cabinet: the 1.1× IT load rule, refrigeration-ton conversion and a worked hospital example.' },
     article: { title: 'Room load calculation: can your room host a liquid cooling cabinet?', description: 'A worksheet, a worked example and a site survey.' },
     faq: faqs,
-    component: RoomLoadCalcPage,
   }),
+  component: withFaq(faqs, RoomLoadCalcPage),
 })
 
 function RoomLoadCalcPage() {

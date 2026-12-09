@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/liquid-cooling-hot-climates')({
     seo: { title: 'Liquid cooling in tropical climates', description: 'Tropical liquid cooling: why free cooling fails at high wet-bulb, how L2A capacity derates with room temperature, SS 726:2026 scope, and a buying checklist.' },
     article: { title: 'Liquid cooling in hot and tropical climates', description: 'Derating physics, SS 726 and the hot-climate buying checklist.' },
     faq: faqs,
-    component: HotClimatesPage,
   }),
+  component: withFaq(faqs, HotClimatesPage),
 })
 
 function HotClimatesPage() {
@@ -51,7 +51,7 @@ function HotClimatesPage() {
       </div>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/tropical-dc.png" alt="Modular data center container in a humid tropical setting" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/tropical-dc.webp" width="1152" height="768" alt="Modular data center container in a humid tropical setting" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — Deployment in the tropics: humidity, corrosion and zero free-cooling margin change the engineering. AI-generated illustration (Z-Image Turbo) — representative, not a specific site.</figcaption>
       </figure>
 

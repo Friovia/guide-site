@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/room-ac-load')({
     seo: { title: 'Room AC load: the 1.1× rule', description: 'A liquid-to-air cabinet still needs room air conditioning sized at about 1.1 × IT load: a 30 kW rack needs ≈33 kW ≈ 9.4 refrigeration tons.' },
     article: { title: 'Room AC load — the 1.1× rule', description: 'Sizing room cooling for L2A cabinets.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: RoomAcPage,
   }),
+  component: withFaq(faqs, RoomAcPage),
 })
 
 function RoomAcPage() {

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -33,8 +33,8 @@ export const Route = createFileRoute('/what-is-a-micro-data-center')({
     seo: { title: 'What is a micro data center?', description: 'A self-contained enclosure — rack, cooling, power, monitoring — deployed where no machine room exists: definition, size spectrum, and the 20–50 kW band.' },
     article: { title: 'What is a micro data center?', description: 'Definition, size spectrum and the 20–50 kW band.', datePublished: '2026-11-17', dateModified: '2026-11-17' },
     faq: faqs,
-    component: MicroDcPage,
   }),
+  component: withFaq(faqs, MicroDcPage),
 })
 
 function MicroDcPage() {

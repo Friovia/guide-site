@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -21,8 +21,8 @@ export const Route = createFileRoute('/maintenance-schedule')({
     seo: { title: 'Liquid cooling maintenance schedule', description: 'Direct-to-chip maintenance intervals: weekly visual checks, monthly trending, quarterly filters, semi-annual fluid analysis, annual UQD and sensor calibration.' },
     article: { title: 'Maintenance schedule', description: 'Intervals that keep a coolant loop boring.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: MaintenancePage,
   }),
+  component: withFaq(faqs, MaintenancePage),
 })
 
 function MaintenancePage() {

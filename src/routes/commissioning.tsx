@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -21,8 +21,8 @@ export const Route = createFileRoute('/commissioning')({
     seo: { title: 'Liquid cooling commissioning: 8 steps', description: 'Liquid cooling commissioning in eight steps, from the dry pressure test and fill-and-purge to the leak-system test, staged load ramp and baseline snapshot.' },
     article: { title: 'Commissioning a liquid-cooled rack', description: 'From empty pipes to signed acceptance.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: CommissioningPage,
   }),
+  component: withFaq(faqs, CommissioningPage),
 })
 
 function CommissioningPage() {

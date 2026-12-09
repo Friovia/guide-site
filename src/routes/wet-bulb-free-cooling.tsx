@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/wet-bulb-free-cooling')({
     seo: { title: 'Wet-bulb temperature and free cooling', description: 'Free cooling works when wet-bulb + ~6 K ≤ required coolant temperature. Tropical design wet-bulbs of 28–30 °C leave no margin even for 35 °C loops.' },
     article: { title: 'Wet-bulb temperature & free cooling', description: 'Why the tropics cannot free-cool.', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: WetBulbPage,
   }),
+  component: withFaq(faqs, WetBulbPage),
 })
 
 function WetBulbPage() {
@@ -51,7 +51,7 @@ function WetBulbPage() {
       </p>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/drycooler-roof.png" alt="Industrial dry coolers with axial fans on a building roof" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/drycooler-roof.webp" width="1152" height="768" alt="Industrial dry coolers with axial fans on a building roof" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — Where facility heat lands: rooftop dry coolers. Their output tracks the weather — wet-bulb decides how cold "cold" gets. AI-generated illustration (Z-Image Turbo) — representative, not a specific site.</figcaption>
       </figure>
 

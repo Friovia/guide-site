@@ -3,10 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite dev",
+    "dev": "node scripts/gen-derived-data.mjs && vite dev",
     "build": "node scripts/build.mjs",
     "build:nuxt": "node scripts/check-nav.mjs && nuxt generate",
-    "generate": "node scripts/check-nav.mjs && node scripts/configurator-parity.mjs && node scripts/build.mjs",
+    "generate": "node scripts/gen-derived-data.mjs && node scripts/check-nav.mjs && node scripts/configurator-parity.mjs && node scripts/build.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "news:fetch": "node scripts/fetch-news.mjs",

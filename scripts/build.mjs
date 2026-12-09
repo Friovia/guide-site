@@ -3,8 +3,10 @@
 // Strategy: run vite build; once output goes quiet for 90s AND dist/client exists,
 // force a clean exit. Hard timeout 15 min => real failure.
 //
-// Also owns two build-time steps: the sitemap (generated from the data layer before vite
-// runs) and the 404 page (Cloudflare Pages serves /404.html with a real 404 status for
+// Also owns three build-time steps: the sitemap (generated from the data layer before vite
+// runs), the files derived from the profile and directory layers (data/vendor-profiles-index.json,
+// data/counts.json, public/data/profiles/ — see gen-derived-data.mjs) and the 404 page
+// (Cloudflare Pages serves /404.html with a real 404 status for
 // any path that matches no file; without it every unknown URL — including the retired
 // /zh pages — answered 200 with the app shell, which Search Console kept as soft 404s).
 import { spawn } from 'node:child_process'
@@ -12,6 +14,7 @@ import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import './gen-sitemap.mjs'
+import './gen-derived-data.mjs'
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 

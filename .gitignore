@@ -3,3 +3,5 @@ node_modules
 .output
 dist
 .env
+# One JSON file per vendor profile, written by scripts/gen-derived-data.mjs on every build
+public/data/profiles/

@@ -1,0 +1,1481 @@
+{
+  "_note": "Derived from data/vendor-profiles.json by scripts/gen-derived-data.mjs (runs in every build) — do not edit by hand. Read by src/lib/vendor-profiles.ts.",
+  "updated": "2026-12-01",
+  "profiles": [
+    {
+      "slug": "nvidia",
+      "name": "NVIDIA",
+      "h": "8cec8ff3ef"
+    },
+    {
+      "slug": "coolit-systems",
+      "name": "CoolIT Systems",
+      "h": "b49048cbfd"
+    },
+    {
+      "slug": "asetek",
+      "name": "Asetek",
+      "h": "fe0efe6a14"
+    },
+    {
+      "slug": "boyd-corporation",
+      "name": "Boyd Corporation",
+      "h": "62afa8b982"
+    },
+    {
+      "slug": "motivair",
+      "name": "Motivair",
+      "h": "9bf51575bc"
+    },
+    {
+      "slug": "vertiv",
+      "name": "Vertiv",
+      "h": "ec3d2d37dc"
+    },
+    {
+      "slug": "delta-electronics",
+      "name": "Delta Electronics",
+      "h": "0e998ed73e"
+    },
+    {
+      "slug": "nvent",
+      "name": "nVent",
+      "h": "dfbb0466d7"
+    },
+    {
+      "slug": "rittal",
+      "name": "Rittal",
+      "h": "a20ffeafc3"
+    },
+    {
+      "slug": "zutacore",
+      "name": "ZutaCore",
+      "h": "3858a6baeb"
+    },
+    {
+      "slug": "jetcool",
+      "name": "JetCool",
+      "h": "a1c127f532"
+    },
+    {
+      "slug": "daikin",
+      "name": "Daikin",
+      "h": "44df229626"
+    },
+    {
+      "slug": "envicool",
+      "name": "Envicool",
+      "h": "9df0b8ef26"
+    },
+    {
+      "slug": "staubli",
+      "name": "Stäubli",
+      "h": "cec7dcba08"
+    },
+    {
+      "slug": "cpc",
+      "name": "CPC (Colder Products)",
+      "h": "f568b93787"
+    },
+    {
+      "slug": "parker-hannifin",
+      "name": "Parker Hannifin",
+      "h": "dc5802616b"
+    },
+    {
+      "slug": "dell-technologies",
+      "name": "Dell Technologies",
+      "h": "0db78773ec"
+    },
+    {
+      "slug": "hpe",
+      "name": "HPE",
+      "h": "5ddcb8fc58"
+    },
+    {
+      "slug": "supermicro",
+      "name": "Supermicro",
+      "h": "8978b71271"
+    },
+    {
+      "slug": "lenovo",
+      "name": "Lenovo",
+      "h": "5584a6d99e"
+    },
+    {
+      "slug": "dow",
+      "name": "Dow",
+      "h": "10ec7d0523"
+    },
+    {
+      "slug": "dynalene",
+      "name": "Dynalene",
+      "h": "c41f36215d"
+    },
+    {
+      "slug": "grundfos",
+      "name": "Grundfos",
+      "h": "06509498e6"
+    },
+    {
+      "slug": "danfoss",
+      "name": "Danfoss",
+      "h": "9a12a0cdae"
+    },
+    {
+      "slug": "liquidstack",
+      "name": "LiquidStack",
+      "h": "3e512c9ecb"
+    },
+    {
+      "slug": "submer",
+      "name": "Submer",
+      "h": "01533c5b2c"
+    },
+    {
+      "slug": "grc",
+      "name": "GRC (Green Revolution Cooling)",
+      "h": "4b4a254431"
+    },
+    {
+      "slug": "baltimore-aircoil",
+      "name": "Baltimore Aircoil (BAC)",
+      "h": "5f00ef8b1c"
+    },
+    {
+      "slug": "evapco",
+      "name": "EVAPCO",
+      "h": "1f0ad3a913"
+    },
+    {
+      "slug": "alfa-laval",
+      "name": "Alfa Laval",
+      "h": "4f1ba1bb2d"
+    },
+    {
+      "slug": "schneider-electric",
+      "name": "Schneider Electric",
+      "h": "14bdf56c6b"
+    },
+    {
+      "slug": "stulz",
+      "name": "STULZ",
+      "h": "c2e4082bb1"
+    },
+    {
+      "slug": "sugon-dataenergy",
+      "name": "Sugon DataEnergy",
+      "h": "7fc994a1b7"
+    },
+    {
+      "slug": "inventec",
+      "name": "Inventec",
+      "h": "fb70d6c3ba"
+    },
+    {
+      "slug": "advantech",
+      "name": "Advantech",
+      "h": "52616d6658"
+    },
+    {
+      "slug": "immersekool",
+      "name": "IMMERSEKOOL",
+      "h": "99b5fd7c40"
+    },
+    {
+      "slug": "jonhon",
+      "name": "JONHON",
+      "h": "f964156801"
+    },
+    {
+      "slug": "frd",
+      "name": "FRD",
+      "h": "efa2ca15fe"
+    },
+    {
+      "slug": "chunqiu-electronics",
+      "name": "Chunqiu Electronics",
+      "h": "ccc4705165"
+    },
+    {
+      "slug": "dayuan",
+      "name": "DAYUAN",
+      "h": "bcbe5ee5d6"
+    },
+    {
+      "slug": "asrock-rack",
+      "name": "ASRock Rack",
+      "h": "afef1652be"
+    },
+    {
+      "slug": "asus",
+      "name": "ASUS",
+      "h": "215713802b"
+    },
+    {
+      "slug": "bizlink",
+      "name": "BizLink",
+      "h": "916c526bc9"
+    },
+    {
+      "slug": "chenbro",
+      "name": "Chenbro",
+      "h": "36559f59ac"
+    },
+    {
+      "slug": "compal-electronics",
+      "name": "Compal Electronics",
+      "h": "9e41c47ae8"
+    },
+    {
+      "slug": "cooler-master",
+      "name": "Cooler Master",
+      "h": "6ac76e06ff"
+    },
+    {
+      "slug": "asia-vital-components",
+      "name": "Asia Vital Components",
+      "h": "c9ed34e64b"
+    },
+    {
+      "slug": "fositek",
+      "name": "Fositek",
+      "h": "0e7d4baa82"
+    },
+    {
+      "slug": "foxconn",
+      "name": "Foxconn",
+      "h": "f4b8797d70"
+    },
+    {
+      "slug": "fujitsu",
+      "name": "Fujitsu",
+      "h": "0d2d0b47eb"
+    },
+    {
+      "slug": "gs-caltex",
+      "name": "GS Caltex",
+      "h": "bf1bfa9d3d"
+    },
+    {
+      "slug": "kaori",
+      "name": "Kaori",
+      "h": "5a006a4b01"
+    },
+    {
+      "slug": "kenmec-mechanical-engineering",
+      "name": "KENMEC Mechanical Engineering",
+      "h": "cc5be8faa6"
+    },
+    {
+      "slug": "lg-electronics",
+      "name": "LG Electronics",
+      "h": "ea940ddf86"
+    },
+    {
+      "slug": "lotes",
+      "name": "Lotes",
+      "h": "4a08eb7f5a"
+    },
+    {
+      "slug": "mitsubishi-electric",
+      "name": "Mitsubishi Electric",
+      "h": "4e84f7c300"
+    },
+    {
+      "slug": "mitsubishi-heavy-industries",
+      "name": "Mitsubishi Heavy Industries",
+      "h": "21c93d7427"
+    },
+    {
+      "slug": "msi",
+      "name": "MSI",
+      "h": "b74a732ba5"
+    },
+    {
+      "slug": "nidec",
+      "name": "Nidec",
+      "h": "39c6d3b643"
+    },
+    {
+      "slug": "panasonic",
+      "name": "Panasonic",
+      "h": "ef11e6af8a"
+    },
+    {
+      "slug": "pki",
+      "name": "PKI",
+      "h": "5b1ff3dff8"
+    },
+    {
+      "slug": "quanta-computer",
+      "name": "Quanta Computer",
+      "h": "54abdeeeae"
+    },
+    {
+      "slug": "tonecooling",
+      "name": "ToneCooling",
+      "h": "6e9115d904"
+    },
+    {
+      "slug": "wiwynn",
+      "name": "Wiwynn",
+      "h": "33deaf2d39"
+    },
+    {
+      "slug": "ufispace",
+      "name": "UfiSpace",
+      "h": "1c4ebd6f92"
+    },
+    {
+      "slug": "sunon",
+      "name": "Sunon",
+      "h": "4836d89853"
+    },
+    {
+      "slug": "autech",
+      "name": "AUTECH",
+      "h": "a12eaa91d8"
+    },
+    {
+      "slug": "amulaire-thermal-technology",
+      "name": "Amulaire Thermal Technology",
+      "h": "cd63885683"
+    },
+    {
+      "slug": "azbil",
+      "name": "Azbil",
+      "h": "c7de8785de"
+    },
+    {
+      "slug": "fit-hon-teng",
+      "name": "FIT Hon Teng",
+      "h": "ef99ead84f"
+    },
+    {
+      "slug": "global-standard-technology",
+      "name": "Global Standard Technology (GST)",
+      "h": "9378b2aa83"
+    },
+    {
+      "slug": "cky-hvac-engineering",
+      "name": "CKY HVAC Engineering",
+      "h": "02201e66c7"
+    },
+    {
+      "slug": "sk-innovation",
+      "name": "SK Innovation",
+      "h": "7394e1b1a6"
+    },
+    {
+      "slug": "shinsung-e-g",
+      "name": "Shinsung E&G",
+      "h": "f853f09f64"
+    },
+    {
+      "slug": "amphenol",
+      "name": "Amphenol",
+      "h": "31eb1a72d5"
+    },
+    {
+      "slug": "api-heat-transfer",
+      "name": "API Heat Transfer",
+      "h": "8edf1b2ab5"
+    },
+    {
+      "slug": "armstrong-fluid-technology",
+      "name": "Armstrong Fluid Technology",
+      "h": "e8609fa210"
+    },
+    {
+      "slug": "aaon",
+      "name": "AAON (BASX)",
+      "h": "30a4bb1cd9"
+    },
+    {
+      "slug": "advanced-cooling-technologies",
+      "name": "Advanced Cooling Technologies",
+      "h": "557459a4eb"
+    },
+    {
+      "slug": "accelsius",
+      "name": "Accelsius",
+      "h": "1151d5da66"
+    },
+    {
+      "slug": "advanced-thermal-solutions",
+      "name": "Advanced Thermal Solutions",
+      "h": "00ee5d6572"
+    },
+    {
+      "slug": "celestica",
+      "name": "Celestica",
+      "h": "331e99bca2"
+    },
+    {
+      "slug": "ddc-solutions",
+      "name": "DDC Solutions",
+      "h": "316b8002f9"
+    },
+    {
+      "slug": "chemtreat",
+      "name": "ChemTreat",
+      "h": "00844fda26"
+    },
+    {
+      "slug": "carrier",
+      "name": "Carrier",
+      "h": "b2db3f8ca6"
+    },
+    {
+      "slug": "cofan-thermal",
+      "name": "Cofan Thermal",
+      "h": "9ede59642a"
+    },
+    {
+      "slug": "dober",
+      "name": "Dober",
+      "h": "0a149a2b2d"
+    },
+    {
+      "slug": "ecolab",
+      "name": "Ecolab (Nalco Water)",
+      "h": "9a076372b1"
+    },
+    {
+      "slug": "gradian-thermal-solutions",
+      "name": "Gradian Thermal Solutions",
+      "h": "737dea5270"
+    },
+    {
+      "slug": "hose-master",
+      "name": "Hose Master",
+      "h": "6391124e24"
+    },
+    {
+      "slug": "hyve-solutions",
+      "name": "Hyve Solutions",
+      "h": "3d847d6675"
+    },
+    {
+      "slug": "exxonmobil",
+      "name": "ExxonMobil",
+      "h": "efe9059fa5"
+    },
+    {
+      "slug": "gates",
+      "name": "Gates",
+      "h": "11f954d102"
+    },
+    {
+      "slug": "jabil",
+      "name": "Jabil",
+      "h": "4747a54894"
+    },
+    {
+      "slug": "mikros-technologies",
+      "name": "Mikros Technologies",
+      "h": "4729853ea7"
+    },
+    {
+      "slug": "lennox-international",
+      "name": "Lennox International",
+      "h": "529ddbc421"
+    },
+    {
+      "slug": "nautilus-data-technologies",
+      "name": "Nautilus Data Technologies",
+      "h": "8ca66b59d8"
+    },
+    {
+      "slug": "nextgenergy",
+      "name": "NextGenergy",
+      "h": "3105d262d6"
+    },
+    {
+      "slug": "nibco",
+      "name": "NIBCO",
+      "h": "7f29ce6dd0"
+    },
+    {
+      "slug": "molex",
+      "name": "Molex",
+      "h": "73637bd17b"
+    },
+    {
+      "slug": "modexus-solutions",
+      "name": "Modexus Solutions (Airedale)",
+      "h": "d7e3f96136"
+    },
+    {
+      "slug": "sanmina",
+      "name": "Sanmina",
+      "h": "64658fd3d9"
+    },
+    {
+      "slug": "smardt",
+      "name": "Smardt",
+      "h": "5c677089b4"
+    },
+    {
+      "slug": "old-world-industries",
+      "name": "Old World Industries",
+      "h": "63a18502ce"
+    },
+    {
+      "slug": "nortek-data-center-cooling",
+      "name": "Nortek Data Center Cooling",
+      "h": "1592132451"
+    },
+    {
+      "slug": "rle-technologies",
+      "name": "RLE Technologies (Parameter)",
+      "h": "84e51fcbaa"
+    },
+    {
+      "slug": "penflex",
+      "name": "Penflex",
+      "h": "392aaacd39"
+    },
+    {
+      "slug": "tranter",
+      "name": "Tranter",
+      "h": "01cd0df5ef"
+    },
+    {
+      "slug": "zaxis",
+      "name": "ZAxis",
+      "h": "4b02225651"
+    },
+    {
+      "slug": "alloy-enterprises",
+      "name": "Alloy Enterprises",
+      "h": "d10ea54b41"
+    },
+    {
+      "slug": "asc-engineered-solutions",
+      "name": "ASC Engineered Solutions",
+      "h": "e033d89819"
+    },
+    {
+      "slug": "emerson",
+      "name": "Emerson",
+      "h": "42ec2a9cc7"
+    },
+    {
+      "slug": "zt-systems",
+      "name": "ZT Systems",
+      "h": "5270bb4731"
+    },
+    {
+      "slug": "super-radiator-coils",
+      "name": "Super Radiator Coils",
+      "h": "dab7cd3c3a"
+    },
+    {
+      "slug": "ateq",
+      "name": "ATEQ",
+      "h": "6711db060f"
+    },
+    {
+      "slug": "amiad",
+      "name": "Amiad",
+      "h": "f836ce32e1"
+    },
+    {
+      "slug": "belimo",
+      "name": "Belimo",
+      "h": "5fe5aeae40"
+    },
+    {
+      "slug": "bollfilter",
+      "name": "BOLLFILTER",
+      "h": "4729e8b59e"
+    },
+    {
+      "slug": "burkert",
+      "name": "Burkert",
+      "h": "a2bea14513"
+    },
+    {
+      "slug": "castrol",
+      "name": "Castrol",
+      "h": "acdb3da999"
+    },
+    {
+      "slug": "cejn",
+      "name": "CEJN",
+      "h": "657e3e2986"
+    },
+    {
+      "slug": "boston-limited",
+      "name": "Boston Limited",
+      "h": "f8ee54389a"
+    },
+    {
+      "slug": "corintis",
+      "name": "Corintis",
+      "h": "882e9bb1f9"
+    },
+    {
+      "slug": "exaion",
+      "name": "Exaion",
+      "h": "116a530c7f"
+    },
+    {
+      "slug": "dug-technology",
+      "name": "DUG Technology",
+      "h": "c22805adf2"
+    },
+    {
+      "slug": "e4-computer-engineering",
+      "name": "E4 Computer Engineering",
+      "h": "e603d3ef88"
+    },
+    {
+      "slug": "eviden",
+      "name": "Eviden (Bull)",
+      "h": "ddfbbf6929"
+    },
+    {
+      "slug": "gunter",
+      "name": "Gunter",
+      "h": "34751b1fc1"
+    },
+    {
+      "slug": "endress-hauser",
+      "name": "Endress+Hauser",
+      "h": "a2e63a8954"
+    },
+    {
+      "slug": "continental",
+      "name": "Continental",
+      "h": "1919d3d38f"
+    },
+    {
+      "slug": "iceotope",
+      "name": "Iceotope",
+      "h": "427b60de00"
+    },
+    {
+      "slug": "refroid-technologies",
+      "name": "Refroid Technologies",
+      "h": "08532e516a"
+    },
+    {
+      "slug": "mta",
+      "name": "MTA",
+      "h": "efb7d31c71"
+    },
+    {
+      "slug": "oleon",
+      "name": "Oleon",
+      "h": "1dadf87cf3"
+    },
+    {
+      "slug": "perstorp",
+      "name": "Perstorp",
+      "h": "d7f0c71773"
+    },
+    {
+      "slug": "ksb",
+      "name": "KSB",
+      "h": "712ab02ca8"
+    },
+    {
+      "slug": "valeo",
+      "name": "Valeo",
+      "h": "bf52227512"
+    },
+    {
+      "slug": "synano",
+      "name": "Synano",
+      "h": "20fe8d9513"
+    },
+    {
+      "slug": "te-connectivity",
+      "name": "TE Connectivity",
+      "h": "8d2ef8d74b"
+    },
+    {
+      "slug": "calyos",
+      "name": "Calyos",
+      "h": "d5f9cf6b1b"
+    },
+    {
+      "slug": "seco-warwick",
+      "name": "SECO/WARWICK",
+      "h": "588a9fcf76"
+    },
+    {
+      "slug": "superx",
+      "name": "SuperX",
+      "h": "8e2e88ef0b"
+    },
+    {
+      "slug": "shell",
+      "name": "Shell",
+      "h": "0203b178d2"
+    },
+    {
+      "slug": "vaisala",
+      "name": "Vaisala",
+      "h": "64b2263b33"
+    },
+    {
+      "slug": "usystems",
+      "name": "USystems",
+      "h": "4627fb0e33"
+    },
+    {
+      "slug": "ansys",
+      "name": "Ansys",
+      "h": "2ee1fcd787"
+    },
+    {
+      "slug": "deep-green",
+      "name": "Deep Green",
+      "h": "de375159db"
+    },
+    {
+      "slug": "heata",
+      "name": "Heata",
+      "h": "0e7c4ff137"
+    },
+    {
+      "slug": "chunghwa-system-integration",
+      "name": "Chunghwa System Integration",
+      "h": "ce5d70b173"
+    },
+    {
+      "slug": "gdt",
+      "name": "GDT (General Datatech)",
+      "h": "20d4848239"
+    },
+    {
+      "slug": "qarnot",
+      "name": "Qarnot",
+      "h": "4e84c3e792"
+    },
+    {
+      "slug": "simscale",
+      "name": "SimScale",
+      "h": "56af587b05"
+    },
+    {
+      "slug": "southwest-research-institute",
+      "name": "Southwest Research Institute (SwRI)",
+      "h": "c6a89e96a1"
+    },
+    {
+      "slug": "nor-tech",
+      "name": "Nor-Tech",
+      "h": "3765206eeb"
+    },
+    {
+      "slug": "purgerite",
+      "name": "PurgeRite",
+      "h": "1cd930a306"
+    },
+    {
+      "slug": "penguin-solutions",
+      "name": "Penguin Solutions",
+      "h": "4ed4f7be69"
+    },
+    {
+      "slug": "cundall",
+      "name": "Cundall",
+      "h": "d8badb64be"
+    },
+    {
+      "slug": "unicom-engineering",
+      "name": "UNICOM Engineering",
+      "h": "16a43bf8e8"
+    },
+    {
+      "slug": "csa-group",
+      "name": "CSA Group",
+      "h": "5bb1aee131"
+    },
+    {
+      "slug": "fortum",
+      "name": "Fortum",
+      "h": "cc3503bb2f"
+    },
+    {
+      "slug": "dalkia",
+      "name": "Dalkia",
+      "h": "e8853062f5"
+    },
+    {
+      "slug": "helen",
+      "name": "Helen",
+      "h": "801c9e8b46"
+    },
+    {
+      "slug": "eurovent",
+      "name": "Eurovent",
+      "h": "50c4286c14"
+    },
+    {
+      "slug": "dlb-associates",
+      "name": "DLB Associates",
+      "h": "1b095b42fc"
+    },
+    {
+      "slug": "future-tech",
+      "name": "Future-tech",
+      "h": "600d290bbd"
+    },
+    {
+      "slug": "exascale-labs",
+      "name": "Exascale Labs",
+      "h": "65d427149b"
+    },
+    {
+      "slug": "ekkosense",
+      "name": "EkkoSense",
+      "h": "5a93f5dd9c"
+    },
+    {
+      "slug": "ramboll",
+      "name": "Ramboll",
+      "h": "49dec74ce2"
+    },
+    {
+      "slug": "red-engineering-design",
+      "name": "RED Engineering Design",
+      "h": "4dd94e4db9"
+    },
+    {
+      "slug": "salute",
+      "name": "Salute",
+      "h": "59c6a552df"
+    },
+    {
+      "slug": "hitt-contracting",
+      "name": "HITT Contracting",
+      "h": "84f7c8e5b2"
+    },
+    {
+      "slug": "nesic",
+      "name": "NESIC",
+      "h": "16d2b7f974"
+    },
+    {
+      "slug": "legrand",
+      "name": "Legrand",
+      "h": "1fa678610a"
+    },
+    {
+      "slug": "stantec",
+      "name": "Stantec",
+      "h": "5c59749a8f"
+    },
+    {
+      "slug": "sweco",
+      "name": "Sweco",
+      "h": "4089559412"
+    },
+    {
+      "slug": "toffeex",
+      "name": "ToffeeX",
+      "h": "60e06a0e3b"
+    },
+    {
+      "slug": "sunbird-software",
+      "name": "Sunbird Software",
+      "h": "72d7c52bbf"
+    },
+    {
+      "slug": "southland-industries",
+      "name": "Southland Industries",
+      "h": "3d6942dbd4"
+    },
+    {
+      "slug": "world-wide-technology",
+      "name": "World Wide Technology",
+      "h": "96a724b136"
+    },
+    {
+      "slug": "valicor",
+      "name": "Valicor",
+      "h": "26570f1fb4"
+    },
+    {
+      "slug": "stockholm-exergi",
+      "name": "Stockholm Exergi",
+      "h": "212e2b0804"
+    },
+    {
+      "slug": "sudlows",
+      "name": "Sudlows",
+      "h": "38b77df2fe"
+    },
+    {
+      "slug": "airtrunk",
+      "name": "AirTrunk",
+      "h": "9a59c51b84"
+    },
+    {
+      "slug": "aligned-data-centers",
+      "name": "Aligned Data Centers",
+      "h": "47b6d652b0"
+    },
+    {
+      "slug": "atnorth",
+      "name": "atNorth",
+      "h": "7c01eb4fba"
+    },
+    {
+      "slug": "cologix",
+      "name": "Cologix",
+      "h": "ec3cf0005e"
+    },
+    {
+      "slug": "coreweave",
+      "name": "CoreWeave",
+      "h": "d8cbb16325"
+    },
+    {
+      "slug": "datavita",
+      "name": "DataVita",
+      "h": "f16c97a878"
+    },
+    {
+      "slug": "datavolt",
+      "name": "DataVolt",
+      "h": "8180971d24"
+    },
+    {
+      "slug": "ecodatacenter",
+      "name": "EcoDataCenter",
+      "h": "6ca94b76cc"
+    },
+    {
+      "slug": "edgeconnex",
+      "name": "EdgeConneX",
+      "h": "a0600e7d3d"
+    },
+    {
+      "slug": "keppel-data-centres",
+      "name": "Keppel Data Centres",
+      "h": "453f1eb404"
+    },
+    {
+      "slug": "khazna-data-centers",
+      "name": "Khazna Data Centers",
+      "h": "cd4a6a5077"
+    },
+    {
+      "slug": "lambda",
+      "name": "Lambda",
+      "h": "54f8a290f3"
+    },
+    {
+      "slug": "meta-platforms",
+      "name": "Meta Platforms",
+      "h": "1d253ea9f9"
+    },
+    {
+      "slug": "crusoe",
+      "name": "Crusoe",
+      "h": "3bdcfb643e"
+    },
+    {
+      "slug": "cyrusone",
+      "name": "CyrusOne",
+      "h": "e02545030e"
+    },
+    {
+      "slug": "data4",
+      "name": "Data4",
+      "h": "f4ebc47b01"
+    },
+    {
+      "slug": "elea-data-centers",
+      "name": "Elea Data Centers",
+      "h": "a132d2f8b3"
+    },
+    {
+      "slug": "green-mountain",
+      "name": "Green Mountain",
+      "h": "9719b1b202"
+    },
+    {
+      "slug": "internet-initiative-japan",
+      "name": "Internet Initiative Japan (IIJ)",
+      "h": "53ce052480"
+    },
+    {
+      "slug": "kao-data",
+      "name": "Kao Data",
+      "h": "2c8b527992"
+    },
+    {
+      "slug": "nebius",
+      "name": "Nebius",
+      "h": "0e9a3faa3d"
+    },
+    {
+      "slug": "nextdc",
+      "name": "NextDC",
+      "h": "0b4d7a8c51"
+    },
+    {
+      "slug": "nscale",
+      "name": "Nscale",
+      "h": "f923fc28db"
+    },
+    {
+      "slug": "nxera",
+      "name": "Nxera (Singtel)",
+      "h": "a35318e97d"
+    },
+    {
+      "slug": "nxtra-by-airtel",
+      "name": "Nxtra by Airtel",
+      "h": "13c801236f"
+    },
+    {
+      "slug": "odata",
+      "name": "ODATA",
+      "h": "8b12855e62"
+    },
+    {
+      "slug": "oracle-cloud-infrastructure",
+      "name": "Oracle Cloud Infrastructure",
+      "h": "9a295bca48"
+    },
+    {
+      "slug": "princeton-digital-group",
+      "name": "Princeton Digital Group",
+      "h": "b92b4e20f2"
+    },
+    {
+      "slug": "sabey-data-centers",
+      "name": "Sabey Data Centers",
+      "h": "4284eef8c4"
+    },
+    {
+      "slug": "sakura-internet",
+      "name": "Sakura Internet",
+      "h": "40c4da317f"
+    },
+    {
+      "slug": "scala-data-centers",
+      "name": "Scala Data Centers",
+      "h": "0e1227a1d4"
+    },
+    {
+      "slug": "sesterce",
+      "name": "Sesterce",
+      "h": "7778363c8c"
+    },
+    {
+      "slug": "sify-technologies",
+      "name": "Sify Technologies",
+      "h": "9c39eda0dd"
+    },
+    {
+      "slug": "softbank-corp",
+      "name": "SoftBank Corp",
+      "h": "901e003bdf"
+    },
+    {
+      "slug": "st-telemedia-global-data-centres",
+      "name": "ST Telemedia Global Data Centres",
+      "h": "f3df1dd48f"
+    },
+    {
+      "slug": "stack-infrastructure",
+      "name": "STACK Infrastructure",
+      "h": "3e16340828"
+    },
+    {
+      "slug": "switch",
+      "name": "Switch",
+      "h": "e26f9274a7"
+    },
+    {
+      "slug": "telehouse",
+      "name": "Telehouse (KDDI)",
+      "h": "a377686709"
+    },
+    {
+      "slug": "teraco",
+      "name": "Teraco",
+      "h": "d806b4196b"
+    },
+    {
+      "slug": "terawulf",
+      "name": "TeraWulf",
+      "h": "04d2404a97"
+    },
+    {
+      "slug": "vantage-data-centers",
+      "name": "Vantage Data Centers",
+      "h": "829d881a24"
+    },
+    {
+      "slug": "aws",
+      "name": "AWS",
+      "h": "4e13c86412"
+    },
+    {
+      "slug": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "h": "ff496fa189"
+    },
+    {
+      "slug": "google-cloud",
+      "name": "Google Cloud",
+      "h": "95b092241d"
+    },
+    {
+      "slug": "equinix",
+      "name": "Equinix",
+      "h": "4e917fea3b"
+    },
+    {
+      "slug": "digital-realty",
+      "name": "Digital Realty",
+      "h": "cc0f69bd80"
+    },
+    {
+      "slug": "applied-digital",
+      "name": "Applied Digital",
+      "h": "565a43a539"
+    },
+    {
+      "slug": "ascenty",
+      "name": "Ascenty",
+      "h": "7a87660d94"
+    },
+    {
+      "slug": "ctrls",
+      "name": "CtrlS",
+      "h": "4281b8d0a6"
+    },
+    {
+      "slug": "johnson-controls",
+      "name": "Johnson Controls",
+      "h": "eaa9ba3138"
+    },
+    {
+      "slug": "trane-technologies",
+      "name": "Trane Technologies",
+      "h": "941bd2c2ef"
+    },
+    {
+      "slug": "munters",
+      "name": "Munters",
+      "h": "5a53e310c9"
+    },
+    {
+      "slug": "wilo",
+      "name": "Wilo",
+      "h": "c4ef8acbc6"
+    },
+    {
+      "slug": "xylem",
+      "name": "Xylem",
+      "h": "febd3e629c"
+    },
+    {
+      "slug": "spx-cooling",
+      "name": "SPX Cooling",
+      "h": "b5c861bccd"
+    },
+    {
+      "slug": "kelvion",
+      "name": "Kelvion",
+      "h": "83c2c04615"
+    },
+    {
+      "slug": "intel",
+      "name": "Intel",
+      "h": "d1a8c6110c"
+    },
+    {
+      "slug": "amd",
+      "name": "AMD",
+      "h": "030b9799df"
+    },
+    {
+      "slug": "chilldyne",
+      "name": "Chilldyne",
+      "h": "9851b59ea8"
+    },
+    {
+      "slug": "axiom-solutions-international",
+      "name": "Axiom Solutions International",
+      "h": "321f2f91a9"
+    },
+    {
+      "slug": "asperitas",
+      "name": "Asperitas",
+      "h": "8927aea22e"
+    },
+    {
+      "slug": "clariant",
+      "name": "Clariant",
+      "h": "a7bd5f7ae0"
+    },
+    {
+      "slug": "engineered-fluids",
+      "name": "Engineered Fluids",
+      "h": "0f9a49d801"
+    },
+    {
+      "slug": "3m",
+      "name": "3M",
+      "h": "8e18f46a42"
+    },
+    {
+      "slug": "solstice-advanced-materials",
+      "name": "Solstice Advanced Materials",
+      "h": "7e4e4cacda"
+    },
+    {
+      "slug": "dwyeromega",
+      "name": "DwyerOmega",
+      "h": "0c46fb8c9f"
+    },
+    {
+      "slug": "ttk",
+      "name": "TTK",
+      "h": "9f66c7ec1c"
+    },
+    {
+      "slug": "cadence",
+      "name": "Cadence (6SigmaDCX)",
+      "h": "074d524198"
+    },
+    {
+      "slug": "siemens",
+      "name": "Siemens (Simcenter FloTHERM)",
+      "h": "afdfdc3308"
+    },
+    {
+      "slug": "aecom",
+      "name": "AECOM",
+      "h": "2e7824d12f"
+    },
+    {
+      "slug": "wsp",
+      "name": "WSP",
+      "h": "91a73b82fb"
+    },
+    {
+      "slug": "uptime-institute",
+      "name": "Uptime Institute",
+      "h": "157d7aec0c"
+    },
+    {
+      "slug": "ul-solutions",
+      "name": "UL Solutions",
+      "h": "2c02bfdd32"
+    },
+    {
+      "slug": "sgs",
+      "name": "SGS",
+      "h": "f50480d632"
+    },
+    {
+      "slug": "open-compute-project",
+      "name": "Open Compute Project (OCP)",
+      "h": "c8ede2c462"
+    },
+    {
+      "slug": "ashrae",
+      "name": "ASHRAE",
+      "h": "044d06bfda"
+    },
+    {
+      "slug": "iec",
+      "name": "IEC",
+      "h": "28cb202ab7"
+    },
+    {
+      "slug": "enterprise-singapore",
+      "name": "Enterprise Singapore",
+      "h": "7d2f8d28dd"
+    },
+    {
+      "slug": "auras-technology",
+      "name": "Auras Technology",
+      "h": "3f9ccc5659"
+    },
+    {
+      "slug": "gigabyte",
+      "name": "Gigabyte",
+      "h": "228ef255d7"
+    },
+    {
+      "slug": "certone-heat-solution",
+      "name": "Certone Heat Solution",
+      "h": "387d7cb1ac"
+    },
+    {
+      "slug": "allied",
+      "name": "Allied",
+      "h": "8c7564fd85"
+    },
+    {
+      "slug": "jiangnan-copper",
+      "name": "Jiangnan Copper",
+      "h": "8d7ea67fe0"
+    },
+    {
+      "slug": "jones-tech",
+      "name": "Jones Tech",
+      "h": "09d27bf7ba"
+    },
+    {
+      "slug": "huafon-aluminium",
+      "name": "Huafon Aluminium",
+      "h": "c9950c1e77"
+    },
+    {
+      "slug": "yonggui",
+      "name": "Yonggui",
+      "h": "5a906a5e61"
+    },
+    {
+      "slug": "yinlun",
+      "name": "Yinlun",
+      "h": "bbdc59bd3e"
+    },
+    {
+      "slug": "dingtong",
+      "name": "Dingtong",
+      "h": "40f4ec50b2"
+    },
+    {
+      "slug": "jinfu-technology",
+      "name": "Jinfu Technology",
+      "h": "04c06bc295"
+    },
+    {
+      "slug": "lingyi-itech",
+      "name": "Lingyi iTech",
+      "h": "5b61e3927f"
+    },
+    {
+      "slug": "cotran",
+      "name": "Cotran",
+      "h": "d6a9f735cd"
+    },
+    {
+      "slug": "chengtian-weiye",
+      "name": "Chengtian Weiye",
+      "h": "c5065f38aa"
+    },
+    {
+      "slug": "transtrue",
+      "name": "Transtrue",
+      "h": "ca8b1257d2"
+    },
+    {
+      "slug": "chuanhuan",
+      "name": "Chuanhuan",
+      "h": "69f27ecbf5"
+    },
+    {
+      "slug": "seagull",
+      "name": "Seagull",
+      "h": "77f3f4eb0c"
+    },
+    {
+      "slug": "hongsheng",
+      "name": "Hongsheng",
+      "h": "15ea6bde21"
+    },
+    {
+      "slug": "feilong",
+      "name": "Feilong",
+      "h": "c8faa05161"
+    },
+    {
+      "slug": "goaland",
+      "name": "Goaland",
+      "h": "82a835e5b0"
+    },
+    {
+      "slug": "canatal",
+      "name": "Canatal",
+      "h": "c8a4c063aa"
+    },
+    {
+      "slug": "tongfei",
+      "name": "Tongfei",
+      "h": "9b6ea65c26"
+    },
+    {
+      "slug": "caict",
+      "name": "CAICT",
+      "h": "65a2236b0b"
+    },
+    {
+      "slug": "huawei",
+      "name": "Huawei",
+      "h": "ee1ae502cd"
+    },
+    {
+      "slug": "inspur",
+      "name": "Inspur",
+      "h": "f1082bb29f"
+    },
+    {
+      "slug": "h3c",
+      "name": "H3C",
+      "h": "03aa3bb428"
+    },
+    {
+      "slug": "sugon",
+      "name": "Sugon",
+      "h": "254630aa6c"
+    },
+    {
+      "slug": "gds",
+      "name": "GDS",
+      "h": "d84d5644c3"
+    },
+    {
+      "slug": "vnet",
+      "name": "VNET",
+      "h": "d02cf676ba"
+    },
+    {
+      "slug": "alibaba-cloud",
+      "name": "Alibaba Cloud",
+      "h": "2b00a1e042"
+    },
+    {
+      "slug": "tencent-cloud",
+      "name": "Tencent Cloud",
+      "h": "2042c93944"
+    },
+    {
+      "slug": "china-mobile",
+      "name": "China Mobile",
+      "h": "38d1077f27"
+    },
+    {
+      "slug": "chindata",
+      "name": "Chindata",
+      "h": "c27289ac3b"
+    },
+    {
+      "slug": "zhengna-technology",
+      "name": "Zhengna Technology",
+      "h": "cea5ed0349"
+    },
+    {
+      "slug": "lianli",
+      "name": "Lianli (Shenzhen)",
+      "h": "ff1e2a00d1"
+    }
+  ]
+}

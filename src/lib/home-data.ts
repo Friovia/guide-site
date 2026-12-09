@@ -1,7 +1,9 @@
 // Numbers and formula rows the home page and its es/ar landings show. Computed here, never
 // typed into a page or a dictionary: the home page carried "97 companies · 16 segments" and
 // "4 tools" for weeks after the directory reached 355 companies and the configurator launched.
-import vendors from '~/data/vendors.json'
+// The company and segment counts come from data/counts.json, written at build time from the
+// directory: importing the directory itself (200 KB) put it in the script of every page.
+import counts from '~/data/counts.json'
 import nav from '~/data/nav.json'
 
 // The formula pages the home page lists: one formula per page, each with a live calculator.
@@ -24,8 +26,8 @@ export const FORMULAS: { path: string; title: string; formula: string; note: str
 const playgroundItems = nav.sections.find(s => s.id === 'playground')?.items ?? []
 
 export const homeCounts = {
-  companies: new Set(vendors.segments.flatMap(s => s.companies.map(c => c.name))).size,
-  segments: vendors.segments.length,
+  companies: (counts as { companies: number }).companies,
+  segments: (counts as { segments: number }).segments,
   formulas: FORMULAS.length,
   // Tool pages under /playground, plus the coolant-loop simulator that is not a page of its own.
   tools: playgroundItems.filter(i => i.path !== '/playground').length + 1,

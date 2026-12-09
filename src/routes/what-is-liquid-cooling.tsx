@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { LoopSim } from '~/components/LoopSim'
 import { PageToc } from '~/components/PageToc'
 
@@ -34,8 +34,8 @@ export const Route = createFileRoute('/what-is-liquid-cooling')({
     seo: { title: 'What is liquid cooling? (data center)', description: 'Direct-to-chip liquid cooling explained: cold plates, CDUs, manifolds, UQD quick disconnects and PG25 fluid — how the loop works and which standards apply.' },
     article: { title: 'What is liquid cooling?', description: 'Direct-to-chip liquid cooling explained without vendor spin.' },
     faq: faqs,
-    component: WhatIsPage,
   }),
+  component: withFaq(faqs, WhatIsPage),
 })
 
 function WhatIsPage() {
@@ -68,7 +68,7 @@ function WhatIsPage() {
       </p>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/rack-cabinet.png" alt="Liquid-cooled server rack with open side door showing coolant manifold and blue hoses" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/rack-cabinet.webp" width="1152" height="768" alt="Liquid-cooled server rack with open side door showing coolant manifold and blue hoses" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — A liquid-cooled rack: servers, vertical manifold, supply/return hoses. AI-generated illustration (Z-Image Turbo) — representative, not a specific product.</figcaption>
       </figure>
 
@@ -87,7 +87,7 @@ function WhatIsPage() {
       </figure>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/manifold-vert.png" alt="Vertical rack coolant manifold with blind-mate supply and return ports" loading="lazy" style={{ width:"100%", maxWidth:"560px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/manifold-vert.webp" width="1152" height="768" alt="Vertical rack coolant manifold with blind-mate supply and return ports" loading="lazy" style={{ width:"100%", maxWidth:"560px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 2</b> — The rack manifold: two headers and a column of blind-mate ports. AI-generated illustration (Z-Image Turbo) — representative, not a specific product.</figcaption>
       </figure>
 

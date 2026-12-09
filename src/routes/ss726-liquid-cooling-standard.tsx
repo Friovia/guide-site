@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -33,8 +33,8 @@ export const Route = createFileRoute('/ss726-liquid-cooling-standard')({
     seo: { title: 'SS 726:2026 liquid cooling standard', description: 'Singapore\'s SS 726:2026 "Liquid Cooling in Tropical Data Centres", explained from the official preview and launch release: verbatim scope and clause structure.' },
     article: { title: 'SS 726:2026 — tropical liquid cooling standard', description: 'The world\u2019s first tropical liquid cooling standard, explained from official sources.', datePublished: '2026-11-13', dateModified: '2026-11-13' },
     faq: faqs,
-    component: Ss726Page,
   }),
+  component: withFaq(faqs, Ss726Page),
 })
 
 function Ss726Page() {

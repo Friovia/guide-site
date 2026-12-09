@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -21,8 +21,8 @@ export const Route = createFileRoute('/site-survey')({
     seo: { title: 'Site survey: the six-point checklist', description: 'Six-point site survey before deploying a liquid-cooled cabinet: floor loading, electrical, heat egress, water, access, noise — each check linked to its formula.' },
     article: { title: 'Site survey — six-point checklist', description: 'Can this room host a liquid cabinet?', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: SiteSurveyPage,
   }),
+  component: withFaq(faqs, SiteSurveyPage),
 })
 
 function SiteSurveyPage() {

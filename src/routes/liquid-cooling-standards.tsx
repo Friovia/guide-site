@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/liquid-cooling-standards')({
     seo: { title: 'Liquid cooling standards explained', description: 'Four standard families for rack liquid cooling — OCP interconnects, ASHRAE W-classes, IEC 62368-1 safety, SS 726 tropical — and the buying checklist they imply.' },
     article: { title: 'Liquid cooling standards, explained', description: 'OCP, ASHRAE, IEC 62368-1 and SS 726 mapped to buying decisions.' },
     faq: faqs,
-    component: StandardsPage,
   }),
+  component: withFaq(faqs, StandardsPage),
 })
 
 function StandardsPage() {

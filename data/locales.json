@@ -64,7 +64,8 @@
         "contact": "Contact",
         "privacy": "Privacy",
         "terms": "Terms"
-      }
+      },
+      "coverAlt": "Cover image of the article"
     },
     "es": {
       "nav": {
@@ -142,7 +143,8 @@
         "contact": "Contacto",
         "privacy": "Privacidad",
         "terms": "Términos"
-      }
+      },
+      "coverAlt": "Imagen de portada del artículo"
     },
     "ar": {
       "nav": {
@@ -220,7 +222,8 @@
         "contact": "اتصل بنا",
         "privacy": "الخصوصية",
         "terms": "شروط الاستخدام"
-      }
+      },
+      "coverAlt": "صورة غلاف المقال"
     }
   }
 }

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -31,8 +31,8 @@ export const Route = createFileRoute('/liquid-cooling-fluids')({
     seo: { title: 'Liquid cooling fluids: PG25 vs PFAS', description: 'PG25 water-glycol vs immersion oils vs fluorinated fluids: PFAS regulation, 3M\'s exit, transport and disposal rules, and what a buyer should specify.' },
     article: { title: 'Liquid cooling fluids: PG25, oils and the PFAS problem', description: 'Fluid chemistry as a buying decision.' },
     faq: faqs,
-    component: FluidsPage,
   }),
+  component: withFaq(faqs, FluidsPage),
 })
 
 function FluidsPage() {

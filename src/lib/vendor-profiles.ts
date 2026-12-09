@@ -1,8 +1,14 @@
-// Per-vendor profile layer: types + lookups over data/vendor-profiles.json.
-// The directory (vendors.json) stays authoritative for segment membership and
-// the 98-row listing; profiles only deepen rows that already exist there.
-import profilesData from '~/data/vendor-profiles.json'
-import vendorsData from '~/data/vendors.json'
+// Per-vendor profile layer: types + a small index over data/vendor-profiles.json.
+// The directory (vendors.json) stays authoritative for segment membership and the
+// listing; profiles only deepen rows that already exist there.
+//
+// The full records are not bundled. Until 2026-12-09 they were — 1.26 MB of the script every
+// page loaded — because the profile route's loader and head need them at navigation time.
+// What this module reads is data/vendor-profiles-index.json (slug, company name and a content
+// hash per profile); a profile page loads the one record it shows through loadProfile().
+// The directory itself (vendors.json) is read through src/lib/directory.ts by the pages that
+// show it — not here, because this module is loaded with every page.
+import index from '~/data/vendor-profiles-index.json'
 
 export interface ProfileProductLine { name: string; note: string; source: string }
 export interface ProfileFact { year: string; text: string; source: string }
@@ -19,31 +25,37 @@ export interface VendorProfile {
   productLines?: ProfileProductLine[]
   facts?: ProfileFact[]
   ocp?: string
-  faq?: { q: string; a: string }[]
+  faq?: { q: string, a: string }[]
   placeholder?: boolean
 }
 
-// json import widens literals; assert through the declared shape once, here.
-export const profiles = profilesData.profiles as VendorProfile[]
+type ProfileIndexEntry = { slug: string; name: string; h: string }
+const entries = (index as { updated: string, profiles: ProfileIndexEntry[] }).profiles
+const bySlug = new Map(entries.map(e => [e.slug, e]))
+const byName = new Map(entries.map(e => [e.name, e]))
 
-export const profilesUpdated: string = profilesData.updated
+export const profilesUpdated: string = index.updated
 
-export function getProfile(slug: string): VendorProfile | undefined {
-  return profiles.find(p => p.slug === slug)
-}
+export const profileCount: number = entries.length
 
-/** Prerender URL truth — vite.config.ts and scripts/check-nav.mjs both derive from this list. */
-export const profilePaths = profiles.map(p => `/supply-chain/${p.slug}`)
-
-/** Directory-layer segment (label + sibling companies), or undefined for an unknown id. */
-export function segmentContext(id: string) {
-  const segs = vendorsData.segments as { id: string; label: string; note: string; companies: { name: string; source: string }[] }[]
-  return segs.find(s => s.id === id)
+/** The full record for one profile, or undefined for a slug that has none. On the server
+ *  (prerender) it comes from the bundled dataset; in the browser it is fetched — one small
+ *  file, addressed by its content hash so an edited record is never read from an old cache. */
+export async function loadProfile(slug: string): Promise<VendorProfile | undefined> {
+  if (import.meta.env.SSR) {
+    const data = (await import('~/data/vendor-profiles.json')).default
+    return (data.profiles as VendorProfile[]).find(p => p.slug === slug)
+  }
+  const entry = bySlug.get(slug)
+  if (!entry) return undefined
+  const res = await fetch(`/data/profiles/${encodeURIComponent(slug)}.json?v=${entry.h}`)
+  if (!res.ok) return undefined
+  return (await res.json()) as VendorProfile
 }
 
 /** Slug for a company name, if a profile page exists for it (drives the directory-table deep links). */
 export function profileSlugFor(name: string): string | undefined {
-  return profiles.find(p => p.name === name)?.slug
+  return byName.get(name)?.slug
 }
 
 /** Facts-policy rendering: NOT_FOUND → "not published" red light; absent field → row hidden. */

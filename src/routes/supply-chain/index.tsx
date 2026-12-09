@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { ChainCanvas } from '~/components/ChainCanvas'
 import data from '~/data/vendors.json'
-import { profileSlugFor, profiles } from '~/lib/vendor-profiles'
+import counts from '~/data/counts.json'
+import { profileSlugFor, profileCount } from '~/lib/vendor-profiles'
 import { PageToc } from '~/components/PageToc'
 
 // hq is one ISO 3166-1 alpha-2 code, or two joined by "/" when a company is dual-headquartered.
@@ -15,7 +16,9 @@ const segments = data.segments as DirectorySegment[]
 // A company active in several segments has a row in each table, so rows and
 // companies are counted separately.
 const rowCount = segments.reduce((n, s) => n + s.companies.length, 0)
-const companyCount = new Set(segments.flatMap(s => s.companies.map(c => c.name))).size
+// The search listing and the questions below are built when this module loads, with every
+// page: they take the directory's counts from data/counts.json, not from the directory itself.
+const companyCount = (counts as { companies: number }).companies
 const codesOf = (hq?: string | null) => (hq ?? '').split('/').filter(Boolean)
 const countries = [...new Set(segments.flatMap(s => s.companies.flatMap(c => codesOf(c.hq))))].sort()
 const regionName = (code: string) => {
@@ -26,7 +29,7 @@ const regionName = (code: string) => {
 const mailto = 'mailto:vendors@liquidcoolingguide.com'
   + '?subject=' + encodeURIComponent('Supply chain listing submission')
   + '&body=' + encodeURIComponent(
-    'Company: \nHQ (country): \nSegment (one of the ' + data.segments.length + ' on the page): \n'
+    'Company: \nHQ (country): \nSegment (one of the ' + counts.segments + ' on the page): \n'
     + 'Role in liquid cooling, one line: \nOfficial site URL: \n'
     + 'Source URL verifying it (product page / datasheet): \n\n'
     + '(Listings are free, editorially reviewed, and require a verifiable source.)',
@@ -51,15 +54,15 @@ export const Route = createFileRoute('/supply-chain/')({
   ...pageRoute({
     path: '/supply-chain',
     title: `Liquid cooling supply chain — ${companyCount} companies across the full chain`,
-    description: `Who makes what in data center liquid cooling: ${data.segments.length} segments from chips (NVIDIA, AMD, Intel) through cold plates and CDUs (CoolIT, Asetek, Vertiv, Motivair, Boyd), interconnects (Stäubli, CPC, nVent), fluids, heat rejection (BAC, EVAPCO, Alfa Laval) and liquid-cooled servers to the operators that buy them and the networks that reuse the heat — every entry linked to its official source.`,
+    description: `Who makes what in data center liquid cooling: ${counts.segments} segments from chips (NVIDIA, AMD, Intel) through cold plates and CDUs (CoolIT, Asetek, Vertiv, Motivair, Boyd), interconnects (Stäubli, CPC, nVent), fluids, heat rejection (BAC, EVAPCO, Alfa Laval) and liquid-cooled servers to the operators that buy them and the networks that reuse the heat — every entry linked to its official source.`,
     seo: {
       title: 'Liquid cooling supply chain map',
-      description: `Who makes what in liquid cooling: ${companyCount} companies in ${data.segments.length} segments, from chips and cold plates to CDUs, fluids, heat rejection and operators — every row sourced.`,
+      description: `Who makes what in liquid cooling: ${companyCount} companies in ${counts.segments} segments, from chips and cold plates to CDUs, fluids, heat rejection and operators — every row sourced.`,
     },
-    article: { title: 'Liquid cooling supply chain', description: 'The industry mapped upstream to downstream.', datePublished: '2026-10-08', dateModified: data.updated },
+    article: { title: 'Liquid cooling supply chain', description: 'The industry mapped upstream to downstream.', datePublished: '2026-10-08', dateModified: (counts as { updated: string }).updated },
     faq: faqs,
-    component: SupplyChainPage,
   }),
+  component: withFaq(faqs, SupplyChainPage),
 })
 
 function SupplyChainPage() {
@@ -85,10 +88,10 @@ function SupplyChainPage() {
       <p style={{ maxWidth:"680px" }}>
         The industry runs one chain: <b>chips create the heat → cold plates and CDUs capture and move it
         → couplings and racks hold it together → dry coolers and towers reject it → the facility pays for it</b>.{' '}
-        {companyCount} companies across {data.segments.length} segments, mapped below —
+        {companyCount} companies across {counts.segments} segments, mapped below —
         each entry links the company's official site; notes state its liquid-cooling role only.
         Where a row also carries a <b>proof</b> link, that page verifies the stated role.
-        {profiles.length > 0 && <> Companies with a <b>profile page</b> ({profiles.length} and growing) are linked in bold.</>}
+        {profileCount > 0 && <> Companies with a <b>profile page</b> ({profileCount} and growing) are linked in bold.</>}
       </p>
 
       <ChainCanvas />
@@ -162,7 +165,7 @@ function SupplyChainPage() {
       <div className="formula" style={{ fontSize:"13px", lineHeight:"1.9" }}>
         Company: ____<br />
         HQ (country): ____<br />
-        Segment (one of the {data.segments.length} above): ____<br />
+        Segment (one of the {counts.segments} above): ____<br />
         Role in liquid cooling, one line: ____<br />
         Official site URL: ____<br />
         Source URL verifying it (product page / datasheet): ____

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -31,8 +31,8 @@ export const Route = createFileRoute('/what-is-a-cdu')({
     seo: { title: 'What is a CDU? Coolant distribution unit', description: 'CDU explained: pumps, heat exchangers, TCS vs facility loops, in-rack, in-row and facility form factors, and liquid-to-air vs liquid-to-liquid trade-offs.' },
     article: { title: 'What is a CDU (coolant distribution unit)?', description: 'The component at the heart of rack liquid cooling.' },
     faq: faqs,
-    component: CduPage,
   }),
+  component: withFaq(faqs, CduPage),
 })
 
 function CduPage() {
@@ -57,7 +57,7 @@ function CduPage() {
       </div>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/cdu-inrow.png" alt="In-row coolant distribution unit in a data center aisle" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/cdu-inrow.webp" width="1152" height="768" alt="In-row coolant distribution unit in a data center aisle" loading="lazy" style={{ width:"100%", maxWidth:"640px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — An in-row CDU between racks: pumps, heat exchanger and controls behind one service panel. AI-generated illustration (Z-Image Turbo) — representative, not a specific product. For the real thing, see the TSUBAME3.0 photo below.</figcaption>
       </figure>
 

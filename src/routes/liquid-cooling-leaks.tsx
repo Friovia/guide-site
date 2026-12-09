@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/liquid-cooling-leaks')({
     seo: { title: 'Liquid cooling leak detection and risk', description: 'Where liquid cooling leaks happen (couplings, clamps, corrosion), how dripless UQD and blind-mate designs limit them, and the detection model to demand.' },
     article: { title: 'Liquid cooling leaks: risk, detection and response', description: 'Failure points, layered detection, and the questions to ask vendors.' },
     faq: faqs,
-    component: LeaksPage,
   }),
+  component: withFaq(faqs, LeaksPage),
 })
 
 function LeaksPage() {

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -29,8 +29,8 @@ export const Route = createFileRoute('/liquid-cooling-vs-air')({
     seo: { title: 'Liquid cooling vs air cooling', description: 'When liquid cooling becomes necessary, the 30 kW crossover myth, tropical derating physics, room AC load math, and what PUE comparisons actually assume.' },
     article: { title: 'Liquid cooling vs air: where the crossover really is', description: 'Physics-based guidance on choosing between air and liquid cooling for small server rooms.' },
     faq: faqs,
-    component: VsAirPage,
   }),
+  component: withFaq(faqs, VsAirPage),
 })
 
 function VsAirPage() {
@@ -55,7 +55,7 @@ function VsAirPage() {
       </div>
 
       <figure className="fig" style={{ marginInline:"0" }}>
-        <img src="/img/ai/dc-hall.png" alt="Data center hall with rows of tall server racks" loading="lazy" style={{ width:"100%", maxWidth:"680px", display:"block", border:"1px solid var(--rule)" }} />
+        <img src="/img/ai/dc-hall.webp" width="1152" height="768" alt="Data center hall with rows of tall server racks" loading="lazy" style={{ width:"100%", maxWidth:"680px", display:"block", border:"1px solid var(--rule)" }} />
         <figcaption><b>PLATE 1</b> — The room every kW has to leave: rack rows and the air that carries (or fails to carry) the heat. AI-generated illustration (Z-Image Turbo) — representative, not a specific facility.</figcaption>
       </figure>
 

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { SITE } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { AboutIndex } from '~/components/AboutIndex'
@@ -31,8 +31,8 @@ export const Route = createFileRoute('/about')({
     seo: { type: 'website' },
     webPage: { type: 'AboutPage', datePublished: '2026-12-09' },
     faq: faqs,
-    component: AboutPage,
   }),
+  component: withFaq(faqs, AboutPage),
 })
 
 function AboutPage() {

@@ -1,0 +1,6 @@
+{
+  "_note": "Derived from data/vendors.json by scripts/gen-derived-data.mjs (runs in every build) — do not edit by hand. Read by src/lib/home-data.ts and the supply-chain route.",
+  "companies": 355,
+  "segments": 18,
+  "updated": "2026-12-07"
+}

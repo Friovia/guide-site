@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -22,8 +22,8 @@ export const Route = createFileRoute('/floor-loading')({
     seo: { title: 'Data center floor loading (kN/m²)', description: 'Floor load = mass × 9.81 ÷ footprint: a 1,200 kg rack on 600 × 1,200 mm prints 16.4 kN/m², about 5× an office floor design load. Live calculator.' },
     article: { title: 'Floor loading', description: 'Can the building carry the rack?', datePublished: '2026-10-08', dateModified: '2026-10-08' },
     faq: faqs,
-    component: FloorPage,
   }),
+  component: withFaq(faqs, FloorPage),
 })
 
 function FloorPage() {

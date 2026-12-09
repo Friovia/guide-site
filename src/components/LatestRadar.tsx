@@ -14,7 +14,15 @@ const CHANS: Record<string, string> = {
 }
 const chanLabel = (c: string) => CHANS[c] ?? c.toUpperCase()
 
-export function LatestRadar({ label, more, limit = 6 }: { label: string; more: string; limit?: number }) {
+export function LatestRadar({ label, more, limit = 6, coverAlt = 'Cover image of the article' }: {
+  label: string
+  more: string
+  limit?: number
+  /** Text for a card's cover image. It says what the image is and no more: the image belongs to
+   *  the publisher, and the article's own title is printed right below it. It does not name the
+   *  publisher, because the source line of a news item is not always a publisher's name. */
+  coverAlt?: string
+}) {
   const [failed, setFailed] = useState<Set<string>>(new Set())
 
   // Curation: within a 21-day window prefer entries carrying real images (max slots),
@@ -40,7 +48,7 @@ export function LatestRadar({ label, more, limit = 6 }: { label: string; more: s
                 <div className={`rb-media ${it.channel}`}>
                   <img
                     src={it.image}
-                    alt=""
+                    alt={coverAlt}
                     loading="lazy"
                     referrerPolicy="no-referrer"
                     onError={() => setFailed(prev => { const n = new Set(prev); n.add(it.url); return n })}

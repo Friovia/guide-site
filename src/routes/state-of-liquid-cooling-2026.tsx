@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -25,8 +25,8 @@ export const Route = createFileRoute('/state-of-liquid-cooling-2026')({
       seo: { title: 'State of liquid cooling 2026', description: 'Liquid cooling in 2026: direct-to-chip is default above 30 kW, PG25 wins the fluid question after 3M\'s PFAS exit, standards consolidate and the tropics lead.' },
       article: { title: 'State of liquid cooling, 2026', description: 'The annual digest: what changed, and what we still could not find.', datePublished: '2026-10-08', dateModified: '2026-10-12' },
     faq: faqs,
-    component: State2026Page,
   }),
+  component: withFaq(faqs, State2026Page),
 })
 
 function State2026Page() {

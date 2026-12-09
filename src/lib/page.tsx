@@ -18,8 +18,7 @@ export function pageRoute(o: {
   /** Information pages (about, corrections, contact, privacy, terms): a WebPage-type node
    *  instead of a TechArticle, named and described like the page itself. */
   webPage?: { type?: WebPageType; datePublished?: string; dateModified?: string; mainEntity?: Record<string, unknown> }
-  faq?: { q: string; a: string }[]
-  component: FC
+  faq?: { q: string, a: string }[]
 }) {
   const dates = pageDate(o.path)
   const nodes = [
@@ -51,9 +50,19 @@ export function pageRoute(o: {
       }),
       ...jsonLdHead(...nodes),
     }),
-    // A page with questions prints them below its own content, from the same array.
-    component: o.faq?.length
-      ? () => <><o.component /><FaqSection faqs={o.faq} /></>
-      : o.component,
   }
+}
+
+/** A page's component followed by its questions — the same array that feeds the FAQPage
+ *  structured data, so the markup and the page can never diverge. A route passes the result as
+ *  its `component` property: `component: withFaq(faqs, Page)`, or the page itself when it has
+ *  no questions.
+ *
+ *  The component has to be written there, not inside `...pageRoute()`. The router's code
+ *  splitter moves a page's component out of the main script only when it can see the route's
+ *  `component` property; one hidden in a spread is invisible to it, and until 2026-12-09 that
+ *  kept every page's component — and whatever it imported — in the script every page loaded. */
+export function withFaq(faq: { q: string, a: string }[] | undefined, Page: FC): FC {
+  if (!faq?.length) return Page
+  return () => <><Page /><FaqSection faqs={faq} /></>
 }

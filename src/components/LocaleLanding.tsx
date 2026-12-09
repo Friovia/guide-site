@@ -61,7 +61,7 @@ export function LocaleLanding({ locale }: { locale: string }): ReactNode {
           </div>
         </div>
 
-        <LatestRadar label={s.radarLabel} more={s.radarMore} />
+        <LatestRadar label={s.radarLabel} more={s.radarMore} coverAlt={s.coverAlt} />
 
         <div className="feat-band">
           <div className="feat">

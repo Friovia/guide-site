@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { pageRoute } from '~/lib/page'
+import { pageRoute, withFaq } from '~/lib/page'
 import { PageToc } from '~/components/PageToc'
 
 const faqs = [
@@ -31,8 +31,8 @@ export const Route = createFileRoute('/liquid-cooling-cost')({
     seo: { title: 'What drives liquid cooling cost?', description: 'Why nobody publishes liquid cooling prices: the cost stack (capacity, architecture, redundancy, monitoring, install) and how to get comparable quotes.' },
     article: { title: 'What drives the cost of liquid cooling?', description: 'The cost stack and fair quote comparison.' },
     faq: faqs,
-    component: CostPage,
   }),
+  component: withFaq(faqs, CostPage),
 })
 
 function CostPage() {
