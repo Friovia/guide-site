@@ -5,6 +5,10 @@ import { AppShell } from '~/components/AppShell'
 import { UiProvider, useLocaleCode } from '~/lib/i18n'
 import { NotFoundPage } from '~/components/NotFound'
 import appCss from '~/app.css?url'
+// The two body typefaces are asked for before the stylesheet has been read, so they arrive with
+// the first paint instead of swapping in later and moving the text.
+import interUrl from '../../assets/fonts/inter-latin-wght.woff2?url'
+import monoUrl from '../../assets/fonts/ibm-plex-mono-400-latin.woff2?url'
 
 export const Route = createRootRoute({
   head: () => ({
@@ -17,14 +21,11 @@ export const Route = createRootRoute({
       },
     ],
     links: [
+      // Fonts are fetched in CORS mode even from the same origin; the preload has to match.
+      { rel: 'preload', as: 'font', type: 'font/woff2', href: interUrl, crossOrigin: 'anonymous' },
+      { rel: 'preload', as: 'font', type: 'font/woff2', href: monoUrl, crossOrigin: 'anonymous' },
       { rel: 'stylesheet', href: appCss },
       { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-      { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-      { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: '' },
-      {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap',
-      },
     ],
     ...jsonLdHead(webSiteJsonLd()),
   }),

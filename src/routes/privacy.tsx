@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: 'Does the Liquid Cooling Guide track its visitors?',
-    a: 'Not itself. The pages contain no analytics, advertising or tracking script. Requests for pages go to the hosting provider, requests for the typefaces go to Google Fonts, and requests for news cover images go to each publisher’s server.',
+    a: 'Not itself. The pages contain no analytics, advertising or tracking script. Requests for pages go to the hosting provider, and requests for news cover images go to each publisher’s server.',
   },
   {
     q: 'Are the numbers typed into the calculators saved or sent anywhere?',
@@ -22,7 +22,7 @@ export const Route = createFileRoute('/privacy')({
   ...pageRoute({
     path: '/privacy',
     title: 'Privacy policy',
-    description: 'What the Liquid Cooling Guide collects — no cookies, no tracking scripts, no forms — and what its host, Google Fonts and news publishers can see.',
+    description: 'What the Liquid Cooling Guide collects — no cookies, no tracking scripts, no forms — and what its host and news publishers can see.',
     seo: { type: 'website' },
     webPage: { datePublished: '2026-12-09' },
     faq: faqs,
@@ -54,7 +54,6 @@ function PrivacyPage() {
       <h2>What other parties can see</h2>
       <ul>
         <li><b>The host.</b> The pages are delivered by Cloudflare. Like any hosting provider, it processes each request — including the IP address and the browser type — to send the page and to protect the site.</li>
-        <li><b>Fonts.</b> The typefaces are loaded from Google Fonts, so Google receives the requests for those files.</li>
         <li><b>News cover images.</b> The <a href="/news/">industry radar</a> shows publishers’ cover images. Each one is loaded from that publisher’s own server, which sees the request. The images are not copied to this site.</li>
         <li><b>Linked sites.</b> Pages link to manufacturers, standards bodies and news publishers. Those sites have their own policies.</li>
       </ul>
@@ -69,8 +68,8 @@ function PrivacyPage() {
 
       <h2>Visitor choices</h2>
       <p style={{ maxWidth: '680px' }}>
-        Nothing has to be accepted to read this site. To avoid the font and image requests named
-        above, block them in the browser; the pages work without them.
+        Nothing has to be accepted to read this site. To avoid the image requests named above,
+        block them in the browser; the pages work without them.
       </p>
 
       <h2>The rest of this section</h2>
