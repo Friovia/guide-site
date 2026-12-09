@@ -220,6 +220,17 @@ function Footer() {
         ) : (
           <span><br /><Link to="/changelog/">Changelog</Link> · data v{meta.version}.</span>
         )}
+        {/* The section that says who publishes the site and how it is made, linked from every
+            page: the place a reader (and a search engine) looks for an about, contact and
+            policy page. Labels come from the locale data; the pages themselves are English. */}
+        <nav className="flinks" aria-label={ui.trust.label}>
+          <Link to="/about/" hrefLang="en">{ui.trust.about}</Link>
+          <Link to="/methodology/" hrefLang="en">{ui.trust.methodology}</Link>
+          <Link to="/corrections/" hrefLang="en">{ui.trust.corrections}</Link>
+          <Link to="/contact/" hrefLang="en">{ui.trust.contact}</Link>
+          <Link to="/privacy/" hrefLang="en">{ui.trust.privacy}</Link>
+          <Link to="/terms/" hrefLang="en">{ui.trust.terms}</Link>
+        </nav>
       </div>
     </footer>
   )

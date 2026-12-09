@@ -55,7 +55,16 @@
           "a": "With What is liquid cooling, then What is a CDU. Every formula that has a live calculator is indexed on the engineering hub, and the playground lets you move the numbers instead of reading about them."
         }
       ],
-      "faqTitle": "Questions and answers"
+      "faqTitle": "Questions and answers",
+      "trust": {
+        "label": "About this site",
+        "about": "About",
+        "methodology": "How this guide is made",
+        "corrections": "Corrections",
+        "contact": "Contact",
+        "privacy": "Privacy",
+        "terms": "Terms"
+      }
     },
     "es": {
       "nav": {
@@ -124,7 +133,16 @@
           "a": "Por «¿Qué es la refrigeración líquida?» y luego por «¿Qué es una CDU?». Todas las fórmulas con calculadora están indexadas en la sección de ingeniería, y el playground permite mover los números en lugar de solo leerlos."
         }
       ],
-      "faqTitle": "Preguntas y respuestas"
+      "faqTitle": "Preguntas y respuestas",
+      "trust": {
+        "label": "Acerca de este sitio",
+        "about": "Acerca de",
+        "methodology": "Cómo se hace esta guía",
+        "corrections": "Correcciones",
+        "contact": "Contacto",
+        "privacy": "Privacidad",
+        "terms": "Términos"
+      }
     },
     "ar": {
       "nav": {
@@ -193,7 +211,16 @@
           "a": "ابدأ بصفحة «ما هو التبريد السائل» ثم «ما هو CDU». كل صيغة مع آلة حاسبة مفهرسة في قسم الهندسة، وتتيح لك ساحة التجربة تحريك الأرقام بدل الاكتفاء بقراءتها."
         }
       ],
-      "faqTitle": "أسئلة وأجوبة"
+      "faqTitle": "أسئلة وأجوبة",
+      "trust": {
+        "label": "عن هذا الموقع",
+        "about": "من نحن",
+        "methodology": "كيف نُعدّ هذا الدليل",
+        "corrections": "التصحيحات",
+        "contact": "اتصل بنا",
+        "privacy": "الخصوصية",
+        "terms": "شروط الاستخدام"
+      }
     }
   }
 }

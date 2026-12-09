@@ -1,9 +1,13 @@
 {
   "_note": "Per-route content dates, generated from git history by scripts/page-dates.mjs — do not edit by hand; re-run the script. Read by src/lib/page-dates.ts and scripts/gen-sitemap.mjs.",
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "pages": {
     "/": {
       "modified": "2026-12-08"
+    },
+    "/about": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
     },
     "/approach-temperature": {
       "published": "2026-10-08",
@@ -11,7 +15,7 @@
     },
     "/ar": {
       "published": "2026-11-09",
-      "modified": "2026-12-08"
+      "modified": "2026-12-09"
     },
     "/ashrae-w-classes": {
       "published": "2026-10-08",
@@ -21,7 +25,7 @@
       "modified": "2026-12-08"
     },
     "/changelog": {
-      "modified": "2026-12-08"
+      "modified": "2026-12-09"
     },
     "/cold-plate-vs-immersion": {
       "modified": "2026-11-17"
@@ -30,9 +34,17 @@
       "published": "2026-10-08",
       "modified": "2026-11-17"
     },
+    "/contact": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
+    },
     "/coolant-flow-rate": {
       "published": "2026-10-08",
       "modified": "2026-11-17"
+    },
+    "/corrections": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
     },
     "/engineering": {
       "published": "2026-11-13",
@@ -40,7 +52,7 @@
     },
     "/es": {
       "published": "2026-11-09",
-      "modified": "2026-12-08"
+      "modified": "2026-12-09"
     },
     "/floor-loading": {
       "published": "2026-10-08",
@@ -86,6 +98,10 @@
       "published": "2026-10-08",
       "modified": "2026-11-17"
     },
+    "/methodology": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
+    },
     "/news": {
       "published": "2026-10-08",
       "modified": "2026-12-08"
@@ -113,6 +129,10 @@
     "/pressure-drop": {
       "published": "2026-10-08",
       "modified": "2026-11-17"
+    },
+    "/privacy": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
     },
     "/pue-math": {
       "published": "2026-10-08",
@@ -152,6 +172,10 @@
     "/tdp-to-rack-kw": {
       "published": "2026-10-08",
       "modified": "2026-12-07"
+    },
+    "/terms": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09"
     },
     "/uqd-quick-disconnects": {
       "published": "2026-10-08",

@@ -258,6 +258,8 @@ figcaption b, .figcap b { color: var(--cool); font-weight: 500; }
 
 footer.site { border-top: 1px solid var(--line); margin-top: 80px; padding: 22px 0; color: var(--text2); font-size: 13px; font-family: var(--sans); }
 footer.site .container::before { content: "LIQUID COOLING GUIDE — INDEPENDENT REFERENCE"; display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em; color: var(--text2); margin-bottom: 6px; }
+/* Footer: the "About this site" pages, linked from every page */
+footer.site .flinks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 

@@ -7,6 +7,11 @@ export const SITE = {
   url: 'https://liquidcoolingguide.com',
   name: 'Liquid Cooling Guide',
   tagline: 'Independent guide to liquid cooling for micro data centers',
+  /** The company that publishes the guide, and how its pages call the people who work on it.
+   *  Spelled here once: the brand may be renamed, so pages import these instead of writing it. */
+  publisher: 'Friovia',
+  team: 'the Friovia team',
+  publisherUrl: 'https://friovia.com',
   /** Where vendor listings and corrections go. */
   contact: 'vendors@liquidcoolingguide.com',
 }
@@ -84,6 +89,34 @@ export function articleJsonLd(o: { path: string; title: string; description: str
     dateModified: o.dateModified ?? '2026-09-09',
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  }
+}
+
+export type WebPageType = 'WebPage' | 'AboutPage' | 'ContactPage'
+
+/** The information pages (about, methodology, corrections, contact, privacy, terms) are not
+ *  TechArticles. Their dates come from data/page-dates.json the same way the articles' do. */
+export function webPageJsonLd(o: {
+  path: string
+  title: string
+  description: string
+  type?: WebPageType
+  datePublished?: string
+  dateModified?: string
+  /** The page's subject, when schema.org asks for one (ContactPage → the organization to contact). */
+  mainEntity?: Record<string, unknown>
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': o.type ?? 'WebPage',
+    name: o.title,
+    description: o.description,
+    url: canonicalUrl(o.path),
+    ...(o.mainEntity ? { mainEntity: o.mainEntity } : {}),
+    ...(o.datePublished ? { datePublished: o.datePublished } : {}),
+    ...(o.dateModified ? { dateModified: o.dateModified } : {}),
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: SITE.publisher, url: SITE.publisherUrl },
   }
 }
 

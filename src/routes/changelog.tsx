@@ -41,6 +41,11 @@ function ChangelogPage() {
 
       <PageToc />
 
+      <h2 style={{ marginTop: 24 }}>2026-12-09</h2>
+      <ul>
+        <li><b>About this site</b>: six new pages say who publishes the guide and how it is made — <a href="/about/">About</a>, <a href="/methodology/">how this guide is made</a> (which sources count, what happens when a figure is not published, how AI is used, how the radar is collected), <a href="/corrections/">corrections</a>, <a href="/contact/">contact</a>, <a href="/privacy/">privacy</a> and <a href="/terms/">terms</a>. They are linked from the footer of every page, listed in the navigation and described in llms.txt. No existing page changed beyond the footer, the navigation and this log.</li>
+      </ul>
+
       <h2 style={{ marginTop: 24 }}>2026-12-08</h2>
       <ul>
         <li><b>Sidebar on inner pages</b>: arriving on an inner page from a search engine or a shared link left the sidebar with every channel collapsed. The address that serves a page ends with a slash and the sidebar compared it with the navigation list without one, so once the page became interactive nothing counted as the current page and the channel that stood open in the static HTML closed. Vendor profiles (under /supply-chain/), which sit beneath the map rather than beside it, never opened a channel at all. The comparison ignores the slash now.</li>

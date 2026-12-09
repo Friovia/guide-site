@@ -279,6 +279,42 @@
           "desc": "1.1× rule with verdicts and margin"
         }
       ]
+    },
+    {
+      "id": "about",
+      "label": "About this site",
+      "items": [
+        {
+          "path": "/about",
+          "title": "About",
+          "desc": "Who publishes the guide, why it exists, how it is funded"
+        },
+        {
+          "path": "/methodology",
+          "title": "How this guide is made",
+          "desc": "Sources, verification, AI assistance, freshness"
+        },
+        {
+          "path": "/corrections",
+          "title": "Corrections",
+          "desc": "How to report an error and what happens next"
+        },
+        {
+          "path": "/contact",
+          "title": "Contact",
+          "desc": "Listings, corrections, translation, press — one address"
+        },
+        {
+          "path": "/privacy",
+          "title": "Privacy",
+          "desc": "No cookies, no tracking scripts, no forms"
+        },
+        {
+          "path": "/terms",
+          "title": "Terms",
+          "desc": "Content and code licenses, no warranty"
+        }
+      ]
     }
   ]
 }

@@ -10,6 +10,15 @@ Locales:
   - [Español](https://liquidcoolingguide.com/es/): es landing page (localized hero, toolbar and directory navigation).
   - [العربية](https://liquidcoolingguide.com/ar/): ar landing page (localized hero, toolbar and directory navigation, RTL).
 
+About this site:
+
+- [About](https://liquidcoolingguide.com/about/): who publishes the guide (Friovia, a liquid-cooling cabinet maker), why it exists, how it is funded, and the conflict of interest stated plainly — no advertising, no paid listings, and the publisher's own entry follows the same rules as its competitors'.
+- [How this guide is made](https://liquidcoolingguide.com/methodology/): the facts policy — which sources count (manufacturer pages, standards, official announcements), a missing figure is marked rather than estimated, drafts are assembled with AI assistance and reviewed against their sources, the industry radar is collected by a script, and every page carries a last-modified date from the public repository.
+- [Corrections](https://liquidcoolingguide.com/corrections/): how to report an error (page, sentence, source), what gets corrected, how changes are recorded, and what will not be changed.
+- [Contact](https://liquidcoolingguide.com/contact/): one address for vendor listings, corrections, translation help and press; what to include in each case.
+- [Privacy](https://liquidcoolingguide.com/privacy/): no cookies, no tracking scripts, no forms; what the host, Google Fonts and news publishers can see; how email is handled.
+- [Terms](https://liquidcoolingguide.com/terms/): content under CC BY-SA 4.0, code under Apache-2.0, no warranty, and what the calculators are for.
+
 Radar:
 
 - [Industry radar](https://liquidcoolingguide.com/news/): dated items across technology, products, investment and standards — every entry links to its source — plus the curated milestone timeline (STULZ×CoolIT 2017, ASHRAE W-classes 2019, 3M PFAS exit 2022-2025, GB200-era racks and ORv3 2024, SS 726:2026).

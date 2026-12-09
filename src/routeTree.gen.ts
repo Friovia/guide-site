@@ -11,13 +11,16 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as R404RouteImport } from './routes/404'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as ApproachTemperatureRouteImport } from './routes/approach-temperature'
 import { Route as AshraeWClassesRouteImport } from './routes/ashrae-w-classes'
 import { Route as CabinetComparisonRouteImport } from './routes/cabinet-comparison'
 import { Route as ChangelogRouteImport } from './routes/changelog'
 import { Route as ColdPlateVsImmersionRouteImport } from './routes/cold-plate-vs-immersion'
 import { Route as CommissioningRouteImport } from './routes/commissioning'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CoolantFlowRateRouteImport } from './routes/coolant-flow-rate'
+import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as EngineeringRouteImport } from './routes/engineering'
 import { Route as FloorLoadingRouteImport } from './routes/floor-loading'
 import { Route as GlossaryRouteImport } from './routes/glossary'
@@ -32,9 +35,11 @@ import { Route as LiquidCoolingVsAirRouteImport } from './routes/liquid-cooling-
 import { Route as LiquidReadyServersRouteImport } from './routes/liquid-ready-servers'
 import { Route as LiquidToAirVsLiquidToLiquidRouteImport } from './routes/liquid-to-air-vs-liquid-to-liquid'
 import { Route as MaintenanceScheduleRouteImport } from './routes/maintenance-schedule'
+import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as Orv3ManifoldRouteImport } from './routes/orv3-manifold'
 import { Route as PressureDropRouteImport } from './routes/pressure-drop'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PueMathRouteImport } from './routes/pue-math'
 import { Route as RfqScopeChecklistRouteImport } from './routes/rfq-scope-checklist'
 import { Route as RoomAcLoadRouteImport } from './routes/room-ac-load'
@@ -43,6 +48,7 @@ import { Route as SiteSurveyRouteImport } from './routes/site-survey'
 import { Route as Ss726LiquidCoolingStandardRouteImport } from './routes/ss726-liquid-cooling-standard'
 import { Route as StateOfLiquidCooling2026RouteImport } from './routes/state-of-liquid-cooling-2026'
 import { Route as TdpToRackKwRouteImport } from './routes/tdp-to-rack-kw'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as UqdQuickDisconnectsRouteImport } from './routes/uqd-quick-disconnects'
 import { Route as WetBulbFreeCoolingRouteImport } from './routes/wet-bulb-free-cooling'
 import { Route as WhatIsACduRouteImport } from './routes/what-is-a-cdu'
@@ -67,6 +73,11 @@ const IndexRoute = IndexRouteImport.update({
 const R404Route = R404RouteImport.update({
   id: '/404',
   path: '/404',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApproachTemperatureRoute = ApproachTemperatureRouteImport.update({
@@ -99,9 +110,19 @@ const CommissioningRoute = CommissioningRouteImport.update({
   path: '/commissioning',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CoolantFlowRateRoute = CoolantFlowRateRouteImport.update({
   id: '/coolant-flow-rate',
   path: '/coolant-flow-rate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CorrectionsRoute = CorrectionsRouteImport.update({
+  id: '/corrections',
+  path: '/corrections',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EngineeringRoute = EngineeringRouteImport.update({
@@ -176,6 +197,11 @@ const MaintenanceScheduleRoute = MaintenanceScheduleRouteImport.update({
   path: '/maintenance-schedule',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MethodologyRoute = MethodologyRouteImport.update({
+  id: '/methodology',
+  path: '/methodology',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NewsRoute = NewsRouteImport.update({
   id: '/news',
   path: '/news',
@@ -189,6 +215,11 @@ const Orv3ManifoldRoute = Orv3ManifoldRouteImport.update({
 const PressureDropRoute = PressureDropRouteImport.update({
   id: '/pressure-drop',
   path: '/pressure-drop',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PueMathRoute = PueMathRouteImport.update({
@@ -231,6 +262,11 @@ const StateOfLiquidCooling2026Route =
 const TdpToRackKwRoute = TdpToRackKwRouteImport.update({
   id: '/tdp-to-rack-kw',
   path: '/tdp-to-rack-kw',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const UqdQuickDisconnectsRoute = UqdQuickDisconnectsRouteImport.update({
@@ -312,13 +348,16 @@ const SupplyChainReport2026Route = SupplyChainReport2026RouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/404': typeof R404Route
+  '/about': typeof AboutRoute
   '/approach-temperature': typeof ApproachTemperatureRoute
   '/ashrae-w-classes': typeof AshraeWClassesRoute
   '/cabinet-comparison': typeof CabinetComparisonRoute
   '/changelog': typeof ChangelogRoute
   '/cold-plate-vs-immersion': typeof ColdPlateVsImmersionRoute
   '/commissioning': typeof CommissioningRoute
+  '/contact': typeof ContactRoute
   '/coolant-flow-rate': typeof CoolantFlowRateRoute
+  '/corrections': typeof CorrectionsRoute
   '/engineering': typeof EngineeringRoute
   '/floor-loading': typeof FloorLoadingRoute
   '/glossary': typeof GlossaryRoute
@@ -333,9 +372,11 @@ export interface FileRoutesByFullPath {
   '/liquid-ready-servers': typeof LiquidReadyServersRoute
   '/liquid-to-air-vs-liquid-to-liquid': typeof LiquidToAirVsLiquidToLiquidRoute
   '/maintenance-schedule': typeof MaintenanceScheduleRoute
+  '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/orv3-manifold': typeof Orv3ManifoldRoute
   '/pressure-drop': typeof PressureDropRoute
+  '/privacy': typeof PrivacyRoute
   '/pue-math': typeof PueMathRoute
   '/rfq-scope-checklist': typeof RfqScopeChecklistRoute
   '/room-ac-load': typeof RoomAcLoadRoute
@@ -344,6 +385,7 @@ export interface FileRoutesByFullPath {
   '/ss726-liquid-cooling-standard': typeof Ss726LiquidCoolingStandardRoute
   '/state-of-liquid-cooling-2026': typeof StateOfLiquidCooling2026Route
   '/tdp-to-rack-kw': typeof TdpToRackKwRoute
+  '/terms': typeof TermsRoute
   '/uqd-quick-disconnects': typeof UqdQuickDisconnectsRoute
   '/wet-bulb-free-cooling': typeof WetBulbFreeCoolingRoute
   '/what-is-a-cdu': typeof WhatIsACduRoute
@@ -363,13 +405,16 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/404': typeof R404Route
+  '/about': typeof AboutRoute
   '/approach-temperature': typeof ApproachTemperatureRoute
   '/ashrae-w-classes': typeof AshraeWClassesRoute
   '/cabinet-comparison': typeof CabinetComparisonRoute
   '/changelog': typeof ChangelogRoute
   '/cold-plate-vs-immersion': typeof ColdPlateVsImmersionRoute
   '/commissioning': typeof CommissioningRoute
+  '/contact': typeof ContactRoute
   '/coolant-flow-rate': typeof CoolantFlowRateRoute
+  '/corrections': typeof CorrectionsRoute
   '/engineering': typeof EngineeringRoute
   '/floor-loading': typeof FloorLoadingRoute
   '/glossary': typeof GlossaryRoute
@@ -384,9 +429,11 @@ export interface FileRoutesByTo {
   '/liquid-ready-servers': typeof LiquidReadyServersRoute
   '/liquid-to-air-vs-liquid-to-liquid': typeof LiquidToAirVsLiquidToLiquidRoute
   '/maintenance-schedule': typeof MaintenanceScheduleRoute
+  '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/orv3-manifold': typeof Orv3ManifoldRoute
   '/pressure-drop': typeof PressureDropRoute
+  '/privacy': typeof PrivacyRoute
   '/pue-math': typeof PueMathRoute
   '/rfq-scope-checklist': typeof RfqScopeChecklistRoute
   '/room-ac-load': typeof RoomAcLoadRoute
@@ -395,6 +442,7 @@ export interface FileRoutesByTo {
   '/ss726-liquid-cooling-standard': typeof Ss726LiquidCoolingStandardRoute
   '/state-of-liquid-cooling-2026': typeof StateOfLiquidCooling2026Route
   '/tdp-to-rack-kw': typeof TdpToRackKwRoute
+  '/terms': typeof TermsRoute
   '/uqd-quick-disconnects': typeof UqdQuickDisconnectsRoute
   '/wet-bulb-free-cooling': typeof WetBulbFreeCoolingRoute
   '/what-is-a-cdu': typeof WhatIsACduRoute
@@ -415,13 +463,16 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/404': typeof R404Route
+  '/about': typeof AboutRoute
   '/approach-temperature': typeof ApproachTemperatureRoute
   '/ashrae-w-classes': typeof AshraeWClassesRoute
   '/cabinet-comparison': typeof CabinetComparisonRoute
   '/changelog': typeof ChangelogRoute
   '/cold-plate-vs-immersion': typeof ColdPlateVsImmersionRoute
   '/commissioning': typeof CommissioningRoute
+  '/contact': typeof ContactRoute
   '/coolant-flow-rate': typeof CoolantFlowRateRoute
+  '/corrections': typeof CorrectionsRoute
   '/engineering': typeof EngineeringRoute
   '/floor-loading': typeof FloorLoadingRoute
   '/glossary': typeof GlossaryRoute
@@ -436,9 +487,11 @@ export interface FileRoutesById {
   '/liquid-ready-servers': typeof LiquidReadyServersRoute
   '/liquid-to-air-vs-liquid-to-liquid': typeof LiquidToAirVsLiquidToLiquidRoute
   '/maintenance-schedule': typeof MaintenanceScheduleRoute
+  '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/orv3-manifold': typeof Orv3ManifoldRoute
   '/pressure-drop': typeof PressureDropRoute
+  '/privacy': typeof PrivacyRoute
   '/pue-math': typeof PueMathRoute
   '/rfq-scope-checklist': typeof RfqScopeChecklistRoute
   '/room-ac-load': typeof RoomAcLoadRoute
@@ -447,6 +500,7 @@ export interface FileRoutesById {
   '/ss726-liquid-cooling-standard': typeof Ss726LiquidCoolingStandardRoute
   '/state-of-liquid-cooling-2026': typeof StateOfLiquidCooling2026Route
   '/tdp-to-rack-kw': typeof TdpToRackKwRoute
+  '/terms': typeof TermsRoute
   '/uqd-quick-disconnects': typeof UqdQuickDisconnectsRoute
   '/wet-bulb-free-cooling': typeof WetBulbFreeCoolingRoute
   '/what-is-a-cdu': typeof WhatIsACduRoute
@@ -468,13 +522,16 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/404'
+    | '/about'
     | '/approach-temperature'
     | '/ashrae-w-classes'
     | '/cabinet-comparison'
     | '/changelog'
     | '/cold-plate-vs-immersion'
     | '/commissioning'
+    | '/contact'
     | '/coolant-flow-rate'
+    | '/corrections'
     | '/engineering'
     | '/floor-loading'
     | '/glossary'
@@ -489,9 +546,11 @@ export interface FileRouteTypes {
     | '/liquid-ready-servers'
     | '/liquid-to-air-vs-liquid-to-liquid'
     | '/maintenance-schedule'
+    | '/methodology'
     | '/news'
     | '/orv3-manifold'
     | '/pressure-drop'
+    | '/privacy'
     | '/pue-math'
     | '/rfq-scope-checklist'
     | '/room-ac-load'
@@ -500,6 +559,7 @@ export interface FileRouteTypes {
     | '/ss726-liquid-cooling-standard'
     | '/state-of-liquid-cooling-2026'
     | '/tdp-to-rack-kw'
+    | '/terms'
     | '/uqd-quick-disconnects'
     | '/wet-bulb-free-cooling'
     | '/what-is-a-cdu'
@@ -519,13 +579,16 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/404'
+    | '/about'
     | '/approach-temperature'
     | '/ashrae-w-classes'
     | '/cabinet-comparison'
     | '/changelog'
     | '/cold-plate-vs-immersion'
     | '/commissioning'
+    | '/contact'
     | '/coolant-flow-rate'
+    | '/corrections'
     | '/engineering'
     | '/floor-loading'
     | '/glossary'
@@ -540,9 +603,11 @@ export interface FileRouteTypes {
     | '/liquid-ready-servers'
     | '/liquid-to-air-vs-liquid-to-liquid'
     | '/maintenance-schedule'
+    | '/methodology'
     | '/news'
     | '/orv3-manifold'
     | '/pressure-drop'
+    | '/privacy'
     | '/pue-math'
     | '/rfq-scope-checklist'
     | '/room-ac-load'
@@ -551,6 +616,7 @@ export interface FileRouteTypes {
     | '/ss726-liquid-cooling-standard'
     | '/state-of-liquid-cooling-2026'
     | '/tdp-to-rack-kw'
+    | '/terms'
     | '/uqd-quick-disconnects'
     | '/wet-bulb-free-cooling'
     | '/what-is-a-cdu'
@@ -570,13 +636,16 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/404'
+    | '/about'
     | '/approach-temperature'
     | '/ashrae-w-classes'
     | '/cabinet-comparison'
     | '/changelog'
     | '/cold-plate-vs-immersion'
     | '/commissioning'
+    | '/contact'
     | '/coolant-flow-rate'
+    | '/corrections'
     | '/engineering'
     | '/floor-loading'
     | '/glossary'
@@ -591,9 +660,11 @@ export interface FileRouteTypes {
     | '/liquid-ready-servers'
     | '/liquid-to-air-vs-liquid-to-liquid'
     | '/maintenance-schedule'
+    | '/methodology'
     | '/news'
     | '/orv3-manifold'
     | '/pressure-drop'
+    | '/privacy'
     | '/pue-math'
     | '/rfq-scope-checklist'
     | '/room-ac-load'
@@ -602,6 +673,7 @@ export interface FileRouteTypes {
     | '/ss726-liquid-cooling-standard'
     | '/state-of-liquid-cooling-2026'
     | '/tdp-to-rack-kw'
+    | '/terms'
     | '/uqd-quick-disconnects'
     | '/wet-bulb-free-cooling'
     | '/what-is-a-cdu'
@@ -622,13 +694,16 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   R404Route: typeof R404Route
+  AboutRoute: typeof AboutRoute
   ApproachTemperatureRoute: typeof ApproachTemperatureRoute
   AshraeWClassesRoute: typeof AshraeWClassesRoute
   CabinetComparisonRoute: typeof CabinetComparisonRoute
   ChangelogRoute: typeof ChangelogRoute
   ColdPlateVsImmersionRoute: typeof ColdPlateVsImmersionRoute
   CommissioningRoute: typeof CommissioningRoute
+  ContactRoute: typeof ContactRoute
   CoolantFlowRateRoute: typeof CoolantFlowRateRoute
+  CorrectionsRoute: typeof CorrectionsRoute
   EngineeringRoute: typeof EngineeringRoute
   FloorLoadingRoute: typeof FloorLoadingRoute
   GlossaryRoute: typeof GlossaryRoute
@@ -643,9 +718,11 @@ export interface RootRouteChildren {
   LiquidReadyServersRoute: typeof LiquidReadyServersRoute
   LiquidToAirVsLiquidToLiquidRoute: typeof LiquidToAirVsLiquidToLiquidRoute
   MaintenanceScheduleRoute: typeof MaintenanceScheduleRoute
+  MethodologyRoute: typeof MethodologyRoute
   NewsRoute: typeof NewsRoute
   Orv3ManifoldRoute: typeof Orv3ManifoldRoute
   PressureDropRoute: typeof PressureDropRoute
+  PrivacyRoute: typeof PrivacyRoute
   PueMathRoute: typeof PueMathRoute
   RfqScopeChecklistRoute: typeof RfqScopeChecklistRoute
   RoomAcLoadRoute: typeof RoomAcLoadRoute
@@ -654,6 +731,7 @@ export interface RootRouteChildren {
   Ss726LiquidCoolingStandardRoute: typeof Ss726LiquidCoolingStandardRoute
   StateOfLiquidCooling2026Route: typeof StateOfLiquidCooling2026Route
   TdpToRackKwRoute: typeof TdpToRackKwRoute
+  TermsRoute: typeof TermsRoute
   UqdQuickDisconnectsRoute: typeof UqdQuickDisconnectsRoute
   WetBulbFreeCoolingRoute: typeof WetBulbFreeCoolingRoute
   WhatIsACduRoute: typeof WhatIsACduRoute
@@ -685,6 +763,13 @@ declare module '@tanstack/react-router' {
       path: '/404'
       fullPath: '/404'
       preLoaderRoute: typeof R404RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/approach-temperature': {
@@ -729,11 +814,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CommissioningRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/coolant-flow-rate': {
       id: '/coolant-flow-rate'
       path: '/coolant-flow-rate'
       fullPath: '/coolant-flow-rate'
       preLoaderRoute: typeof CoolantFlowRateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/corrections': {
+      id: '/corrections'
+      path: '/corrections'
+      fullPath: '/corrections'
+      preLoaderRoute: typeof CorrectionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/engineering': {
@@ -834,6 +933,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MaintenanceScheduleRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/methodology': {
+      id: '/methodology'
+      path: '/methodology'
+      fullPath: '/methodology'
+      preLoaderRoute: typeof MethodologyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/news': {
       id: '/news'
       path: '/news'
@@ -853,6 +959,13 @@ declare module '@tanstack/react-router' {
       path: '/pressure-drop'
       fullPath: '/pressure-drop'
       preLoaderRoute: typeof PressureDropRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pue-math': {
@@ -909,6 +1022,13 @@ declare module '@tanstack/react-router' {
       path: '/tdp-to-rack-kw'
       fullPath: '/tdp-to-rack-kw'
       preLoaderRoute: typeof TdpToRackKwRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/uqd-quick-disconnects': {
@@ -1022,13 +1142,16 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   R404Route: R404Route,
+  AboutRoute: AboutRoute,
   ApproachTemperatureRoute: ApproachTemperatureRoute,
   AshraeWClassesRoute: AshraeWClassesRoute,
   CabinetComparisonRoute: CabinetComparisonRoute,
   ChangelogRoute: ChangelogRoute,
   ColdPlateVsImmersionRoute: ColdPlateVsImmersionRoute,
   CommissioningRoute: CommissioningRoute,
+  ContactRoute: ContactRoute,
   CoolantFlowRateRoute: CoolantFlowRateRoute,
+  CorrectionsRoute: CorrectionsRoute,
   EngineeringRoute: EngineeringRoute,
   FloorLoadingRoute: FloorLoadingRoute,
   GlossaryRoute: GlossaryRoute,
@@ -1043,9 +1166,11 @@ const rootRouteChildren: RootRouteChildren = {
   LiquidReadyServersRoute: LiquidReadyServersRoute,
   LiquidToAirVsLiquidToLiquidRoute: LiquidToAirVsLiquidToLiquidRoute,
   MaintenanceScheduleRoute: MaintenanceScheduleRoute,
+  MethodologyRoute: MethodologyRoute,
   NewsRoute: NewsRoute,
   Orv3ManifoldRoute: Orv3ManifoldRoute,
   PressureDropRoute: PressureDropRoute,
+  PrivacyRoute: PrivacyRoute,
   PueMathRoute: PueMathRoute,
   RfqScopeChecklistRoute: RfqScopeChecklistRoute,
   RoomAcLoadRoute: RoomAcLoadRoute,
@@ -1054,6 +1179,7 @@ const rootRouteChildren: RootRouteChildren = {
   Ss726LiquidCoolingStandardRoute: Ss726LiquidCoolingStandardRoute,
   StateOfLiquidCooling2026Route: StateOfLiquidCooling2026Route,
   TdpToRackKwRoute: TdpToRackKwRoute,
+  TermsRoute: TermsRoute,
   UqdQuickDisconnectsRoute: UqdQuickDisconnectsRoute,
   WetBulbFreeCoolingRoute: WetBulbFreeCoolingRoute,
   WhatIsACduRoute: WhatIsACduRoute,
