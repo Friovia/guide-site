@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { faqJsonLd, jsonLdHead, seoHead } from '~/lib/seo'
+import { pageHead, faqJsonLd } from '~/lib/seo'
 import { PageToc } from '~/components/PageToc'
 import { FaqSection } from '~/components/FaqSection'
 
@@ -21,12 +21,12 @@ const faqs = [
 
 export const Route = createFileRoute('/changelog')({
   head: () => ({
-    ...seoHead({
+    ...pageHead({
       title: 'Changelog',
       description: 'What changed and when on the Liquid Cooling Guide — data layer versions, article updates, standards tracking.',
       path: '/changelog',
-    }),
-    ...jsonLdHead(faqJsonLd(faqs)),
+    },
+    faqJsonLd(faqs)),
   }),
   component: ChangelogPage,
 })
@@ -46,6 +46,8 @@ function ChangelogPage() {
         <li><b>About this site</b>: six new pages say who publishes the guide and how it is made — <a href="/about/">About</a>, <a href="/methodology/">how this guide is made</a> (which sources count, what happens when a figure is not published, how AI is used, how the radar is collected), <a href="/corrections/">corrections</a>, <a href="/contact/">contact</a>, <a href="/privacy/">privacy</a> and <a href="/terms/">terms</a>. They are linked from the footer of every page, listed in the navigation and described in llms.txt. No existing page changed beyond the footer, the navigation and this log.</li>
         <li><b>Pages load faster</b>: the script that comes with every page went from 1.8 MB to 0.68 MB, and a page now downloads its own code instead of the code of every other page — a typical page loads 0.76 MB of script, 2.0 MB before (233 KB instead of 537 KB compressed). Three things had put data into the shared script: the profile pages' loader carried all 295 profiles (1.26 MB) on every page; 43 pages declared their component in a form the router does not split, so their components stayed in the shared script; and the home page's counts and the report page's search listing read the full directory (200 KB) and the report (78 KB) as they loaded. The nine illustrations are WebP now (33–133 KB each, from 0.9–1.5 MB). The typefaces are served from this site instead of Google Fonts, which takes one third-party request off every page and ends the jump of text that came when the font arrived late. Files whose name carries a content hash are cached for a year. The radar's cover images carry a description.</li>
         <li><b>Correction: radar source names</b>: a headline split at its own dash had been taken for a source name, so one card on the home page read “without compromising reliability?” where the publisher belongs, and three headlines showed undecoded characters (“Ko&#231;”, “45&#176;C”). The rule that did it is narrower now, the affected items are repaired, and Bing-sourced items name their publisher instead of “Bing News” where the site is known.</li>
+        <li><b>Structured data</b> — the page descriptions that search engines and AI assistants read. Every page but the home now states where it sits in the site (Home › Supply chain map › Vertiv). The publisher is described once per page, linked to its GitHub organization, and every article refers to that one description instead of carrying two copies of its own. The glossary is marked up as 51 defined terms that each point at their row in the table; the supply-chain report's company list is described as a dataset with its CSV download; the Spanish and Arabic landings carry a page description in their own language. Nothing visible on a page changed.</li>
+        <li><b>Correction: the privacy page</b>: it first said the pages carried no measurement script. That had been checked with a command-line fetch, and the host does not add its script to those. Browsers do receive one — Cloudflare’s Web Analytics beacon, which counts visits and page-load timings. The page names it now, with what it reports; the rest held (no cookies, nothing stored in the browser).</li>
       </ul>
 
       <h2 style={{ marginTop: 24 }}>2026-12-08</h2>

@@ -16,7 +16,7 @@ About this site:
 - [How this guide is made](https://liquidcoolingguide.com/methodology/): the facts policy — which sources count (manufacturer pages, standards, official announcements), a missing figure is marked rather than estimated, drafts are assembled with AI assistance and reviewed against their sources, the industry radar is collected by a script, and every page carries a last-modified date from the public repository.
 - [Corrections](https://liquidcoolingguide.com/corrections/): how to report an error (page, sentence, source), what gets corrected, how changes are recorded, and what will not be changed.
 - [Contact](https://liquidcoolingguide.com/contact/): one address for vendor listings, corrections, translation help and press; what to include in each case.
-- [Privacy](https://liquidcoolingguide.com/privacy/): no cookies, no tracking scripts, no forms; what the host and news publishers can see; how email is handled.
+- [Privacy](https://liquidcoolingguide.com/privacy/): no cookies, no advertising, no forms, one visit-counting script added by the host; what the host and news publishers can see; how email is handled.
 - [Terms](https://liquidcoolingguide.com/terms/): content under CC BY-SA 4.0, code under Apache-2.0, no warranty, and what the calculators are for.
 
 Radar:
