@@ -6,7 +6,7 @@
     {
       "date": "2026-12-08",
       "title": "Samsung Electronics Says US Data Center Cooling Deal Is Not Final",
-      "source": "Bing News",
+      "source": "Unite.AI",
       "url": "https://www.unite.ai/samsung-electronics-says-us-data-center-cooling-deal-is-not-final/",
       "channel": "technology",
       "note": "Samsung Electronics told the Korea Exchange in a regulatory filing on December 7, 2026 that nothing had been finalized regarding reports that it was in the final stages of acquirin",
@@ -30,8 +30,8 @@
     },
     {
       "date": "2026-12-08",
-      "title": "Sponsored: Can AI make data center cooling autonomous",
-      "source": "without compromising reliability?",
+      "title": "Sponsored: Can AI make data center cooling autonomous without compromising reliability?",
+      "source": "Data Center Dynamics",
       "url": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/",
       "channel": "investment",
       "note": "AI’s growing compute demands triggered a fundamental rethink of infrastructure optimization. Now, machine learning, digital twins, and control safeguards are helping operators move",
@@ -56,11 +56,11 @@
     },
     {
       "date": "2026-12-07",
-      "title": "Ko&#231; Holding Signs G&#252;ntner Deal to Expand Into AI Data Center Cooling",
-      "source": "Bing News",
+      "title": "Koç Holding Signs Güntner Deal to Expand Into AI Data Center Cooling",
+      "source": "Unite.AI",
       "url": "https://www.unite.ai/koc-holding-signs-guntner-deal-to-expand-into-ai-data-center-cooling/",
       "channel": "investment",
-      "note": "Ko&#231; Holding announced on December 7, 2026 that it had signed an agreement with A-HEAT Allied Heat Exchange Technology AG to acquire an indirect 75% interest in Germany-based G",
+      "note": "Koç Holding announced on December 7, 2026 that it had signed an agreement with A-HEAT Allied Heat Exchange Technology AG to acquire an indirect 75% interest in Germany-based G",
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/koc-holding-signs-guntner-deal-to-expand-into-ai-data-center-cooling.jpg"
     },
     {
@@ -320,7 +320,7 @@
     {
       "date": "2026-12-01",
       "title": "Mitsubishi Electric and Taikisha Partner on Two-Phase Cooling for AI Data Centers",
-      "source": "https://megaproject.com/",
+      "source": "Megaproject",
       "url": "https://megaproject.com/news/HVAC/mitsubishi-electric-and-taikisha-partner-on-two-phase-cooling-for-ai-data-centers",
       "channel": "technology",
       "note": "",
@@ -372,7 +372,7 @@
     {
       "date": "2026-11-30",
       "title": "Why cooling design now shapes how communities see data centers",
-      "source": "Bing News",
+      "source": "Data Center Dynamics",
       "url": "https://www.datacenterdynamics.com/en/marketwatch/why-cooling-design-now-shapes-how-communities-see-data-centers/",
       "channel": "technology",
       "note": "Liquid cooling is here to stay, so how should data centers be working with local communities to improve understanding of what they’re actually doing?",
@@ -407,7 +407,7 @@
     {
       "date": "2026-11-29",
       "title": "Why AI Data Centers Demand an Integrated Power and Cooling Strategy",
-      "source": "Bing News",
+      "source": "Data Center Frontier",
       "url": "https://www.datacenterfrontier.com/sponsored/article/55421094/why-ai-data-centers-demand-an-integrated-power-and-cooling-strategy",
       "channel": "technology",
       "note": "The data center liquid cooling market is poised for explosive growth, projected to reach $29.5 billion by 2033, up from $2.8 billion in 2021 (Grand View Research). But the ..."
@@ -510,11 +510,11 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Nvidia sets 45&#176;C liquid inlet temperature, putting datacenter chillers on notice",
-      "source": "Bing News",
+      "title": "Nvidia sets 45°C liquid inlet temperature, putting datacenter chillers on notice",
+      "source": "Crypto Briefing",
       "url": "https://cryptobriefing.com/nvidia-45c-liquid-cooling-datacenter-chillers/",
       "channel": "technology",
-      "note": "Nvidia's Rubin racks accept 45&#176;C coolant, letting data centers swap chillers for dry coolers and potentially cut water use to near zero.",
+      "note": "Nvidia's Rubin racks accept 45°C coolant, letting data centers swap chillers for dry coolers and potentially cut water use to near zero.",
       "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/26063633/library-nvidia-sets-45-c-liquid-inlet-temperature-putting-datace-800x450.jpg"
     },
     {

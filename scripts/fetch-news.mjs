@@ -24,9 +24,10 @@
  *   - Empty-write guard: a run can never shrink the archive to zero
  *
  * Usage:
- *   node scripts/fetch-news.mjs            # full run
- *   node scripts/fetch-news.mjs --dry-run  # no writes
- *   node scripts/fetch-news.mjs --rss-only # rebuild newsfeed.xml from news.json
+ *   node scripts/fetch-news.mjs               # full run
+ *   node scripts/fetch-news.mjs --dry-run     # no writes
+ *   node scripts/fetch-news.mjs --rss-only    # rebuild newsfeed.xml from news.json
+ *   node scripts/fetch-news.mjs --heal-only   # apply the text rules to the stored items, no fetching
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -35,6 +36,7 @@ import { dirname, join } from 'node:path'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DRY = process.argv.includes('--dry-run')
 const RSS_ONLY = process.argv.includes('--rss-only')
+const HEAL_ONLY = process.argv.includes('--heal-only')
 const TODAY = new Date().toISOString().slice(0, 10)
 const UA = 'Mozilla/5.0 (compatible; liquidcoolingguide-news/1.0)'
 
@@ -79,9 +81,25 @@ const CH_PROD = /(launch|unveil|release|introduc|ship|roll ?out|announce|debut|e
 // Order matters: decode HTML entities FIRST, then strip tags — Google News
 // descriptions arrive entity-encoded, so stripping tags before decoding leaks
 // raw <a href="..."> markup into the page (the bug this pass fixed).
-const decodeEntities = (s) => s
-  .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'")
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ')
+// Feeds also carry numeric and accented entities in plain headlines ("Ko&#231;", "G&uuml;ntner",
+// "45&#176;C"). The 2026-12-08 run stored those as typed, and the home page printed them.
+const NAMED_ENTITIES = {
+  amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', deg: '°', mdash: '—', ndash: '–', hellip: '…',
+  rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', copy: '©', reg: '®', trade: '™', plusmn: '±', times: '×',
+  micro: 'µ', middot: '·', bull: '•', laquo: '«', raquo: '»', euro: '€', pound: '£', yen: '¥', sect: '§', para: '¶',
+  ensp: ' ', emsp: ' ', thinsp: ' ',
+  aacute: 'á', agrave: 'à', acirc: 'â', atilde: 'ã', auml: 'ä', aring: 'å', ccedil: 'ç', eacute: 'é', egrave: 'è',
+  ecirc: 'ê', euml: 'ë', iacute: 'í', igrave: 'ì', icirc: 'î', iuml: 'ï', ntilde: 'ñ', oacute: 'ó', ograve: 'ò',
+  ocirc: 'ô', otilde: 'õ', ouml: 'ö', oslash: 'ø', uacute: 'ú', ugrave: 'ù', ucirc: 'û', uuml: 'ü', yacute: 'ý', szlig: 'ß',
+  Aacute: 'Á', Agrave: 'À', Acirc: 'Â', Atilde: 'Ã', Auml: 'Ä', Aring: 'Å', Ccedil: 'Ç', Eacute: 'É', Egrave: 'È',
+  Ecirc: 'Ê', Euml: 'Ë', Iacute: 'Í', Igrave: 'Ì', Icirc: 'Î', Iuml: 'Ï', Ntilde: 'Ñ', Oacute: 'Ó', Ograve: 'Ò',
+  Ocirc: 'Ô', Otilde: 'Õ', Ouml: 'Ö', Oslash: 'Ø', Uacute: 'Ú', Ugrave: 'Ù', Ucirc: 'Û', Uuml: 'Ü', Yacute: 'Ý',
+}
+const codePoint = (n) => { try { return String.fromCodePoint(n) } catch { return null } }
+const decodeEntities = (s) => String(s)
+  .replace(/&#x([0-9a-f]+);/gi, (whole, hex) => codePoint(parseInt(hex, 16)) ?? whole)
+  .replace(/&#(\d+);/g, (whole, dec) => codePoint(+dec) ?? whole)
+  .replace(/&([a-z]+);/gi, (whole, name) => NAMED_ENTITIES[name] ?? whole)
 // also drops UNTERMINATED tags — truncated notes can end mid-tag
 // (e.g. '<a href="https://…CBMi300chars' with no closing '>'), which the
 // complete-tag regex alone never matches
@@ -96,11 +114,19 @@ function clean(s) {
 // 不是来源。认成刊名会把已有的刊名覆盖掉（2026-12-08 试跑：IndexBox → News and Statistics）。
 const SECTION_NAME = /^(latest news|news( and statistics| releases?|room| letter| center| centre)?|press ?releases?|pressroom|media (center|centre)|blog|insights?|announcements?)$/i
 
+// 刊名要像个刊名：至多五个词、不是栏目名、以大写字母/数字/引号开头、不以句末标点结尾。
+// 标题在自己的破折号处被切开的那一半（“…cooling autonomous - without compromising reliability?”）不是刊名——
+// 2026-12-08 的一轮把它当成了来源，首页卡片上印出了“without compromising reliability? ↗”。
+const looksLikePublication = (s) => {
+  const t = s.trim()
+  return t.split(/\s+/).length <= 5 && !SECTION_NAME.test(t) && /^[A-Z0-9"“(\[]/.test(t) && !/[.?!]$/.test(t)
+}
+
 // "Long descriptive headline | Publisher" / "Title - Publisher" → { title, publisher }
 // (both are Google News title formats; the pipe suffix is the cleanest signal)
 function splitPublisher(title) {
   const pipe = title.match(/^(.*\S)\s+\|\s+([^|]{2,40})$/)
-  if (pipe && pipe[2].trim().split(/\s+/).length <= 5 && !SECTION_NAME.test(pipe[2].trim())) {
+  if (pipe && looksLikePublication(pipe[2])) {
     // pipe hit = Google News composite title: a trailing dash-suffix on the
     // remainder is the publication's tagline, not article info — strip loosely
     let main = pipe[1].trim()
@@ -111,8 +137,7 @@ function splitPublisher(title) {
   const m = title.match(/^(.*\S)\s+[-–—]\s+([^-–—]{2,40})$/)
   if (!m) return { title, publisher: null }
   const [, main, pub] = m
-  // suffix must look like a publication name, not a sentence fragment or a section name
-  return pub.trim().split(/\s+/).length <= 5 && !SECTION_NAME.test(pub.trim()) ? { title: main.trim(), publisher: pub.trim() } : { title, publisher: null }
+  return looksLikePublication(pub) ? { title: main.trim(), publisher: pub.trim() } : { title, publisher: null }
 }
 
 const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, '') } catch { return '' } }
@@ -122,6 +147,8 @@ const PUBLISHER_BY_HOST = {
   'datacenterfrontier.com': 'Data Center Frontier', 'datacenterdynamics.com': 'Data Center Dynamics',
   'blocksandfiles.com': 'Blocks & Files', 'servethehome.com': 'ServeTheHome',
   'news.google.com': 'Google News',
+  // Bing 的条目带的是出版社直链：刊名从域名取（认识的站写全名）
+  'unite.ai': 'Unite.AI', 'cryptobriefing.com': 'Crypto Briefing',
   // 英文新闻稿站的频道名是日文（2026-12-07 由此带进来一个日文来源名）
   'mcgc.com': 'Mitsubishi Chemical Group',
 }
@@ -130,6 +157,16 @@ const publisherFromHost = (h) => PUBLISHER_BY_HOST[h] ?? h.split('.')[0]?.replac
 // 其余用域名）；标题带了 → 条目不入库（存量同样剔除，与低质域名同属确定性的质量规则）。
 const NON_LATIN = /[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f\uac00-\ud7af]/
 const latinSource = (name, url) => NON_LATIN.test(name ?? '') ? ((PUBLISHER_BY_HOST[hostOf(url)] ?? hostOf(url)) || name) : name
+// 来源字段只在明显不是刊名时才替换：是一段网址、以 ? 或 ! 结尾（标题被切下来的一截）、
+// 或者是聚合器的名字（Bing 的条目原先一律写“Bing News”）而链接指向认识的站。
+// 其余一律保留——从域名猜名字会把 “openPR.com”“jiji press” 这类刊名改坏（2026-12-09 试跑的教训）。
+const AGGREGATOR = /^(google|bing) news$/i
+const isNotASource = (s) => !s || /^https?:\/\//i.test(s) || /[?!]$/.test(s)
+const sourceName = (name, url) => {
+  const known = PUBLISHER_BY_HOST[hostOf(url)]
+  if (isNotASource(name) || (AGGREGATOR.test(name) && known && known !== 'Google News')) name = known ?? publisherFromHost(hostOf(url)) ?? name
+  return latinSource(name, url)
+}
 
 // ---------- helpers ----------
 function normUrl(u) {
@@ -246,8 +283,7 @@ function healItem(it) {
   const noteRaw = clean(it.note)
   const out = { ...it, title, url }
   if (publisher) out.source = publisher
-  else if (!out.source || out.source === 'Google News') out.source = publisherFromHost(hostOf(url)) ?? out.source
-  out.source = latinSource(out.source, url)
+  out.source = sourceName(out.source, url)
   const noteIsJunk = !noteRaw || noteRaw.startsWith('http') || /<a\s|href=|news\.google\.com\/rss/.test(noteRaw) || (noteRaw.length > 20 && similar(noteRaw, title, 0.6))
   out.note = noteIsJunk ? '' : noteRaw.slice(0, 180)
   return out
@@ -325,6 +361,14 @@ const droppedJunk = existing.items.filter((it) => !it.pinned && JUNK_HOSTS.test(
 const droppedNonLatin = existing.items.filter((it) => !it.pinned && !JUNK_HOSTS.test(hostOf(it.url)) && NON_LATIN.test(it.title)).length
 console.log(`self-heal: ${existingClean.length} existing items kept (junk-host dropped: ${droppedJunk}, non-Latin headline dropped: ${droppedNonLatin})`)
 if (renamed.length) console.log(`self-heal: source names changed: ${renamed.length}\n  ${renamed.slice(0, 12).join('\n  ')}`)
+
+// --heal-only: stop here — the stored items get the text rules, nothing is fetched.
+if (HEAL_ONLY) {
+  writeFileSync(newsPath, JSON.stringify({ ...existing, items: existingClean }, null, 2) + '\n')
+  writeRss(existingClean)
+  console.log(`heal-only: data/news.json and public/newsfeed.xml rewritten for ${existingClean.length} items; nothing fetched`)
+  process.exit(0)
+}
 
 // 无头升级：存量 google 重定向条目 → 出版社直链 + 真图（失败保留原链接，不丢）
 {
@@ -438,7 +482,7 @@ for (const k of kept.sort((a, b) => Date.parse(b.pub || 0) - Date.parse(a.pub ||
   fresh.push({
     date: new Date(k.pub).toISOString().slice(0, 10),
     title,
-    source: latinSource(publisher ?? k.srcName, url),
+    source: sourceName(publisher ?? k.srcName, url),
     url,
     channel: classify(k.title, k.desc),
     note: noteIsJunk ? '' : noteRaw.slice(0, 180),
