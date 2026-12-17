@@ -92,9 +92,9 @@
         {
           "name": "Zhengna Technology",
           "hq": "CN",
-          "note": "Made-to-drawing fabrication for AI data center liquid cooling: CNC-machined manifold and cold-plate-related parts, stamped brackets, sensor mounts, spring clips and small assemblies",
+          "note": "Made-to-drawing CNC milling of aluminium and copper cold-plate bases, covers, manifold blocks and brackets, plus stamped hose clamps and rack hardware; brazing, welding and leak validation agreed per project",
           "source": "https://www.zenatc.com/",
-          "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
+          "evidence": "https://www.zenatc.com/solutions/uqd-liquid-cooling-connectors-machining/"
         },
         {
           "name": "Xililai (Shenzhen)",
@@ -1107,9 +1107,9 @@
         {
           "name": "Zhengna Technology",
           "hq": "CN",
-          "note": "Machines UQD connector bodies, liquid-cooling server fittings and quick-disconnect-adjacent parts to buyer drawings by CNC and Swiss-type machining, with no catalog connector line or published ratings",
+          "note": "Machines UQD coupler sleeves, poppets and UNF/BSPP manifold plugs and fittings to buyer drawings by Swiss-type turning, with O-ring lands at Ra 0.4 µm and pressure and leak qualification left to the assembled coupler",
           "source": "https://www.zenatc.com/",
-          "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
+          "evidence": "https://www.zenatc.com/solutions/uqd-liquid-cooling-connectors-machining/"
         },
         {
           "name": "Xililai (Shenzhen)",
