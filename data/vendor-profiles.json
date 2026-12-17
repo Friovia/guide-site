@@ -1,6 +1,6 @@
 {
   "note": "Per-vendor profile pages under /supply-chain/<slug>. Facts policy: every claim carries a source URL; fields we cannot source are omitted — never invented. Rendering: src/routes/supply-chain/$slug.tsx joins this file's segments ids back to data/vendors.json (the directory layer stays the single source for segment membership). Prerender URL truth derives from the slugs here (vite.config.ts + scripts/check-nav.mjs). Adding a profile = one object here + the company must already have a row in vendors.json.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-17",
   "profiles": [
     {
       "slug": "nvidia",
@@ -17992,6 +17992,104 @@
         {
           "q": "Does Lianli publish customer references?",
           "a": "Only anonymised ones. Its November 2026 ODM overview describes four projects by type and region, a 3 MW H200 cluster in Xinjiang, a GB200 NVL2 room in Shenzhen, an air-freight CDU for an overseas mining customer and a container for a customer in Taiwan, without naming any customer."
+        }
+      ]
+    },
+    {
+      "slug": "xililai",
+      "name": "Xililai (Shenzhen)",
+      "segments": [
+        "interconnects",
+        "materials"
+      ],
+      "tagline": "Shenzhen CNC and Swiss-type turning shop that machines stainless coupling bodies, hose tails, adapters, valve internals, manifold blocks and cold-plate bases and covers to buyer drawings for data center liquid cooling; it quotes machined parts only and leaves seals, assembly, leak and thermal testing to the system owner",
+      "hq": "Songgang Subdistrict, Bao'an District, Shenzhen, Guangdong, China",
+      "founded": 2015,
+      "ownership": "Privately held; wholly owned since April 2025 by Shenzhen Xililai Holdings Group, which also holds two Dongguan subsidiaries",
+      "website": "https://xililaigroup.com/",
+      "productLines": [
+        {
+          "name": "316L coupling bodies and hose tails (to buyer drawings)",
+          "note": "Turned 316L stainless bodies with electropolishing and a roller-burnished mating face: the coupling-body note gives Ra 0.4 µm on the mating surface, 0.015 mm coaxiality to datum A, 55 mm length, 27 mm wrench flats and a 7/8-14 UNF end, and the hose-tail note an M20 × 0.75 internal thread; the notes call these drawing requirements, not measured results",
+          "source": "https://xililaigroup.com/en/case-studies/316l-coupling-body"
+        },
+        {
+          "name": "304F coupling bodies, adapters and valve cores (to buyer drawings)",
+          "note": "Passivated SUS304F turned parts: an M18 × 1.0-7H internal thread and Ra 0.8 µm for the coupling body, M38 × 1.5-7H internal and G1-B external threads with 0.03 mm perpendicularity for the adapter, and a Ø7.85 ±0.02 mm diameter held after plasma polishing for the valve core; a 96-hour salt-spray requirement is printed without a test report",
+          "source": "https://xililaigroup.com/en/case-studies/304f-coupling-body"
+        },
+        {
+          "name": "Quick-disconnect body machining for UQD assemblies",
+          "note": "Plug or socket bodies, sleeves and adapters quoted from the mating interface drawing; the company asks the assembly owner to specify interchangeability, pressure and leakage acceptance, and its guide states that its component notes do not establish a pressure rating or system certification",
+          "source": "https://xililaigroup.com/en/industries/liquid-cooling"
+        },
+        {
+          "name": "Manifold blocks, port hardware and cold-plate bases and covers",
+          "note": "Listed as liquid-cooling component families the company machines: branch passages, port spacing, covers and sensor interfaces for manifolds, and contact faces, channels and mounting holes for cold-plate parts; the joining route and the party that validates the finished cold plate are agreed per project; no worked example is published",
+          "source": "https://xililaigroup.com/en/industries/liquid-cooling"
+        },
+        {
+          "name": "Miniature fluid-control components",
+          "note": "Valve bodies, precision sleeves, stems and plungers, seat inserts, compact manifolds and port adapters machined to drawings in stainless steel, brass or aluminium; the page states that leak rate, pressure rating, flow coefficient and cycle life are assembly-level requirements and that complete valves are out of scope",
+          "source": "https://xililaigroup.com/en/products/miniature-fluid-control-parts"
+        }
+      ],
+      "facts": [
+        {
+          "year": "2026",
+          "text": "On 1 December 2026 TÜV Saarland Certification (Shanghai) issued ISO 14001:2015 certificate F08226E00150R001 to the Shenzhen company for the manufacture of hardware spare parts at buildings A1, A4 and A5 of its Songgang site, valid to 30 November 2029. The site adds that this management-system certificate does not certify products and that the ISO 9001, ISO 14001 and IATF 16949 copies shown for the former Dongguan entity and site have expired.",
+          "source": "https://xililaigroup.com/en/quality/certifications"
+        },
+        {
+          "year": "2026",
+          "text": "On 27 November 2026 the company confirmed on its facilities page the equipment at its Shenzhen site as 100 imported Swiss-type lathes, 25 five-head engraving machines and 48 laser engraving machines. Its equipment register lists 916 units and 287 metrology instruments as a 2025 record of the former Dongguan site, kept separate from the Shenzhen counts.",
+          "source": "https://xililaigroup.com/en/manufacturing/facilities"
+        },
+        {
+          "year": "2026",
+          "text": "On 27 October 2026 the company published a guide, Liquid-cooling metal parts: defining the supply and test boundary, on preparing requests for quotation for coupling bodies, hose tails and fluid interfaces. It asks buyers to define who supplies seals, who assembles and who tests, and states that its 316L coupling-body and hose-tail notes do not establish a pressure rating or system certification.",
+          "source": "https://xililaigroup.com/en/resources/guides/liquid-cooling-metal-parts-rfq"
+        },
+        {
+          "year": "2026",
+          "text": "On 23 October 2026 the company published a journal post on AI data-centre growth and where machine shops fit, citing the IEA's April 2026 outlook, NVIDIA's GB200 NVL72, a December 2025 MIIT review and the Open Compute Project's cold plate work. It names contact bases, cold-plate bodies and covers, manifold features and mounting hardware as candidate parts and says this neither establishes ownership of a thermal design nor qualifies a cooling assembly.",
+          "source": "https://xililaigroup.com/en/blog/ai-data-centre-growth-precision-cooling-parts"
+        },
+        {
+          "year": "2026",
+          "text": "On 17 April 2026 a Chinese utility model for a heat-sink fin combination structure, applied for on 7 May 2025, was granted to the Shenzhen company (CN224139341U). It describes an air-cooled heat sink; of the company's 21 patents in the register, none concerns liquid cooling.",
+          "source": "https://patents.google.com/patent/CN224139341U/en"
+        },
+        {
+          "year": "2015",
+          "text": "The company's about page gives its timeline: founded in Shenzhen in August 2015, a Dongguan turning business (Dongguan Liyun Precision Metal Technology) established in January 2018, and Dongguan Xililai Precision Hardware Products established in June 2019. It describes the Dongguan site as former and names precision turning, CNC machining and inspection as its work.",
+          "source": "https://xililaigroup.com/en/about"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does Xililai supply complete quick-disconnect couplings or tested assemblies?",
+          "a": "Not as a listed product. Its liquid-cooling page says that a body quotation covers the features on the part drawing and that assembly, leak testing and thermal validation are priced separately when required. For a quick-disconnect assembly it asks the drawing to identify the plug or socket body, sleeve or adapter, and leaves interchangeability, pressure and leakage acceptance to the assembly owner. Its leak-testing page adds that no test method, equipment, leak rate or qualification is implied."
+        },
+        {
+          "q": "Are the figures in the component notes measured results?",
+          "a": "No. The six liquid-cooling case notes, on a 316L coupling body, hose tail and profiled insert and on 304F coupling body, valve core and threaded adapter, print drawing requirements for a reference part, such as Ra 0.4 µm, 0.015 mm coaxiality or an M18 × 1.0-7H thread, and each states that these are drawing requirements, not measured production results or general factory tolerances. Complete dimensions and customer identifiers are withheld; no pressure rating, leak rate or named customer is published."
+        },
+        {
+          "q": "Which certifications apply to the Shenzhen site?",
+          "a": "One current management-system certificate: ISO 14001:2015, number F08226E00150R001, issued by TÜV Saarland Certification (Shanghai) on 1 December 2026 for the manufacture of hardware spare parts at buildings A1, A4 and A5 of the Songgang site, valid to 30 November 2029. The ISO 9001:2015 and IATF 16949:2016 copies on the site are expired certificates of the former Dongguan entity and site, which the site itself says do not cover Shenzhen. No product certification is claimed."
+        },
+        {
+          "q": "Is Xililai qualified by OCP or by a server platform?",
+          "a": "No such qualification is shown. Its pages link the Open Compute Project's UQD directory and Cold Plate work as technical references for buyers, and its October 2026 journal post uses NVIDIA's GB200 NVL72 as an example of a rack-scale liquid-cooled design while stating that the named platforms are not customer orders or evidence of involvement."
+        },
+        {
+          "q": "How do the stated history and scale match public records?",
+          "a": "The about page gives three founding dates, Shenzhen in August 2015 and Dongguan in January 2018 and June 2019, and the Chinese business registry records the same three entities on 24 August 2015, 25 January 2018 and 20 June 2019. The home page states 50,000 m² of group factory area and six million pieces a month as group figures; the registry lists 133 insured employees at the Shenzhen company and records no floor area or output. Equipment counts on the facilities page are marked as company-confirmed."
+        },
+        {
+          "q": "Who owns Xililai?",
+          "a": "The Shenzhen company has been wholly owned by Shenzhen Xililai Holdings Group since 2 April 2025, according to the registry. The same holding company owns the two Dongguan companies named on the about page and is itself held by a Shenzhen management company owned by three individuals. The about page lists a National High-Tech Enterprise recognition, which the registry records as well."
         }
       ]
     }

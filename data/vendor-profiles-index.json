@@ -1,6 +1,6 @@
 {
   "_note": "Derived from data/vendor-profiles.json by scripts/gen-derived-data.mjs (runs in every build) — do not edit by hand. Read by src/lib/vendor-profiles.ts.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-17",
   "profiles": [
     {
       "slug": "nvidia",
@@ -1476,6 +1476,11 @@
       "slug": "lianli",
       "name": "Lianli (Shenzhen)",
       "h": "ff1e2a00d1"
+    },
+    {
+      "slug": "xililai",
+      "name": "Xililai (Shenzhen)",
+      "h": "9f65dd4c2b"
     }
   ]
 }

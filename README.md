@@ -13,7 +13,7 @@ against the production baseline (`scripts/migrate-baseline.mjs --diff`).
 ## What's inside
 
 - **[Formula handbook](https://liquidcoolingguide.com/engineering/)** ×11 — flow rate, heat capture, derating, floor loading… each with a worked example and an in-browser calculator
-- **[Supply-chain map](https://liquidcoolingguide.com/supply-chain/)** — 355 companies across 18 segments, every row linked to its source; the [2026 report](https://liquidcoolingguide.com/supply-chain/report-2026/) counts the directory
+- **[Supply-chain map](https://liquidcoolingguide.com/supply-chain/)** — 356 companies across 18 segments, every row linked to its source; the [2026 report](https://liquidcoolingguide.com/supply-chain/report-2026/) counts the directory
 - **[Playground](https://liquidcoolingguide.com/playground/)** — a kernel-driven [rack configurator](https://liquidcoolingguide.com/playground/configurator/), derating simulator, rack builder, room-load calculator, animated coolant loop
 - **[SS 726:2026 deep dive](https://liquidcoolingguide.com/ss726-liquid-cooling-standard/)** — Singapore's tropical liquid cooling standard, explained from the official preview and launch release
 - **Industry radar** — daily auto-fetched news with real article covers, plus a curated milestone timeline; feed at [`/newsfeed.xml`](https://liquidcoolingguide.com/newsfeed.xml)

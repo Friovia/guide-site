@@ -1,6 +1,6 @@
 {
-  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-12-01.",
-  "updated": "2026-12-07",
+  "note": "Liquid cooling supply chain map — who makes what, upstream to downstream. Facts policy: each entry links the company's official site; the note states its liquid-cooling-relevant role only (no funding/market-size claims). Expand by adding rows; the page renders from this file. Last reviewed: 2026-12-17.",
+  "updated": "2026-12-17",
   "segments": [
     {
       "id": "materials",
@@ -95,6 +95,13 @@
           "note": "Made-to-drawing fabrication for AI data center liquid cooling: CNC-machined manifold and cold-plate-related parts, stamped brackets, sensor mounts, spring clips and small assemblies",
           "source": "https://www.zenatc.com/",
           "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
+        },
+        {
+          "name": "Xililai (Shenzhen)",
+          "hq": "CN",
+          "note": "Made-to-drawing CNC milling of manifold blocks, port hardware and cold-plate bases and covers, with the joining route and the finished-plate validation left to the buyer per project",
+          "source": "https://xililaigroup.com/",
+          "evidence": "https://xililaigroup.com/en/industries/liquid-cooling"
         }
       ]
     },
@@ -1103,6 +1110,13 @@
           "note": "Machines UQD connector bodies, liquid-cooling server fittings and quick-disconnect-adjacent parts to buyer drawings by CNC and Swiss-type machining, with no catalog connector line or published ratings",
           "source": "https://www.zenatc.com/",
           "evidence": "https://www.zenatc.com/custom-uqd-connectors-liquid-cooling"
+        },
+        {
+          "name": "Xililai (Shenzhen)",
+          "hq": "CN",
+          "note": "Machines 316L and 304F stainless coupling bodies, hose tails, adapters and valve internals to buyer drawings for data center liquid cooling, with assembly and leak testing outside the quoted scope",
+          "source": "https://xililaigroup.com/",
+          "evidence": "https://xililaigroup.com/en/industries/liquid-cooling"
         }
       ]
     },

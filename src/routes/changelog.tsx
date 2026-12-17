@@ -41,6 +41,11 @@ function ChangelogPage() {
 
       <PageToc />
 
+      <h2 style={{ marginTop: 24 }}>2026-12-17</h2>
+      <ul>
+        <li><b>Vendor profile, fourth inbound submission (+1 → 356 companies, 296 profiles)</b>: <b>Xililai (Shenzhen)</b>, a made-to-drawing CNC and Swiss-type turning shop in Shenzhen's Bao'an District, submitted through the site's listing address. It is listed in two segments: fluid interconnects (316L and 304F stainless coupling bodies, hose tails, adapters and valve internals machined to buyer drawings) and materials and fabrication (manifold blocks, port hardware and cold-plate bases and covers). Its facts are the company's own dated pages: an ISO 14001:2015 certificate for the Shenzhen site issued on 1 December 2026, equipment counts confirmed on 27 November 2026, a liquid-cooling RFQ guide of 27 October 2026, a journal post of 23 October 2026, and a utility-model grant of 17 April 2026 recorded in the patent register. The company counts from 2015, and the registry records the same date. The profile states the limits as well: the component notes print drawing requirements, not measured results, with customers withheld; assembly, leak and thermal testing sit outside the quoted scope; the ISO 9001 and IATF 16949 copies on the site are expired certificates of the former Dongguan site; and OCP and NVIDIA material is cited as reference, not as qualification.</li>
+      </ul>
+
       <h2 style={{ marginTop: 24 }}>2026-12-09</h2>
       <ul>
         <li><b>About this site</b>: six new pages say who publishes the guide and how it is made — <a href="/about/">About</a>, <a href="/methodology/">how this guide is made</a> (which sources count, what happens when a figure is not published, how AI is used, how the radar is collected), <a href="/corrections/">corrections</a>, <a href="/contact/">contact</a>, <a href="/privacy/">privacy</a> and <a href="/terms/">terms</a>. They are linked from the footer of every page, listed in the navigation and described in llms.txt. No existing page changed beyond the footer, the navigation and this log.</li>
