@@ -4,15 +4,7 @@
   <title>Liquid Cooling Guide — Industry Radar</title>
     <link>https://liquidcoolingguide.com/news/</link>
   <description>Liquid cooling news and milestones: technology, products, investment, standards. Every item sourced.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 09:38:30 GMT</lastBuildDate>
-  <item>
-    <title>HFM Launches HB23C Brazed Plate Heat Exchanger for Megawatt-Scale Liquid Cooling in AI Data Centers</title>
-    <link>https://www.usatoday.com/press-release/story/62960/hfm-launches-hb23c-brazed-plate-heat-exchanger-for-megawatt-scale-liquid-cooling-in-ai-data-centers/</link>
-    <guid>https://www.usatoday.com/press-release/story/62960/hfm-launches-hb23c-brazed-plate-heat-exchanger-for-megawatt-scale-liquid-cooling-in-ai-data-centers/</guid>
-    <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
-    <category>product</category>
-    <description>Source: USA Today — </description>
-  </item>
+  <lastBuildDate>Sun, 20 Dec 2026 09:37:19 GMT</lastBuildDate>
   <item>
     <title>Sponsored: Rethinking the inner workings of the data center</title>
     <link>https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/</link>
@@ -22,20 +14,20 @@
     <description>Source: DCD — Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands</description>
   </item>
   <item>
-    <title>Hopium develops a quality control device for data center cooling liquids</title>
-    <link>https://www.ideal-investisseur.fr/en/stock-news/hopium-develops-a-quality-control-device-for-data-center-cooling-liquids/32019.html</link>
-    <guid>https://www.ideal-investisseur.fr/en/stock-news/hopium-develops-a-quality-control-device-for-data-center-cooling-liquids/32019.html</guid>
+    <title>LG Brazil Addresses Data Center Cooling Challenges as AI Expands</title>
+    <link>https://refindustry.com/news/lg-brazil-addresses-data-center-cooling-challenges-as-ai-expands/</link>
+    <guid>https://refindustry.com/news/lg-brazil-addresses-data-center-cooling-challenges-as-ai-expands/</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: Idéal Investisseur — </description>
+    <category>product</category>
+    <description>Source: Refindustry — </description>
   </item>
   <item>
-    <title>Microsoft and NVIDIA engineer liquid-cooled data centers for AI scale</title>
-    <link>https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/microsoft-and-nvidia-engineer-liquid-cooled-data-centers-for-ai-scale/136837323</link>
-    <guid>https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/microsoft-and-nvidia-engineer-liquid-cooled-data-centers-for-ai-scale/136837323</guid>
+    <title>DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent</title>
+    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-scaling-ai-liquid-cooling-with-the-modular-cx121-cdu-with-jason-matteson-nvent/</link>
+    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-scaling-ai-liquid-cooling-with-the-modular-cx121-cdu-with-jason-matteson-nvent/</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: ET Datacenters — </description>
+    <description>Source: Data Center Dynamics — </description>
   </item>
   <item>
     <title>Leak Testing Data Center Cooling Equipment</title>
@@ -46,9 +38,25 @@
     <description>Source: Assembly Magazine — </description>
   </item>
   <item>
+    <title>Microsoft and NVIDIA engineer liquid-cooled data centers for AI scale</title>
+    <link>https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/microsoft-and-nvidia-engineer-liquid-cooled-data-centers-for-ai-scale/136837323</link>
+    <guid>https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/microsoft-and-nvidia-engineer-liquid-cooled-data-centers-for-ai-scale/136837323</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: ET Datacenters — </description>
+  </item>
+  <item>
+    <title>Hopium develops a quality control device for data center cooling liquids</title>
+    <link>https://www.ideal-investisseur.fr/en/stock-news/hopium-develops-a-quality-control-device-for-data-center-cooling-liquids/32019.html</link>
+    <guid>https://www.ideal-investisseur.fr/en/stock-news/hopium-develops-a-quality-control-device-for-data-center-cooling-liquids/32019.html</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Idéal Investisseur — </description>
+  </item>
+  <item>
     <title>Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio</title>
-    <link>https://www.jsonline.com/press-release/story/281388/apex-water-and-process-selected-to-support-new-hyperscale-data-center-in-ohio/</link>
-    <guid>https://www.jsonline.com/press-release/story/281388/apex-water-and-process-selected-to-support-new-hyperscale-data-center-in-ohio/</guid>
+    <link>https://www.freep.com/press-release/story/284618/apex-water-and-process-selected-to-support-new-hyperscale-data-center-in-ohio/</link>
+    <guid>https://www.freep.com/press-release/story/284618/apex-water-and-process-selected-to-support-new-hyperscale-data-center-in-ohio/</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
     <category>product</category>
     <description>Source: Bing News — Project win underscores Apex’s growing role in direct-to-chip liquid cooling and lifecycle cooling assurance for data ...</description>
@@ -70,60 +78,12 @@
     <description>Source: Bing News — </description>
   </item>
   <item>
-    <title>DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent</title>
-    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-scaling-ai-liquid-cooling-with-the-modular-cx121-cdu-with-jason-matteson-nvent/</link>
-    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-scaling-ai-liquid-cooling-with-the-modular-cx121-cdu-with-jason-matteson-nvent/</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Data Center Dynamics — </description>
-  </item>
-  <item>
-    <title>LG Brazil Addresses Data Center Cooling Challenges as AI Expands</title>
-    <link>https://refindustry.com/news/lg-brazil-addresses-data-center-cooling-challenges-as-ai-expands/</link>
-    <guid>https://refindustry.com/news/lg-brazil-addresses-data-center-cooling-challenges-as-ai-expands/</guid>
+    <title>HFM Launches HB23C Brazed Plate Heat Exchanger for Megawatt-Scale Liquid Cooling in AI Data Centers</title>
+    <link>https://www.usatoday.com/press-release/story/62960/hfm-launches-hb23c-brazed-plate-heat-exchanger-for-megawatt-scale-liquid-cooling-in-ai-data-centers/</link>
+    <guid>https://www.usatoday.com/press-release/story/62960/hfm-launches-hb23c-brazed-plate-heat-exchanger-for-megawatt-scale-liquid-cooling-in-ai-data-centers/</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
     <category>product</category>
-    <description>Source: Refindustry — </description>
-  </item>
-  <item>
-    <title>South Korea Direct-to-Chip Cooling Systems - Market Analysis, Forecast, Size, Trends and Insights</title>
-    <link>https://www.indexbox.io/store/south-korea-direct-to-chip-cooling-systems-market-analysis-forecast-size-trends-and-insights/</link>
-    <guid>https://www.indexbox.io/store/south-korea-direct-to-chip-cooling-systems-market-analysis-forecast-size-trends-and-insights/</guid>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: IndexBox — </description>
-  </item>
-  <item>
-    <title>AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion - openPR.com</title>
-    <link>https://www.openpr.com/news/4718623/ai-data-center-liquid-cooling-market-to-reach-us-23-23-billion</link>
-    <guid>https://www.openpr.com/news/4718623/ai-data-center-liquid-cooling-market-to-reach-us-23-23-billion</guid>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Google News — </description>
-  </item>
-  <item>
-    <title>Waterless Direct-to-Chip Cooling Market to Reach USD 1,701.1 - openPR.com</title>
-    <link>https://www.openpr.com/news/4718706/waterless-direct-to-chip-cooling-market-to-reach-usd-1-701-1</link>
-    <guid>https://www.openpr.com/news/4718706/waterless-direct-to-chip-cooling-market-to-reach-usd-1-701-1</guid>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Google News — </description>
-  </item>
-  <item>
-    <title>AI Data Centers Drive Demand for Liquid Cooling and Energy Efficiency</title>
-    <link>https://www.contractingbusiness.com/industry-news/news/55425789/ai-data-centers-drive-demand-for-liquid-cooling-and-energy-efficiency</link>
-    <guid>https://www.contractingbusiness.com/industry-news/news/55425789/ai-data-centers-drive-demand-for-liquid-cooling-and-energy-efficiency</guid>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Contracting Business — </description>
-  </item>
-  <item>
-    <title>CDM Smith and Amazon Advance Plans to Power Mississippi Data Center Cooling with 100% Reclaimed Water</title>
-    <link>https://finance.yahoo.com/energy/articles/cdm-smith-amazon-advance-plans-201400406.html</link>
-    <guid>https://finance.yahoo.com/energy/articles/cdm-smith-amazon-advance-plans-201400406.html</guid>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Yahoo Finance — </description>
+    <description>Source: Bing News — The Beijing manufacturer's HB23C brazed unit pairs DN150 (6-inch) welded connections with a maximum flow rate of 375 ...</description>
   </item>
   <item>
     <title>Sanhua releases component manual for data center liquid cooling</title>
@@ -134,52 +94,44 @@
     <description>Source: Refindustry — </description>
   </item>
   <item>
-    <title>Autech Carrier wins 264MW in domestic data center cooling orders</title>
-    <link>https://www.msn.com/en-xl/money/general/autech-carrier-wins-264mw-in-domestic-data-center-cooling-orders/ar-AA2jJ7wk</link>
-    <guid>https://www.msn.com/en-xl/money/general/autech-carrier-wins-264mw-in-domestic-data-center-cooling-orders/ar-AA2jJ7wk</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <title>CDM Smith and Amazon Advance Plans to Power Mississippi Data Center Cooling with 100% Reclaimed Water</title>
+    <link>https://finance.yahoo.com/energy/articles/cdm-smith-amazon-advance-plans-201400406.html</link>
+    <guid>https://finance.yahoo.com/energy/articles/cdm-smith-amazon-advance-plans-201400406.html</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Bing News — Autech Carrier is accelerating its push into the artificial intelligence (AI) data center market, drawing on carrier technologies and brand power recognized in global markets, alon</description>
+    <description>Source: Yahoo Finance — </description>
   </item>
   <item>
-    <title>270 tonnes of oversized industrial equipment from Italy to US via LP Aero</title>
-    <link>https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero/</link>
-    <guid>https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero/</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <title>AI Data Centers Drive Demand for Liquid Cooling and Energy Efficiency</title>
+    <link>https://www.contractingbusiness.com/industry-news/news/55425789/ai-data-centers-drive-demand-for-liquid-cooling-and-energy-efficiency</link>
+    <guid>https://www.contractingbusiness.com/industry-news/news/55425789/ai-data-centers-drive-demand-for-liquid-cooling-and-energy-efficiency</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Bing News — LP Aero, the UK branch and air charter wing of Logistics Plus, has completed the transportation of 18 oversized cooling distribution units (CDUs) from Italy ...</description>
+    <description>Source: Contracting Business — </description>
   </item>
   <item>
-    <title>DCD Studio: Liquid cooling deployment and service in India and the Middle East, Chris Hillyer, nVent</title>
-    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-liquid-cooling-deployment-and-service-in-india-and-the-middle-east-chris-hillyer-nvent/</link>
-    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-liquid-cooling-deployment-and-service-in-india-and-the-middle-east-chris-hillyer-nvent/</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Waterless Direct-to-Chip Cooling Market to Reach USD 1,701.1 - openPR.com</title>
+    <link>https://www.openpr.com/news/4718706/waterless-direct-to-chip-cooling-market-to-reach-usd-1-701-1</link>
+    <guid>https://www.openpr.com/news/4718706/waterless-direct-to-chip-cooling-market-to-reach-usd-1-701-1</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Data Center Dynamics — </description>
+    <description>Source: Google News — </description>
   </item>
   <item>
-    <title>Telehouse Canada wins DCD award for liquid-cooled Toronto data centre retrofit</title>
-    <link>https://datacentre.solutions/news/25323-telehouse-canada-wins-dcd-award-for-liquid-cooled-toronto-data-centre-retrofit</link>
-    <guid>https://datacentre.solutions/news/25323-telehouse-canada-wins-dcd-award-for-liquid-cooled-toronto-data-centre-retrofit</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <title>AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion - openPR.com</title>
+    <link>https://www.openpr.com/news/4718623/ai-data-center-liquid-cooling-market-to-reach-us-23-23-billion</link>
+    <guid>https://www.openpr.com/news/4718623/ai-data-center-liquid-cooling-market-to-reach-us-23-23-billion</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Data Centre Solutions — </description>
+    <description>Source: Google News — </description>
   </item>
   <item>
-    <title>Samsung adds air and liquid cooling tech to its portfolio</title>
-    <link>https://electronics360.globalspec.com/article/25315/samsung-adds-air-and-liquid-cooling-tech-to-its-portfolio</link>
-    <guid>https://electronics360.globalspec.com/article/25315/samsung-adds-air-and-liquid-cooling-tech-to-its-portfolio</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <title>South Korea Direct-to-Chip Cooling Systems - Market Analysis, Forecast, Size, Trends and Insights</title>
+    <link>https://www.indexbox.io/store/south-korea-direct-to-chip-cooling-systems-market-analysis-forecast-size-trends-and-insights/</link>
+    <guid>https://www.indexbox.io/store/south-korea-direct-to-chip-cooling-systems-market-analysis-forecast-size-trends-and-insights/</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Electronics360 — </description>
-  </item>
-  <item>
-    <title>Worthington Beats Q2 Forecasts as Data Center Cooling Tank Sales Set to Hit $60 Million</title>
-    <link>https://finance.biggo.com/news/86ba5468-9457-4fad-a190-19bc87197391</link>
-    <guid>https://finance.biggo.com/news/86ba5468-9457-4fad-a190-19bc87197391</guid>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: BigGo Finance — </description>
+    <description>Source: IndexBox — </description>
   </item>
   <item>
     <title>Mouser and TI release AI data center eBook</title>
@@ -190,44 +142,52 @@
     <description>Source: Bing News — The publication explores high-speed networking, 800V power distribution, GaN technology and liquid cooling for next-generation data centers.</description>
   </item>
   <item>
-    <title>TCS piping in liquid-cooled AI data centers</title>
-    <link>https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/</link>
-    <guid>https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Worthington Beats Q2 Forecasts as Data Center Cooling Tank Sales Set to Hit $60 Million</title>
+    <link>https://finance.biggo.com/news/86ba5468-9457-4fad-a190-19bc87197391</link>
+    <guid>https://finance.biggo.com/news/86ba5468-9457-4fad-a190-19bc87197391</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: DCD — Preventing contamination from design to mechanical hand-off</description>
+    <description>Source: BigGo Finance — </description>
   </item>
   <item>
-    <title>Helios unit launches modular coupling for data center cooling</title>
-    <link>https://www.investing.com/news/company-news/helios-unit-launches-modular-coupling-for-data-center-cooling-93CH-5087677</link>
-    <guid>https://www.investing.com/news/company-news/helios-unit-launches-modular-coupling-for-data-center-cooling-93CH-5087677</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: Investing.com — </description>
+    <title>Samsung adds air and liquid cooling tech to its portfolio</title>
+    <link>https://electronics360.globalspec.com/article/25315/samsung-adds-air-and-liquid-cooling-tech-to-its-portfolio</link>
+    <guid>https://electronics360.globalspec.com/article/25315/samsung-adds-air-and-liquid-cooling-tech-to-its-portfolio</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Electronics360 — </description>
   </item>
   <item>
-    <title>DCD Studio: How liquid cooling reshapes the server chassis, with Alex Cushen, Iceotope</title>
-    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-how-liquid-cooling-reshapes-the-server-chassis-with-alex-cushen-iceotope/</link>
-    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-how-liquid-cooling-reshapes-the-server-chassis-with-alex-cushen-iceotope/</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Telehouse Canada wins DCD award for liquid-cooled Toronto data centre retrofit</title>
+    <link>https://datacentre.solutions/news/25323-telehouse-canada-wins-dcd-award-for-liquid-cooled-toronto-data-centre-retrofit</link>
+    <guid>https://datacentre.solutions/news/25323-telehouse-canada-wins-dcd-award-for-liquid-cooled-toronto-data-centre-retrofit</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Data Centre Solutions — </description>
+  </item>
+  <item>
+    <title>DCD Studio: Liquid cooling deployment and service in India and the Middle East, Chris Hillyer, nVent</title>
+    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-liquid-cooling-deployment-and-service-in-india-and-the-middle-east-chris-hillyer-nvent/</link>
+    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-liquid-cooling-deployment-and-service-in-india-and-the-middle-east-chris-hillyer-nvent/</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
     <description>Source: Data Center Dynamics — </description>
   </item>
   <item>
-    <title>Will Expanding Liquid Cooling Demand Drive AAON's Growth in 2027?</title>
-    <link>https://www.nasdaq.com/articles/will-expanding-liquid-cooling-demand-drive-aaons-growth-2027</link>
-    <guid>https://www.nasdaq.com/articles/will-expanding-liquid-cooling-demand-drive-aaons-growth-2027</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-    <category>product</category>
-    <description>Source: Nasdaq — </description>
+    <title>270 tonnes of oversized industrial equipment from Italy to US via LP Aero</title>
+    <link>https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero/</link>
+    <guid>https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero/</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Bing News — LP Aero, the UK branch and air charter wing of Logistics Plus, has completed the transportation of 18 oversized cooling distribution units (CDUs) from Italy ...</description>
   </item>
   <item>
-    <title>Accelsius Provides Two-Phase Direct-to-Chip Cooling to Support NS</title>
-    <link>https://natlawreview.com/press-releases/accelsius-provides-two-phase-direct-chip-cooling-support-nsf-es2-energy</link>
-    <guid>https://natlawreview.com/press-releases/accelsius-provides-two-phase-direct-chip-cooling-support-nsf-es2-energy</guid>
-    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Autech Carrier wins 264MW in domestic data center cooling orders</title>
+    <link>https://www.msn.com/en-xl/money/general/autech-carrier-wins-264mw-in-domestic-data-center-cooling-orders/ar-AA2jJ7wk</link>
+    <guid>https://www.msn.com/en-xl/money/general/autech-carrier-wins-264mw-in-domestic-data-center-cooling-orders/ar-AA2jJ7wk</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: The National Law Review — </description>
+    <description>Source: Bing News — Autech Carrier is accelerating its push into the artificial intelligence (AI) data center market, drawing on carrier technologies and brand power recognized in global markets, alon</description>
   </item>
   <item>
     <title>ZutaCore raises $125M in Series C for two-phase liquid cooling</title>
@@ -238,52 +198,52 @@
     <description>Source: Refindustry — </description>
   </item>
   <item>
+    <title>Accelsius Provides Two-Phase Direct-to-Chip Cooling to Support NS</title>
+    <link>https://natlawreview.com/press-releases/accelsius-provides-two-phase-direct-chip-cooling-support-nsf-es2-energy</link>
+    <guid>https://natlawreview.com/press-releases/accelsius-provides-two-phase-direct-chip-cooling-support-nsf-es2-energy</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: The National Law Review — </description>
+  </item>
+  <item>
+    <title>Will Expanding Liquid Cooling Demand Drive AAON's Growth in 2027?</title>
+    <link>https://www.nasdaq.com/articles/will-expanding-liquid-cooling-demand-drive-aaons-growth-2027</link>
+    <guid>https://www.nasdaq.com/articles/will-expanding-liquid-cooling-demand-drive-aaons-growth-2027</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>product</category>
+    <description>Source: Nasdaq — </description>
+  </item>
+  <item>
+    <title>DCD Studio: How liquid cooling reshapes the server chassis, with Alex Cushen, Iceotope</title>
+    <link>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-how-liquid-cooling-reshapes-the-server-chassis-with-alex-cushen-iceotope/</link>
+    <guid>https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-how-liquid-cooling-reshapes-the-server-chassis-with-alex-cushen-iceotope/</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Data Center Dynamics — </description>
+  </item>
+  <item>
+    <title>Helios unit launches modular coupling for data center cooling</title>
+    <link>https://www.investing.com/news/company-news/helios-unit-launches-modular-coupling-for-data-center-cooling-93CH-5087677</link>
+    <guid>https://www.investing.com/news/company-news/helios-unit-launches-modular-coupling-for-data-center-cooling-93CH-5087677</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Investing.com — </description>
+  </item>
+  <item>
+    <title>TCS piping in liquid-cooled AI data centers</title>
+    <link>https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/</link>
+    <guid>https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: DCD — Preventing contamination from design to mechanical hand-off</description>
+  </item>
+  <item>
     <title>Texas Researchers Show AI Data Centers Can Cut Cooling Water Use to Nearly Zero, but There’s a Catch</title>
     <link>https://www.gadgetreview.com/texas-researchers-show-ai-data-centers-can-cut-cooling-water-use-to-nearly-zero-but-theres-a-catch</link>
     <guid>https://www.gadgetreview.com/texas-researchers-show-ai-data-centers-can-cut-cooling-water-use-to-nearly-zero-but-theres-a-catch</guid>
     <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
     <description>Source: Bing News — AI data centers cut on-site water use with liquid cooling, but Texas power plants consume 615 million gallons yearly to supply the electricity.</description>
-  </item>
-  <item>
-    <title>ADB backs Engtek's Philippine data center cooling plant</title>
-    <link>https://technode.global/2026/12/14/adb-engtek-philippines-data-center-cooling/</link>
-    <guid>https://technode.global/2026/12/14/adb-engtek-philippines-data-center-cooling/</guid>
-    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: TNGlobal — </description>
-  </item>
-  <item>
-    <title>Threaded Connection Fittings Market Forecast to 2035: Liquid Cooling Adoption Drives Growth - News and Statistics</title>
-    <link>https://www.indexbox.io/blog/threaded-connection-fittings-market-to-accelerate-through-2035-as-liquid-cooling-demand-reshapes-fluid-systems/</link>
-    <guid>https://www.indexbox.io/blog/threaded-connection-fittings-market-to-accelerate-through-2035-as-liquid-cooling-demand-reshapes-fluid-systems/</guid>
-    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-    <category>product</category>
-    <description>Source: IndexBox — </description>
-  </item>
-  <item>
-    <title>Data Center Sales Enablement Training Program Brochure</title>
-    <link>https://www.datacenterdynamics.com/en/dcdacademy/resources/data-center-sales-enablement-training-program-brochure/</link>
-    <guid>https://www.datacenterdynamics.com/en/dcdacademy/resources/data-center-sales-enablement-training-program-brochure/</guid>
-    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Data Center Dynamics — AI, power constraints and liquid cooling are changing how data centers are bought, as well as how they're designed and built. Customers now expect the people selling to them to und</description>
-  </item>
-  <item>
-    <title>Liquid Cooling for Data Centers Market Report 2027-2037: Direct-to-Chip, Immersion and Heat Reuse Assessed, Profiling Vertiv, Schneider Electric, CoolIT Systems, Submer &amp; 59 ...</title>
-    <link>https://markets.businessinsider.com/news-release/2026/12/14/3420763/28124/en/liquid-cooling-for-data-centers-market-report-2027-2037-direct-to-chip-immersion-and-heat-reuse-assessed-profiling-vertiv-schneider-electric-coolit-systems-submer-59-other-key-play-quicw4</link>
-    <guid>https://markets.businessinsider.com/news-release/2026/12/14/3420763/28124/en/liquid-cooling-for-data-centers-market-report-2027-2037-direct-to-chip-immersion-and-heat-reuse-assessed-profiling-vertiv-schneider-electric-coolit-systems-submer-59-other-key-play-quicw4</guid>
-    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Bing News — The report covers cold plates, coolant distribution units, immersion and rear-door systems, coolants and PFAS regulation, with forecasts from 2025 to 2037 by technology, component,</description>
-  </item>
-  <item>
-    <title>Direct-to-Chip Cooling Nozzles Market Forecast to 2035: AI Data Center Demand Drives Growth - News and Statistics</title>
-    <link>https://www.indexbox.io/blog/direct-to-chip-cooling-nozzles-market-to-accelerate-through-2035-as-ai-data-center-thermal-loads-surge/</link>
-    <guid>https://www.indexbox.io/blog/direct-to-chip-cooling-nozzles-market-to-accelerate-through-2035-as-ai-data-center-thermal-loads-surge/</guid>
-    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-    <category>product</category>
-    <description>Source: IndexBox — </description>
   </item>
   <item>
     <title>Data Center Design Engineering Training Program Brochure</title>
@@ -294,20 +254,52 @@
     <description>Source: Data Center Dynamics — Learn more about DCD Academy's Design Engineering Training Program. High-density AI workloads, liquid cooling and alterna ...</description>
   </item>
   <item>
+    <title>Direct-to-Chip Cooling Nozzles Market Forecast to 2035: AI Data Center Demand Drives Growth - News and Statistics</title>
+    <link>https://www.indexbox.io/blog/direct-to-chip-cooling-nozzles-market-to-accelerate-through-2035-as-ai-data-center-thermal-loads-surge/</link>
+    <guid>https://www.indexbox.io/blog/direct-to-chip-cooling-nozzles-market-to-accelerate-through-2035-as-ai-data-center-thermal-loads-surge/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>product</category>
+    <description>Source: IndexBox — </description>
+  </item>
+  <item>
+    <title>Liquid Cooling for Data Centers Market Report 2027-2037: Direct-to-Chip, Immersion and Heat Reuse Assessed, Profiling Vertiv, Schneider Electric, CoolIT Systems, Submer &amp; 59 ...</title>
+    <link>https://markets.businessinsider.com/news-release/2026/12/14/3420763/28124/en/liquid-cooling-for-data-centers-market-report-2027-2037-direct-to-chip-immersion-and-heat-reuse-assessed-profiling-vertiv-schneider-electric-coolit-systems-submer-59-other-key-play-quicw4</link>
+    <guid>https://markets.businessinsider.com/news-release/2026/12/14/3420763/28124/en/liquid-cooling-for-data-centers-market-report-2027-2037-direct-to-chip-immersion-and-heat-reuse-assessed-profiling-vertiv-schneider-electric-coolit-systems-submer-59-other-key-play-quicw4</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Bing News — The report covers cold plates, coolant distribution units, immersion and rear-door systems, coolants and PFAS regulation, with forecasts from 2025 to 2037 by technology, component,</description>
+  </item>
+  <item>
+    <title>Data Center Sales Enablement Training Program Brochure</title>
+    <link>https://www.datacenterdynamics.com/en/dcdacademy/resources/data-center-sales-enablement-training-program-brochure/</link>
+    <guid>https://www.datacenterdynamics.com/en/dcdacademy/resources/data-center-sales-enablement-training-program-brochure/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Data Center Dynamics — AI, power constraints and liquid cooling are changing how data centers are bought, as well as how they're designed and built. Customers now expect the people selling to them to und</description>
+  </item>
+  <item>
+    <title>Threaded Connection Fittings Market Forecast to 2035: Liquid Cooling Adoption Drives Growth - News and Statistics</title>
+    <link>https://www.indexbox.io/blog/threaded-connection-fittings-market-to-accelerate-through-2035-as-liquid-cooling-demand-reshapes-fluid-systems/</link>
+    <guid>https://www.indexbox.io/blog/threaded-connection-fittings-market-to-accelerate-through-2035-as-liquid-cooling-demand-reshapes-fluid-systems/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>product</category>
+    <description>Source: IndexBox — </description>
+  </item>
+  <item>
+    <title>ADB backs Engtek's Philippine data center cooling plant</title>
+    <link>https://technode.global/2026/12/14/adb-engtek-philippines-data-center-cooling/</link>
+    <guid>https://technode.global/2026/12/14/adb-engtek-philippines-data-center-cooling/</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: TNGlobal — </description>
+  </item>
+  <item>
     <title>Liquid cooling secures capital</title>
     <link>https://www.climatecontrolnews.com.au/air-conditioning/liquid-cooling-secures-capital</link>
     <guid>https://www.climatecontrolnews.com.au/air-conditioning/liquid-cooling-secures-capital</guid>
     <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
     <category>product</category>
     <description>Source: Climate Control News — </description>
-  </item>
-  <item>
-    <title>Data Center Cooling Is Now AI’s Biggest Bottleneck</title>
-    <link>https://finance.biggo.com/podcast/efe289c114ac742c</link>
-    <guid>https://finance.biggo.com/podcast/efe289c114ac742c</guid>
-    <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: David Tearse｜MTS - finance.biggo.com — </description>
   </item>
   <item>
     <title>Ciarán Reilly outlines contamination risks in liquid-cooled data centers</title>
@@ -318,12 +310,12 @@
     <description>Source: ET Datacenters — </description>
   </item>
   <item>
-    <title>Should Liquid Cooling Partnership Require Action From Schneider Electric (ENXTPA:SU) Investors?</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html</link>
-    <guid>https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html</guid>
-    <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: Yahoo Finance — </description>
+    <title>Data Center Cooling Is Now AI’s Biggest Bottleneck</title>
+    <link>https://finance.biggo.com/podcast/efe289c114ac742c</link>
+    <guid>https://finance.biggo.com/podcast/efe289c114ac742c</guid>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: David Tearse｜MTS - finance.biggo.com — </description>
   </item>
   <item>
     <title>Barb Connector Adaptors Market To 2035: AI Data Center Liquid Cooling Supports 8-11% CAGR - News and Statistics</title>
@@ -334,84 +326,12 @@
     <description>Source: IndexBox — </description>
   </item>
   <item>
-    <title>Samsung lays out for $14.5B for data center cooling specialists Modexus</title>
-    <link>https://www.networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html</link>
-    <guid>https://www.networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Bing News — </description>
-  </item>
-  <item>
-    <title>Carrier: Improving Growth Visibility, Liquid Cooling Opportunity, And Attractive Valuation</title>
-    <link>https://seekingalpha.com/article/4976736-carrier-improving-growth-visibility-liquid-cooling-opportunity-and-attractive-valuation</link>
-    <guid>https://seekingalpha.com/article/4976736-carrier-improving-growth-visibility-liquid-cooling-opportunity-and-attractive-valuation</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Should Liquid Cooling Partnership Require Action From Schneider Electric (ENXTPA:SU) Investors?</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html</link>
+    <guid>https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html</guid>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
     <category>investment</category>
-    <description>Source: Seeking Alpha — </description>
-  </item>
-  <item>
-    <title>From tractor radiators to data center cooling: Samsung plans a major overhaul of century-old temperature control manufacturer Modine, investing $14.5 billion in AI liquid cooling.</title>
-    <link>https://www.moomoo.com/news/post/1007211012/from-tractor-radiators-to-data-center-cooling-samsung-plans-a</link>
-    <guid>https://www.moomoo.com/news/post/1007211012/from-tractor-radiators-to-data-center-cooling-samsung-plans-a</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: Moomoo — </description>
-  </item>
-  <item>
-    <title>M&amp;A: Samsung’s US$14.5bn Bet on AI Data Center Cooling</title>
-    <link>https://invidis.com/news/2026/12/ma-samsungs-usd-14-5bn-bet-on-ai-data-center-cooling/</link>
-    <guid>https://invidis.com/news/2026/12/ma-samsungs-usd-14-5bn-bet-on-ai-data-center-cooling/</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Sixteen:Nine — </description>
-  </item>
-  <item>
-    <title>Samsung to Acquire Modexus Solutions for $14.5B to Expand AI Data Center Cooling Business</title>
-    <link>https://www.thefastmode.com/solution-vendors-m-a/51757-samsung-to-acquire-modexus-solutions-for-14-5b-to-expand-ai-data-center-cooling-business</link>
-    <guid>https://www.thefastmode.com/solution-vendors-m-a/51757-samsung-to-acquire-modexus-solutions-for-14-5b-to-expand-ai-data-center-cooling-business</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: The Fast Mode — </description>
-  </item>
-  <item>
-    <title>Cooler Master &amp; Aleria Announce Strategic Partnership for Data Center Cooling Infrastructure</title>
-    <link>https://www.businesswire.com/news/home/20261209536079/en/Cooler-Master-Aleria-Announce-Strategic-Partnership-for-Data-Center-Cooling-Infrastructure</link>
-    <guid>https://www.businesswire.com/news/home/20261209536079/en/Cooler-Master-Aleria-Announce-Strategic-Partnership-for-Data-Center-Cooling-Infrastructure</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>product</category>
-    <description>Source: Business Wire — </description>
-  </item>
-  <item>
-    <title>Aleria Taps Cooler Master for 2.5 MW Liquid Cooling in AI Data Centers</title>
-    <link>https://me.pcmag.com/en/cloud-infrastructure/38799/aleria-taps-cooler-master-for-25-mw-liquid-cooling-in-ai-data-centers</link>
-    <guid>https://me.pcmag.com/en/cloud-infrastructure/38799/aleria-taps-cooler-master-for-25-mw-liquid-cooling-in-ai-data-centers</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: PCMag Middle East — </description>
-  </item>
-  <item>
-    <title>Malaysia touts palm oil-derived coolant that could help data centers cut water use</title>
-    <link>https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/</link>
-    <guid>https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Mongabay — </description>
-  </item>
-  <item>
-    <title>Nortek Data Center Cooling: A Better Question Than No Water</title>
-    <link>https://datacentremagazine.com/news/nortek-data-center-cooling-a-better-question-than-no-water</link>
-    <guid>https://datacentremagazine.com/news/nortek-data-center-cooling-a-better-question-than-no-water</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Data Centre Magazine — </description>
-  </item>
-  <item>
-    <title>Managing the Heat of AI: Asia’s Shift Towards Liquid Cooling</title>
-    <link>https://www.telecomreviewasia.com/news/featured-articles/30994-managing-the-heat-of-ai-asias-shift-towards-liquid-cooling/</link>
-    <guid>https://www.telecomreviewasia.com/news/featured-articles/30994-managing-the-heat-of-ai-asias-shift-towards-liquid-cooling/</guid>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Telecom Review Asia — </description>
+    <description>Source: Yahoo Finance — </description>
   </item>
   <item>
     <title>Global Waterless Direct-to-Chip Cooling Market to Reach US$1.70 Billion by 2035 as AI Data Centers Rethink Cooling Infrastructure</title>
@@ -422,52 +342,92 @@
     <description>Source: The Manila Times — </description>
   </item>
   <item>
-    <title>Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition</title>
-    <link>https://americanbazaaronline.com/2026/12/09/samsung-bets-14-5-billion-on-ai-data-center-cooling-494217/</link>
-    <guid>https://americanbazaaronline.com/2026/12/09/samsung-bets-14-5-billion-on-ai-data-center-cooling-494217/</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <title>Managing the Heat of AI: Asia’s Shift Towards Liquid Cooling</title>
+    <link>https://www.telecomreviewasia.com/news/featured-articles/30994-managing-the-heat-of-ai-asias-shift-towards-liquid-cooling/</link>
+    <guid>https://www.telecomreviewasia.com/news/featured-articles/30994-managing-the-heat-of-ai-asias-shift-towards-liquid-cooling/</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Telecom Review Asia — </description>
+  </item>
+  <item>
+    <title>Nortek Data Center Cooling: A Better Question Than No Water</title>
+    <link>https://datacentremagazine.com/news/nortek-data-center-cooling-a-better-question-than-no-water</link>
+    <guid>https://datacentremagazine.com/news/nortek-data-center-cooling-a-better-question-than-no-water</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Data Centre Magazine — </description>
+  </item>
+  <item>
+    <title>Malaysia touts palm oil-derived coolant that could help data centers cut water use</title>
+    <link>https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/</link>
+    <guid>https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Mongabay — </description>
+  </item>
+  <item>
+    <title>Aleria Taps Cooler Master for 2.5 MW Liquid Cooling in AI Data Centers</title>
+    <link>https://me.pcmag.com/en/cloud-infrastructure/38799/aleria-taps-cooler-master-for-25-mw-liquid-cooling-in-ai-data-centers</link>
+    <guid>https://me.pcmag.com/en/cloud-infrastructure/38799/aleria-taps-cooler-master-for-25-mw-liquid-cooling-in-ai-data-centers</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: PCMag Middle East — </description>
+  </item>
+  <item>
+    <title>Cooler Master &amp; Aleria Announce Strategic Partnership for Data Center Cooling Infrastructure</title>
+    <link>https://www.businesswire.com/news/home/20261209536079/en/Cooler-Master-Aleria-Announce-Strategic-Partnership-for-Data-Center-Cooling-Infrastructure</link>
+    <guid>https://www.businesswire.com/news/home/20261209536079/en/Cooler-Master-Aleria-Announce-Strategic-Partnership-for-Data-Center-Cooling-Infrastructure</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>product</category>
+    <description>Source: Business Wire — </description>
+  </item>
+  <item>
+    <title>Samsung to Acquire Modexus Solutions for $14.5B to Expand AI Data Center Cooling Business</title>
+    <link>https://www.thefastmode.com/solution-vendors-m-a/51757-samsung-to-acquire-modexus-solutions-for-14-5b-to-expand-ai-data-center-cooling-business</link>
+    <guid>https://www.thefastmode.com/solution-vendors-m-a/51757-samsung-to-acquire-modexus-solutions-for-14-5b-to-expand-ai-data-center-cooling-business</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
     <category>investment</category>
+    <description>Source: The Fast Mode — </description>
+  </item>
+  <item>
+    <title>M&amp;A: Samsung’s US$14.5bn Bet on AI Data Center Cooling</title>
+    <link>https://invidis.com/news/2026/12/ma-samsungs-usd-14-5bn-bet-on-ai-data-center-cooling/</link>
+    <guid>https://invidis.com/news/2026/12/ma-samsungs-usd-14-5bn-bet-on-ai-data-center-cooling/</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Sixteen:Nine — </description>
+  </item>
+  <item>
+    <title>From tractor radiators to data center cooling: Samsung plans a major overhaul of century-old temperature control manufacturer Modine, investing $14.5 billion in AI liquid cooling.</title>
+    <link>https://www.moomoo.com/news/post/1007211012/from-tractor-radiators-to-data-center-cooling-samsung-plans-a</link>
+    <guid>https://www.moomoo.com/news/post/1007211012/from-tractor-radiators-to-data-center-cooling-samsung-plans-a</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Moomoo — </description>
+  </item>
+  <item>
+    <title>Carrier: Improving Growth Visibility, Liquid Cooling Opportunity, And Attractive Valuation</title>
+    <link>https://seekingalpha.com/article/4976736-carrier-improving-growth-visibility-liquid-cooling-opportunity-and-attractive-valuation</link>
+    <guid>https://seekingalpha.com/article/4976736-carrier-improving-growth-visibility-liquid-cooling-opportunity-and-attractive-valuation</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Seeking Alpha — </description>
+  </item>
+  <item>
+    <title>Samsung lays out for $14.5B for data center cooling specialists Modexus</title>
+    <link>https://www.networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html</link>
+    <guid>https://www.networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
     <description>Source: Bing News — </description>
   </item>
   <item>
-    <title>Liquid cooling market for datacentres growing at 30%+ CAGR</title>
-    <link>https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/</link>
-    <guid>https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/</guid>
+    <title>Why The Next Generation Of Data Center Cooling Depends On The Team Behind It</title>
+    <link>https://www.bisnow.com/studio-b/national/data-center-sustainability-operations/nortek-data-center-cooling-needs-a-partner-not-just-a-product</link>
+    <guid>https://www.bisnow.com/studio-b/national/data-center-sustainability-operations/nortek-data-center-cooling-needs-a-partner-not-just-a-product</guid>
     <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Electronics Weekly — </description>
-  </item>
-  <item>
-    <title>Liquid cooling scales towards multi-megawatt AI infrastructure</title>
-    <link>https://www.astutegroup.com/news/general/liquid-cooling-multi-megawatt-ai-infrastructure/</link>
-    <guid>https://www.astutegroup.com/news/general/liquid-cooling-multi-megawatt-ai-infrastructure/</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Astute Group — </description>
-  </item>
-  <item>
-    <title>Samsung to acquire Modexus for $14.5 billion in record AI data center cooling deal</title>
-    <link>https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325</link>
-    <guid>https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-    <category>investment</category>
-    <description>Source: Korea JoongAng Daily — </description>
-  </item>
-  <item>
-    <title>Why a two-phase cooling approach could change everything</title>
-    <link>https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/</link>
-    <guid>https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Data Center Dynamics — </description>
-  </item>
-  <item>
-    <title>Samsung and LG pursue different paths into AI data center cooling</title>
-    <link>https://biz.chosun.com/en/en-it/2026/12/09/D2XN4UN3YRA6RIFEZKDMLC3ETE/</link>
-    <guid>https://biz.chosun.com/en/en-it/2026/12/09/D2XN4UN3YRA6RIFEZKDMLC3ETE/</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-    <category>technology</category>
-    <description>Source: Chosunbiz — </description>
+    <description>Source: Bing News — Nortek's C-Force team helps AI data centers manage rising heat loads and demand with integrated cooling design, commissioning and services.</description>
   </item>
   <item>
     <title>Samsung to Acquire Data Center Cooling System Firm Modexus</title>
@@ -478,11 +438,51 @@
     <description>Source: CEO Insights Asia — </description>
   </item>
   <item>
-    <title>Why The Next Generation Of Data Center Cooling Depends On The Team Behind It</title>
-    <link>https://www.bisnow.com/studio-b/national/data-center-sustainability-operations/nortek-data-center-cooling-needs-a-partner-not-just-a-product</link>
-    <guid>https://www.bisnow.com/studio-b/national/data-center-sustainability-operations/nortek-data-center-cooling-needs-a-partner-not-just-a-product</guid>
+    <title>Samsung and LG pursue different paths into AI data center cooling</title>
+    <link>https://biz.chosun.com/en/en-it/2026/12/09/D2XN4UN3YRA6RIFEZKDMLC3ETE/</link>
+    <guid>https://biz.chosun.com/en/en-it/2026/12/09/D2XN4UN3YRA6RIFEZKDMLC3ETE/</guid>
     <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
     <category>technology</category>
-    <description>Source: Bing News — Nortek's C-Force team helps AI data centers manage rising heat loads and demand with integrated cooling design, commissioning and services.</description>
+    <description>Source: Chosunbiz — </description>
+  </item>
+  <item>
+    <title>Why a two-phase cooling approach could change everything</title>
+    <link>https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/</link>
+    <guid>https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Data Center Dynamics — </description>
+  </item>
+  <item>
+    <title>Samsung to acquire Modexus for $14.5 billion in record AI data center cooling deal</title>
+    <link>https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325</link>
+    <guid>https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Korea JoongAng Daily — </description>
+  </item>
+  <item>
+    <title>Liquid cooling scales towards multi-megawatt AI infrastructure</title>
+    <link>https://www.astutegroup.com/news/general/liquid-cooling-multi-megawatt-ai-infrastructure/</link>
+    <guid>https://www.astutegroup.com/news/general/liquid-cooling-multi-megawatt-ai-infrastructure/</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Astute Group — </description>
+  </item>
+  <item>
+    <title>Liquid cooling market for datacentres growing at 30%+ CAGR</title>
+    <link>https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/</link>
+    <guid>https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>technology</category>
+    <description>Source: Electronics Weekly — </description>
+  </item>
+  <item>
+    <title>Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition</title>
+    <link>https://americanbazaaronline.com/2026/12/09/samsung-bets-14-5-billion-on-ai-data-center-cooling-494217/</link>
+    <guid>https://americanbazaaronline.com/2026/12/09/samsung-bets-14-5-billion-on-ai-data-center-cooling-494217/</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>investment</category>
+    <description>Source: Bing News — </description>
   </item>
 </channel></rss>
